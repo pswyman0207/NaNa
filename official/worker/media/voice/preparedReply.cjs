@@ -131,11 +131,11 @@ async function dispatchPreparedReply({event,initial,producer,sendText,mediaTimeo
   }
   return outcome.value||Object.freeze({status:outcome.status,sent:outcome.sent===true,...(outcome.code?{code:outcome.code}:{})});
  }
- // VOICE-ONLY 20261112 (Wyman 17:58 HKT "改埋2先"): human_audio_v1 = voice only, like 私人NANA whatsapp-ai/index.js:1194-1213
+ // VOICE-ONLY 20261112 (Man 17:58 HKT "改埋2先"): human_audio_v1 = voice only, like 私人NANA whatsapp-ai/index.js:1194-1213
  // (voice branch sends only the voice note; text bubbles only in the else branch :1234). No text child operation, so no
  // second text bubble and no text quota for this turn. The pre-generation check (voiceCanStart + DB claim) is unchanged:
  // if voice cannot start, the plan is already text_v1. Mid-way voice failure: log only, no text make-up, no retry
- // (Wyman t327u; existing 60s DB cooldown stays). Memory: the audio op's replyParts are recorded by its own operation.
+ // (Man t327u; existing 60s DB cooldown stays). Memory: the audio op's replyParts are recorded by its own operation.
  if(kind==='human_audio_v1'){
   const run=async()=>optionalMedia(media[0],mediaTimeoutMs);
   let outcome;

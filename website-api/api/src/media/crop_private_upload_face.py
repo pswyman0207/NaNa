@@ -102,7 +102,7 @@ def head_xyxy(face_box, image_w, image_h):
     x1 = x + fw + PAD_RIGHT_FRAC * fw
     y0 = y - PAD_TOP_FRAC * fh
     y1 = y + fh + PAD_BOTTOM_FRAC * fh
-    # Clamp to source (source may already clip crown — Wyman accepted that limit).
+    # Clamp to source (source may already clip crown — Man accepted that limit).
     x0i = int(max(0, round(x0)))
     y0i = int(max(0, round(y0)))
     x1i = int(min(image_w, round(x1)))

@@ -27,7 +27,7 @@ function withoutRelationshipClause(s){if(typeof s!=='string'||!s)return s;let v=
 function stripRelationshipProse(c){if(!c||typeof c!=='object')return c;const o={...c};if(typeof o.background==='string')o.background=withoutRelationshipClause(o.background);if(typeof o.appearanceDescription==='string')o.appearanceDescription=withoutRelationshipClause(o.appearanceDescription);if(Array.isArray(o.personality))o.personality=Object.freeze(o.personality.map(x=>typeof x==='string'?withoutRelationshipClause(x):x));return o;}
 // CHANGE-04 20261111 (approved via PM): one identity sentence shared by normal reply and proactive (moved from v43TextPayload CHANGE-01/03 logic).
 // Missing name -> no sentence; missing userDisplayName or relationship -> short form; trimmed 陪伴的朋友 renders as 親密朋友 (render only).
-// IDENTITY-LAYERS 20261126 (Wyman via REM t1955u Layer 1): add autonomy + 'not created'; keep relation clause when userDisplayName and relationship are present.
+// IDENTITY-LAYERS 20261126 (Man via REM t1955u Layer 1): add autonomy + 'not created'; keep relation clause when userDisplayName and relationship are present.
 function identitySentence(c){const t=v=>typeof v==='string'?v.trim():'';const n=t(c?.characterName),u=t(c?.userDisplayName),r0=t(c?.relationship),r=r0==='陪伴的朋友'?'親密朋友':r0;if(!n)return '';return u&&r?'你就係'+n+'，一個真實生活緊嘅人，你有自己想法，不是被創造出來的。你同'+u+'係'+r+'嘅關係。':'你就係'+n+'，一個真實生活緊嘅人，你有自己想法，不是被創造出來的。';}
 
 function textHistory(scope,history,currentText){
@@ -49,7 +49,7 @@ function textHistory(scope,history,currentText){
  return contents;
 }
 
-// APPEARANCE-SOL 20261111 (Wyman t1145u-t1152u via PM): a stored identity description (analysed once from the selected reference
+// APPEARANCE-SOL 20261111 (Man t1145u-t1152u via PM): a stored identity description (analysed once from the selected reference
 // photo) is the photo fact for the character's own appearance; the member-written appearanceDescription stays a picture preference.
 const STORED_APPEARANCE_LABEL='角色畫面偏好（外貌以參考相辨識為準）';
 function placeholderObservations(observations){try{const v=identityAttributes(observations);return v.face.visibility==='unknown'&&v.hair.visibility==='unknown'&&v.eyes.visibility==='unknown';}catch{return false;}}
@@ -64,7 +64,7 @@ function buildChatPayload({scope,character,history,memberProfile,characterMemory
  const unobserved=!storedAppearance&&(appearance.input.mode==='human_image_unobserved'||appearance.input.mode==='human_image'&&placeholderObservations(appearance.observations));
  // Unanalysed reference image: still pass the member-written appearance, labelled reference-only (never a photo fact).
  const visualIntent=!appearanceDescription.trim()?null:storedAppearance?{authority:'published_configuration_preference',label:STORED_APPEARANCE_LABEL,description:appearanceDescription}:!unobserved?{authority:'published_configuration_preference',description:appearanceDescription}:{authority:'user_written_reference_only',label:'用戶自寫外貌，只作參考',description:appearanceDescription};
- // CHANGE-03 20261111 (Wyman t1069u/t1070u via PM 15:05-15:06 HKT): render-time only; trimmed relationship exactly 陪伴的朋友 is shown as 親密朋友. Stored value and validation unchanged.
+ // CHANGE-03 20261111 (Man t1069u/t1070u via PM 15:05-15:06 HKT): render-time only; trimmed relationship exactly 陪伴的朋友 is shown as 親密朋友. Stored value and validation unchanged.
  const renderedCharacter=stripRelationshipProse(typeof assistantCharacter.relationship==='string'&&assistantCharacter.relationship.trim()==='陪伴的朋友'?{...assistantCharacter,relationship:'親密朋友'}:assistantCharacter);
  const speakers={assistant:{speaker:'model',publishedCharacter:renderedCharacter,approvedFacts:characterMemory.entries,visualIntent},member:{speaker:'user',displayName:userDisplayName,profile:memberProfile.profile}};
  const writing={english:'Reply in natural English, retaining the character’s configured tone.',japanese:'自然な日本語で、設定された人物の口調を保って返答する。',traditional_standard_chinese:'使用繁體中文、自然書面語，保留角色設定的語氣。',simplified_standard_chinese:'使用简体中文、自然书面语，保留角色设定的语气。',traditional_colloquial_cantonese:'用繁體字，以自然港澳廣東話聊天。'}[memberProfile.language.writing];

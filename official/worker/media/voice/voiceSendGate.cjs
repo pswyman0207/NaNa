@@ -1,5 +1,5 @@
 'use strict';
-// VOICE-WA-03 (Wyman t331u): one decision before TTS starts.
+// VOICE-WA-03 (Man t331u): one decision before TTS starts.
 // If voice cannot go out (sealed / not ready / peer says voiceUnavailable), prepare must open the TEXT path
 // (audioConfigured=false). Never start voice then switch to text for the same sentence. Mid-generation
 // failures (incl. 429) are log-only; the existing DB 60s cooldown stays; no retry, no text make-up.
@@ -11,13 +11,13 @@ function voiceCanStart({voiceRuntime,voicePeer}={}){
  return{ok:true,reason:null};
 }
 // ---------------------------------------------------------------------------------------------------------------
-// VOICE-WA-03 V7.2 voice trigger (PM-approved; Wyman red line t445u: follow 私人NANA exactly).
+// VOICE-WA-03 V7.2 voice trigger (PM-approved; Man red line t445u: follow 私人NANA exactly).
 // 私人NANA = whatsapp-ai/index.js (76, sha256 342fabb6…):
 //   :751     let containsVoice = false;
 //   :761-763 if (item.type === 'ptt' || item.type === 'audio') { containsVoice = true; }
 //   :868     const voiceKeywords = /(錄音|聽你把聲|講段嘢|語音|唱首歌|語音講|發語音)/i;
 //   :869     let isVoiceRequested = containsVoice || voiceKeywords.test(mergedUserText);
-//   :872-878 group rule (only Wyman's explicit words in a group) -> NOT mirrored: the public line admits private chats
+//   :872-878 group rule (only Man's explicit words in a group) -> NOT mirrored: the public line admits private chats
 //            only (websitePhoneIngress canonicalPeer rejects @g.us), so it never applies here.
 //   :1110 / :1191 a photo (imagePrompt) is sent before the voice branch; voice otherwise; else text.
 // Old public rule (V7.1 and earlier): the model chose human_audio_v1 from context; a voice note was "only a signal".
@@ -27,7 +27,7 @@ function voiceCanStart({voiceRuntime,voicePeer}={}){
 // on 【語音訊息】 is needed for this (the marker still contains 語音, so the keyword regex agrees anyway).
 // Pre-generation checks stay: voiceCanStart (sealed / not ready) and the DB claim (quota, runtime, credential) decide
 // audioConfigured/allowedKinds BEFORE generation; if voice cannot start, the reply is text from the start.
-// Difference kept on purpose (Wyman t327u): 私人NANA index.js:1219-1222 falls back to TEXT when voice generation fails
+// Difference kept on purpose (Man t327u): 私人NANA index.js:1219-1222 falls back to TEXT when voice generation fails
 // before sending; the public line does NOT (log only PUBLIC_HUMAN_AUDIO_FAILED, no retry, no text make-up).
 const PRIVATE_NANA_VOICE_KEYWORDS=/(錄音|聽你把聲|講段嘢|語音|唱首歌|語音講|發語音)/i; // = 私人NANA index.js:868 (byte-identical)
 const INBOUND_VOICE_TTL_MS=24*3600000,INBOUND_VOICE_MAX_REFS=4096,inboundVoiceRefs=new Map();

@@ -33,14 +33,14 @@ function validateOpenAIConfig(o){
  if(reasoningEffort!==null&&!EFFORTS.includes(reasoningEffort))throw fail('OPENAI_CONFIG_INVALID');
  const int=(v,d,min,max)=>{const x=v===undefined||v===null?d:v;if(!Number.isSafeInteger(x)||x<min||x>max)throw fail('OPENAI_CONFIG_INVALID');return x;};
  const dailyRequestCap=int(o.dailyRequestCap,100000,1,100000); // VOICE-WA-03 beta: was 400
- // Wyman t422s1531 (2026-10-30 ~22:xx HKT): remove daily US$500 spend self-cap. Key kept for usage.reserve() API; default = MAX_SAFE_INTEGER micros = no practical self-cap. dailyRequestCap 100000 unchanged this round.
+ // Man t422s1531 (2026-10-30 ~22:xx HKT): remove daily US$500 spend self-cap. Key kept for usage.reserve() API; default = MAX_SAFE_INTEGER micros = no practical self-cap. dailyRequestCap 100000 unchanged this round.
  // planC-inject-repro 2026-10-30 23:xx HKT: DB local_sandbox.website_model_usage_reserve raises 22023 MODEL_USAGE_INPUT_INVALID when p_usd_cap>1000000000,
  // so MAX_SAFE_INTEGER made EVERY OpenAI reserve throw (image: silent failed; text: USAGE_RESERVE_FAILED -> Qwen-only). Default/upper = DB bound (US$1000/day).
  const dailyUsdMicrosCap=int(o.dailyUsdMicrosCap,1000000000,1,1000000000);
- // PM-approved + Wyman: was 30000/25000 (max 60000); OpenAI Node client default 10 min — https://github.com/openai/openai-node#timeouts
+ // PM-approved + Man: was 30000/25000 (max 60000); OpenAI Node client default 10 min — https://github.com/openai/openai-node#timeouts
  const openaiBudgetMs=int(o.openaiBudgetMs,600000,5000,600000);
  const attemptTimeoutMs=int(o.attemptTimeoutMs,600000,3000,openaiBudgetMs);
- // Wyman t422s1531: remove default 600; default = gpt-6.1-terra official max output (助手 already raised upper 4096→128000)
+ // Man t422s1531: remove default 600; default = gpt-6.1-terra official max output (助手 already raised upper 4096→128000)
  // Doc: https://platform.openai.com/docs/models/gpt-6.1-terra 「128,000 max output tokens」(助手 staged URL; matches B7 upper bound)
  const maxCompletionTokens=int(o.maxCompletionTokens,128000,64,128000);
  // r2 fail-closed: no list / empty list -> OpenAI for NO account. Opening to everyone needs the separate explicit allowAllAccounts===true.

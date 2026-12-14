@@ -19,7 +19,7 @@ function selectPhotoCapabilities({referenceConfigured,generatedConfigured,genera
 // Process memory only (no DB, no file); empty after a restart, in which case the caption-only prompt below is used.
 const pendingShots=new Map(),recentShots=new Map(),settlingShots=new Map(),RECENT_SHOTS=4,PENDING_SHOTS=64,RECENT_SCOPES=128;
 const cleanShot=s=>typeof s==='string'&&s.trim()&&s.isWellFormed()?s.trim():null;
-// NONSELFIE 20261112 (Wyman 12:16 HKT via PM): inFrame travels with the composition; only an explicit false means the character is not in the photo.
+// NONSELFIE 20261112 (Man 12:16 HKT via PM): inFrame travels with the composition; only an explicit false means the character is not in the photo.
 const frameOf=x=>x===false?false:true;
 function rememberPhotoShot(accountId,operationId,shot,inFrame=true){const v=cleanShot(shot);if(!v||typeof operationId!=='string'||typeof accountId!=='string')return;pendingShots.delete(operationId);pendingShots.set(operationId,{accountId,shot:v,inFrame:frameOf(inFrame)});while(pendingShots.size>PENDING_SHOTS)pendingShots.delete(pendingShots.keys().next().value);}
 function takePhotoPlan(accountId,operationId){const v=pendingShots.get(operationId);pendingShots.delete(operationId);return v&&v.accountId===accountId?{shot:v.shot,inFrame:v.inFrame}:{shot:null,inFrame:true};}
@@ -31,7 +31,7 @@ function recentPhotoShots(scope){return (recentShots.get(shotScopeKey(scope))||[
 // CHANGE-04 C: instruction for the single extra in-character call when a requested photo could not be produced.
 // ALY-10 20261127: rewrite this instruction in positive terms. No blacklist or whitelist. Style examples are in DESIGN.md only, not a spoken script.
 const PHOTO_UNAVAILABLE_NOTE='本輪唔開新相工作。用角色語氣寫一句短嘅禮貌拒絕：下次先係而家唔比，唔係答應稍後再傳。禮貌拒絕，唔好變成道歉。寵物角色可以自然帶喵或汪，唔使每句都用；人類角色唔好加呢啲。不要自行編造沒有手機、相機、身體，或忙碌、不在場等原因。這不代表已經拍攝、嘗試拍攝或生成失敗，不要聲稱已嘗試、已生成、已傳送或對方已收到；不承諾稍後再影、再試或再傳，不解釋系統或後台原因。用你自己嘅說話，唔好用固定稿。';
-// APPEARANCE-SOL 20261111 (Wyman t1145u-t1152u, t1163u): every generated photo uses the attached reference AND the stored identity
+// APPEARANCE-SOL 20261111 (Man t1145u-t1152u, t1163u): every generated photo uses the attached reference AND the stored identity
 // description together; without a stored description nothing is generated (not_started).
 function compileGeneratedPhotoScene({scope,worldSnapshot,sceneClock,requestText,replyParts,photoShot=null,inFrame=true,appearancePrompt,inputMode,petContext}={}){
  if(inputMode==='pet_selected_reference_v1')return compilePetPhotoScene({scope,worldSnapshot,sceneClock,requestText,replyParts,photoShot,inFrame,petContext});
