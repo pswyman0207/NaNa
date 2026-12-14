@@ -1,8 +1,8 @@
 {
   "kind": "original16_interactions_qualification_v1",
   "matrixId": "ce2b5047-1147-5707-8c52-d55889438fbd",
-  "projectNumber": "82829645547",
-  "projectRef": "gen-lang-client-0845711959",
+  "projectNumber": "PROJECT-NUMBER-REDACTED",
+  "projectRef": "PROJECT-ID-REDACTED",
   "model": "gemini-3.8-flash-tts",
   "credentialPurpose": "existing_website_primary_gemini",
   "sourceCatalogCanonicalSha256": "76fee8e88628930ba1f8f5bbbe9682124ba0881058c69b829ffcf4e3a49a00b3",
