@@ -1,0 +1,9 @@
+*
+!Dockerfile
+!requirements-decoder.txt
+!build-decoder-identity.py
+!build-face-crop-identity.py
+!api/
+!api/**
+!source/
+!source/**

@@ -1,0 +1,11 @@
+'use strict';
+const {PHYSICAL_ROOT,assertProductionRoot}=require('../vendor/gemini-tts-native-credential-r2-review/source/physicalVoiceRoot');
+const {isCredentialBytes}=require('../vendor/voice-current28-review/source/keyFormat');
+const fail=()=>Object.assign(Error('TTS_CREDENTIAL_UNAVAILABLE'),{code:'TTS_CREDENTIAL_UNAVAILABLE'}),uuid=x=>typeof x==='string'&&/^[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12}$/.test(x)&&x!=='00000000-0000-0000-0000-000000000000';
+const exact=(v,keys)=>v&&typeof v==='object'&&!Array.isArray(v)&&Object.keys(v).length===keys.length&&keys.every(k=>Object.hasOwn(v,k));
+async function createCredentialPoolResolver({root=PHYSICAL_ROOT,io,catalogId}={}){
+ assertProductionRoot(root);if(typeof io?.run!=='function'||!uuid(catalogId))throw fail();let packet;const entries=new Map();
+ try{packet=await io.run({purpose:'pool_catalog_read',root,catalogId});if(!Buffer.isBuffer(packet)||packet.length>32768)throw fail();const v=JSON.parse(new TextDecoder('utf8',{fatal:true}).decode(packet));if(!exact(v,['version','entries'])||v.version!==1||!Array.isArray(v.entries)||v.entries.length<1||v.entries.length>8)throw fail();for(const e of v.entries){if(!exact(e,['credentialRef','projectRef','projectNumber','qualificationRef','file'])||!/^[A-Za-z0-9_-]{1,100}$/.test(e.credentialRef||'')||entries.has(e.credentialRef)||!/^[a-z][a-z0-9-]{4,28}[a-z0-9]$/.test(e.projectRef||'')||!/^[1-9][0-9]{0,19}$/.test(e.projectNumber||'')||!/^[A-Za-z0-9_-]{1,100}$/.test(e.qualificationRef||'')||e.file!=='gemini-api-key.dpapi'&&!(typeof e.file==='string'&&/^gemini-api-key-[a-f0-9-]{36}\.dpapi$/.test(e.file)&&uuid(e.file.slice(15,-6))))throw fail();entries.set(e.credentialRef,Object.freeze({...e}));}}catch{throw fail();}finally{packet?.fill(0);}
+ let closed=false;return Object.freeze({async resolve(selection){const e=entries.get(selection?.credentialRef);if(closed||!e||e.projectRef!==selection.projectRef||e.projectNumber!==selection.projectNumber||e.qualificationRef!==selection.qualificationRef)throw fail();let bytes;try{bytes=await io.run({purpose:'credential_ref_read',root,file:e.file});if(closed||!isCredentialBytes(bytes))throw fail();return{kind:'api_key',value:bytes.toString('ascii')};}catch{throw fail();}finally{bytes?.fill(0);}},close(){closed=true;entries.clear();}});
+}
+module.exports={createCredentialPoolResolver};

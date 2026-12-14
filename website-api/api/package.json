@@ -1,0 +1,16 @@
+{
+  "name": "nana-production-settings-scaffold",
+  "version": "0.1.0",
+  "private": true,
+  "type": "commonjs",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "scripts": {
+    "start": "node src/server.cjs"
+  },
+  "dependencies": {
+    "pg": "8.16.3",
+    "nodemailer": "10.2.1"
+  }
+}

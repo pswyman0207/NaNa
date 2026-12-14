@@ -1,0 +1,27 @@
+{
+  "provider": {
+    "model": "qwen3.8:27b-q4",
+    "visionEnabled": false,
+    "python": "C:/Users/USER-REDACTED",
+    "cmsFile": "nana-qwen-provider-v1.p7m"
+  },
+  "media": {
+    "enabled": true,
+    "galleryRoot": "C:/Users/USER-REDACTED",
+    "pythonExecutable": "C:/Users/USER-REDACTED",
+    "pythonSha256": "8e11f5c0c4cdea438059feea1b750721929433374b389674c8368ae8bfcbf525",
+    "decoderVersion": "Pillow-12.3.0"
+  },
+  "voice": {
+    "enabled": true,
+    "poolMetadata": {
+      "version": 2,
+      "purpose": "native_tier2_original16_v1"
+    },
+    "qualificationReceipts": [],
+    "profiles": [],
+    "parityEvidence": [],
+    "catalogId": "ce2b5047-1147-5707-8c52-d55889438fbd"
+  },
+  "freshQueueFile": "C:\\ProgramData\\NANA\\StandaloneWA\\fresh-wa-queue.sqlite"
+}

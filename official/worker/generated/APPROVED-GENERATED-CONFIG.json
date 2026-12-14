@@ -1,0 +1,127 @@
+{
+  "kind": "website_owned_generated_configuration_v1",
+  "provider": "existing_local_comfy",
+  "endpoint": "http://127.0.0.1:8188",
+  "sharedResourceRoot": "C:/Users/USER-REDACTED",
+  "pythonExecutable": "C:/ComfyUI_windows_portable/python_embeded/python.exe",
+  "pythonSha256": "ef8f51028ac5329641985112f8efb1c2d4c47c86b8011ddf7e6fae21e2b4e5a1",
+  "workflow": {
+    "1": {
+      "inputs": {
+        "unet_name": "NoctQ_V4_int8_convrot.safetensors",
+        "weight_dtype": "default"
+      },
+      "class_type": "UNETLoader"
+    },
+    "2": {
+      "inputs": {
+        "clip_name": "qwen3vl_8b_int8_convrot.safetensors",
+        "type": "qwen_image",
+        "device": "default"
+      },
+      "class_type": "CLIPLoader"
+    },
+    "3": {
+      "inputs": {
+        "vae_name": "qwen_image_2.1_vae_bf16.safetensors"
+      },
+      "class_type": "VAELoader"
+    },
+    "4": {
+      "inputs": {
+        "prompt": "",
+        "negative_prompt": "",
+        "resolution": 1024,
+        "clip": [
+          "2",
+          0
+        ],
+        "images.image_1": [
+          "10",
+          0
+        ],
+        "vae": [
+          "3",
+          0
+        ]
+      },
+      "class_type": "TextEncodeQwenImage21"
+    },
+    "5": {
+      "inputs": {
+        "width": 1032,
+        "height": 1536,
+        "batch_size": 1
+      },
+      "class_type": "EmptyLatentImage"
+    },
+    "6": {
+      "inputs": {
+        "seed": 0,
+        "steps": 25,
+        "cfg": 3,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "denoise": 1,
+        "model": [
+          "20",
+          0
+        ],
+        "positive": [
+          "4",
+          0
+        ],
+        "negative": [
+          "4",
+          1
+        ],
+        "latent_image": [
+          "5",
+          0
+        ]
+      },
+      "class_type": "KSampler"
+    },
+    "7": {
+      "inputs": {
+        "samples": [
+          "6",
+          0
+        ],
+        "vae": [
+          "3",
+          0
+        ]
+      },
+      "class_type": "VAEDecode"
+    },
+    "8": {
+      "inputs": {
+        "filename_prefix": "NANA_WEBSITE_PENDING",
+        "images": [
+          "7",
+          0
+        ]
+      },
+      "class_type": "SaveImage"
+    },
+    "10": {
+      "inputs": {
+        "image": "REFERENCE_IMAGE_TO_REPLACE.png"
+      },
+      "class_type": "LoadImage"
+    },
+    "20": {
+      "class_type": "LoraLoaderModelOnly",
+      "inputs": {
+        "model": [
+          "1",
+          0
+        ],
+        "lora_name": "Qwen_Image21_photo_aesthetics_v2.safetensors",
+        "strength_model": 0.36
+      }
+    }
+  },
+  "workflowHash": "cf888e06481d021d12c01467d781aafa1444e768ace6980e5fb458caa0dbd185"
+}

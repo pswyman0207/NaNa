@@ -1,0 +1,1 @@
+'use strict';const path=require('node:path');const PHYSICAL_ROOT='C:/Users/USER-REDACTED';function assertProductionRoot(root){if(root!==PHYSICAL_ROOT||path.resolve(root)!==root)throw Object.assign(Error('TTS_PHYSICAL_ROOT_REQUIRED'),{code:'TTS_PHYSICAL_ROOT_REQUIRED'});return root;}module.exports={PHYSICAL_ROOT,assertProductionRoot};

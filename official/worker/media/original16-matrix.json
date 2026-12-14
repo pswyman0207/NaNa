@@ -1,0 +1,643 @@
+{
+  "kind": "original16_interactions_qualification_v1",
+  "matrixId": "ce2b5047-1147-5707-8c52-d55889438fbd",
+  "projectNumber": "82829645547",
+  "projectRef": "gen-lang-client-0845711959",
+  "model": "gemini-3.8-flash-tts",
+  "credentialPurpose": "existing_website_primary_gemini",
+  "sourceCatalogCanonicalSha256": "76fee8e88628930ba1f8f5bbbe9682124ba0881058c69b829ffcf4e3a49a00b3",
+  "publicTranscript": "早晨，今日慢慢嚟，記得畀自己抖一抖。",
+  "publicTranscriptSha256": "2ba4f425dd004ea06909296defc53ff41025f21869223f7146f4f5197b5a84fb",
+  "entries": [
+    {
+      "sourceIdentity": {
+        "voiceProfileId": "nana-gemini38-zephyr-yue-hk-v1",
+        "profileVersion": 2,
+        "definitionHash": "a1c7b121bb0ccfd7f8d66969a0b811556fd8e06e0f8621343b44c37db3276daa"
+      },
+      "candidate": {
+        "voiceProfileId": "nana-gemini38-zephyr-yue-hk-v1",
+        "profileVersion": 3,
+        "definitionHash": "33a0de99a2bdc9e09fb2794dd90f27d1ae5d1d37400b8fa90321ad77f9df39ff",
+        "definition": {
+          "provider": "Google Gemini API",
+          "apiVersion": "v1beta",
+          "apiMethod": "interactions",
+          "model": "gemini-3.8-flash-tts",
+          "voiceId": "Zephyr",
+          "language": "yue-HK",
+          "styleVersion": "nana-voice-natural-hk-v1",
+          "stylePrompt": "Speak only in authentic Hong Kong Cantonese (yue-HK), using the supplied text verbatim. Sound natural, friendly and conversational, with a comfortable everyday pace and clear pronunciation. Use the selected voice's natural pitch. Do not impersonate a named person or introduce a personal backstory. Do not add words, sound effects, music, laughter or non-speech vocalizations. Do not read these instructions aloud.",
+          "stylePromptHash": "202a22b764a9e0d39c1e94ea98742f10224c415a7ec6032b890519f023d3df6b",
+          "fallback": "forbidden"
+        },
+        "verification": {
+          "transportParityVerified": false,
+          "stylePayloadVerified": false,
+          "runtimeDefinitionVerified": false
+        },
+        "sourceIdentity": {
+          "voiceProfileId": "nana-gemini38-zephyr-yue-hk-v1",
+          "profileVersion": 2,
+          "definitionHash": "a1c7b121bb0ccfd7f8d66969a0b811556fd8e06e0f8621343b44c37db3276daa"
+        }
+      },
+      "operationId": "9f833b4b-762f-515f-838f-9e096c77b0c7",
+      "plannedRequestSha256": "f9756cc0ed518220ffbfde58dfeb792ba16a53b52df57f92613533543557d3f1",
+      "requestEvidenceKind": "planned_exact_builder_output_not_dispatch_capture",
+      "qualificationState": "not_started",
+      "productionReady": false
+    },
+    {
+      "sourceIdentity": {
+        "voiceProfileId": "nana-gemini38-kore-yue-hk-v1",
+        "profileVersion": 2,
+        "definitionHash": "5c9137b2a70d28d7c8a88ae3db22415bda2806046da7473155ee51252a25c1e2"
+      },
+      "candidate": {
+        "voiceProfileId": "nana-gemini38-kore-yue-hk-v1",
+        "profileVersion": 3,
+        "definitionHash": "cefbded25d3de0fa21a147d684c2b39f67afe3368417ac5828aa2afa60070652",
+        "definition": {
+          "provider": "Google Gemini API",
+          "apiVersion": "v1beta",
+          "apiMethod": "interactions",
+          "model": "gemini-3.8-flash-tts",
+          "voiceId": "Kore",
+          "language": "yue-HK",
+          "styleVersion": "nana-voice-natural-hk-v1",
+          "stylePrompt": "Speak only in authentic Hong Kong Cantonese (yue-HK), using the supplied text verbatim. Sound natural, friendly and conversational, with a comfortable everyday pace and clear pronunciation. Use the selected voice's natural pitch. Do not impersonate a named person or introduce a personal backstory. Do not add words, sound effects, music, laughter or non-speech vocalizations. Do not read these instructions aloud.",
+          "stylePromptHash": "202a22b764a9e0d39c1e94ea98742f10224c415a7ec6032b890519f023d3df6b",
+          "fallback": "forbidden"
+        },
+        "verification": {
+          "transportParityVerified": false,
+          "stylePayloadVerified": false,
+          "runtimeDefinitionVerified": false
+        },
+        "sourceIdentity": {
+          "voiceProfileId": "nana-gemini38-kore-yue-hk-v1",
+          "profileVersion": 2,
+          "definitionHash": "5c9137b2a70d28d7c8a88ae3db22415bda2806046da7473155ee51252a25c1e2"
+        }
+      },
+      "operationId": "8a0d31cb-da30-561e-af59-bebd97feca51",
+      "plannedRequestSha256": "01092312d2d65016aa67d7226bc04590bc123f2782067b4b0b4b21cea9071bc6",
+      "requestEvidenceKind": "planned_exact_builder_output_not_dispatch_capture",
+      "qualificationState": "not_started",
+      "productionReady": false
+    },
+    {
+      "sourceIdentity": {
+        "voiceProfileId": "nana-gemini38-leda-yue-hk-v1",
+        "profileVersion": 2,
+        "definitionHash": "7590d94a1aec6973ccc6a37b86f90230951169fc6d8dd8ca52116f4a73e958c2"
+      },
+      "candidate": {
+        "voiceProfileId": "nana-gemini38-leda-yue-hk-v1",
+        "profileVersion": 3,
+        "definitionHash": "c4dae95aa8bc8fc03f2a02ea31160cbdb001c31453fc2bf46c3b2a2d1cfbfdb1",
+        "definition": {
+          "provider": "Google Gemini API",
+          "apiVersion": "v1beta",
+          "apiMethod": "interactions",
+          "model": "gemini-3.8-flash-tts",
+          "voiceId": "Leda",
+          "language": "yue-HK",
+          "styleVersion": "nana-voice-natural-hk-v1",
+          "stylePrompt": "Speak only in authentic Hong Kong Cantonese (yue-HK), using the supplied text verbatim. Sound natural, friendly and conversational, with a comfortable everyday pace and clear pronunciation. Use the selected voice's natural pitch. Do not impersonate a named person or introduce a personal backstory. Do not add words, sound effects, music, laughter or non-speech vocalizations. Do not read these instructions aloud.",
+          "stylePromptHash": "202a22b764a9e0d39c1e94ea98742f10224c415a7ec6032b890519f023d3df6b",
+          "fallback": "forbidden"
+        },
+        "verification": {
+          "transportParityVerified": false,
+          "stylePayloadVerified": false,
+          "runtimeDefinitionVerified": false
+        },
+        "sourceIdentity": {
+          "voiceProfileId": "nana-gemini38-leda-yue-hk-v1",
+          "profileVersion": 2,
+          "definitionHash": "7590d94a1aec6973ccc6a37b86f90230951169fc6d8dd8ca52116f4a73e958c2"
+        }
+      },
+      "operationId": "a27e829a-6eca-5427-af37-61eeb7473992",
+      "plannedRequestSha256": "106c92b97af33240d8bf9dfb8fd8a8d3ed5b9080836b882caf6f7ff47a9d2703",
+      "requestEvidenceKind": "planned_exact_builder_output_not_dispatch_capture",
+      "qualificationState": "not_started",
+      "productionReady": false
+    },
+    {
+      "sourceIdentity": {
+        "voiceProfileId": "nana-gemini38-aoede-yue-hk-v1",
+        "profileVersion": 2,
+        "definitionHash": "a2ffb2173d07aaf80d7e61b4b6150589ec968cb0bef422f0c87bea8c1573f194"
+      },
+      "candidate": {
+        "voiceProfileId": "nana-gemini38-aoede-yue-hk-v1",
+        "profileVersion": 3,
+        "definitionHash": "4d5ecbb8ac954a0d5cf9a4575fe627e85f4b6cc724824a90b191ee483387ff67",
+        "definition": {
+          "provider": "Google Gemini API",
+          "apiVersion": "v1beta",
+          "apiMethod": "interactions",
+          "model": "gemini-3.8-flash-tts",
+          "voiceId": "Aoede",
+          "language": "yue-HK",
+          "styleVersion": "nana-voice-natural-hk-v1",
+          "stylePrompt": "Speak only in authentic Hong Kong Cantonese (yue-HK), using the supplied text verbatim. Sound natural, friendly and conversational, with a comfortable everyday pace and clear pronunciation. Use the selected voice's natural pitch. Do not impersonate a named person or introduce a personal backstory. Do not add words, sound effects, music, laughter or non-speech vocalizations. Do not read these instructions aloud.",
+          "stylePromptHash": "202a22b764a9e0d39c1e94ea98742f10224c415a7ec6032b890519f023d3df6b",
+          "fallback": "forbidden"
+        },
+        "verification": {
+          "transportParityVerified": false,
+          "stylePayloadVerified": false,
+          "runtimeDefinitionVerified": false
+        },
+        "sourceIdentity": {
+          "voiceProfileId": "nana-gemini38-aoede-yue-hk-v1",
+          "profileVersion": 2,
+          "definitionHash": "a2ffb2173d07aaf80d7e61b4b6150589ec968cb0bef422f0c87bea8c1573f194"
+        }
+      },
+      "operationId": "0c1571ac-b435-58dc-9130-632a27659337",
+      "plannedRequestSha256": "d71d53c68cb8c3332fef7b9307400e0e4ea567ed4809d71ebca341f1fff8bb8e",
+      "requestEvidenceKind": "planned_exact_builder_output_not_dispatch_capture",
+      "qualificationState": "not_started",
+      "productionReady": false
+    },
+    {
+      "sourceIdentity": {
+        "voiceProfileId": "nana-gemini38-callirrhoe-yue-hk-v1",
+        "profileVersion": 2,
+        "definitionHash": "2548435642a49281a5312b0a6ca35a2b072c74695be01e87cbd404e10825c4ad"
+      },
+      "candidate": {
+        "voiceProfileId": "nana-gemini38-callirrhoe-yue-hk-v1",
+        "profileVersion": 3,
+        "definitionHash": "b3a29aad044f925255e8f9edd76ae817121137f108797bdea0d0a935b371ed2c",
+        "definition": {
+          "provider": "Google Gemini API",
+          "apiVersion": "v1beta",
+          "apiMethod": "interactions",
+          "model": "gemini-3.8-flash-tts",
+          "voiceId": "Callirrhoe",
+          "language": "yue-HK",
+          "styleVersion": "nana-voice-natural-hk-v1",
+          "stylePrompt": "Speak only in authentic Hong Kong Cantonese (yue-HK), using the supplied text verbatim. Sound natural, friendly and conversational, with a comfortable everyday pace and clear pronunciation. Use the selected voice's natural pitch. Do not impersonate a named person or introduce a personal backstory. Do not add words, sound effects, music, laughter or non-speech vocalizations. Do not read these instructions aloud.",
+          "stylePromptHash": "202a22b764a9e0d39c1e94ea98742f10224c415a7ec6032b890519f023d3df6b",
+          "fallback": "forbidden"
+        },
+        "verification": {
+          "transportParityVerified": false,
+          "stylePayloadVerified": false,
+          "runtimeDefinitionVerified": false
+        },
+        "sourceIdentity": {
+          "voiceProfileId": "nana-gemini38-callirrhoe-yue-hk-v1",
+          "profileVersion": 2,
+          "definitionHash": "2548435642a49281a5312b0a6ca35a2b072c74695be01e87cbd404e10825c4ad"
+        }
+      },
+      "operationId": "60f6efa2-90bb-5953-b551-50c146517d89",
+      "plannedRequestSha256": "80740152876ca6f7da9404a70f5e6cea4ed4c6ab52520916a555e411b7a5d58c",
+      "requestEvidenceKind": "planned_exact_builder_output_not_dispatch_capture",
+      "qualificationState": "not_started",
+      "productionReady": false
+    },
+    {
+      "sourceIdentity": {
+        "voiceProfileId": "nana-gemini38-autonoe-yue-hk-v1",
+        "profileVersion": 2,
+        "definitionHash": "f231efe0ab76363755554dd6fbc6048e71cb6916a57b31e053610867614c6ed7"
+      },
+      "candidate": {
+        "voiceProfileId": "nana-gemini38-autonoe-yue-hk-v1",
+        "profileVersion": 3,
+        "definitionHash": "bf55da3dd66911f242fa5544ed915b3fd8768f853cb3d0ed0faafafac66f6518",
+        "definition": {
+          "provider": "Google Gemini API",
+          "apiVersion": "v1beta",
+          "apiMethod": "interactions",
+          "model": "gemini-3.8-flash-tts",
+          "voiceId": "Autonoe",
+          "language": "yue-HK",
+          "styleVersion": "nana-voice-natural-hk-v1",
+          "stylePrompt": "Speak only in authentic Hong Kong Cantonese (yue-HK), using the supplied text verbatim. Sound natural, friendly and conversational, with a comfortable everyday pace and clear pronunciation. Use the selected voice's natural pitch. Do not impersonate a named person or introduce a personal backstory. Do not add words, sound effects, music, laughter or non-speech vocalizations. Do not read these instructions aloud.",
+          "stylePromptHash": "202a22b764a9e0d39c1e94ea98742f10224c415a7ec6032b890519f023d3df6b",
+          "fallback": "forbidden"
+        },
+        "verification": {
+          "transportParityVerified": false,
+          "stylePayloadVerified": false,
+          "runtimeDefinitionVerified": false
+        },
+        "sourceIdentity": {
+          "voiceProfileId": "nana-gemini38-autonoe-yue-hk-v1",
+          "profileVersion": 2,
+          "definitionHash": "f231efe0ab76363755554dd6fbc6048e71cb6916a57b31e053610867614c6ed7"
+        }
+      },
+      "operationId": "bd79df88-37d2-5628-812a-2d5e1ce57464",
+      "plannedRequestSha256": "bc4d81feebe1851ee97f395229d3b902ccecbad8bff61d8d79e45aa37ddc6d55",
+      "requestEvidenceKind": "planned_exact_builder_output_not_dispatch_capture",
+      "qualificationState": "not_started",
+      "productionReady": false
+    },
+    {
+      "sourceIdentity": {
+        "voiceProfileId": "nana-gemini38-despina-yue-hk-v1",
+        "profileVersion": 2,
+        "definitionHash": "83bef9ff5fb9f198848f02cdb9ba0bfe9bd9d2deee22e3c89ab7d3efa254c395"
+      },
+      "candidate": {
+        "voiceProfileId": "nana-gemini38-despina-yue-hk-v1",
+        "profileVersion": 3,
+        "definitionHash": "4d313a6712a2873ded68b6b629dc8ce07680fb423073ea90e95418f10078044e",
+        "definition": {
+          "provider": "Google Gemini API",
+          "apiVersion": "v1beta",
+          "apiMethod": "interactions",
+          "model": "gemini-3.8-flash-tts",
+          "voiceId": "Despina",
+          "language": "yue-HK",
+          "styleVersion": "nana-voice-natural-hk-v1",
+          "stylePrompt": "Speak only in authentic Hong Kong Cantonese (yue-HK), using the supplied text verbatim. Sound natural, friendly and conversational, with a comfortable everyday pace and clear pronunciation. Use the selected voice's natural pitch. Do not impersonate a named person or introduce a personal backstory. Do not add words, sound effects, music, laughter or non-speech vocalizations. Do not read these instructions aloud.",
+          "stylePromptHash": "202a22b764a9e0d39c1e94ea98742f10224c415a7ec6032b890519f023d3df6b",
+          "fallback": "forbidden"
+        },
+        "verification": {
+          "transportParityVerified": false,
+          "stylePayloadVerified": false,
+          "runtimeDefinitionVerified": false
+        },
+        "sourceIdentity": {
+          "voiceProfileId": "nana-gemini38-despina-yue-hk-v1",
+          "profileVersion": 2,
+          "definitionHash": "83bef9ff5fb9f198848f02cdb9ba0bfe9bd9d2deee22e3c89ab7d3efa254c395"
+        }
+      },
+      "operationId": "4dc7ee4e-6016-594a-9a7e-a83462c5078f",
+      "plannedRequestSha256": "2dc7091fc6af2f07a8e9d2d31aa288b89ff3de58573682277e5f449e987ae641",
+      "requestEvidenceKind": "planned_exact_builder_output_not_dispatch_capture",
+      "qualificationState": "not_started",
+      "productionReady": false
+    },
+    {
+      "sourceIdentity": {
+        "voiceProfileId": "nana-gemini38-erinome-yue-hk-v1",
+        "profileVersion": 2,
+        "definitionHash": "6e03611322ce60cd13143dd6e4e9c5340d9aad75b7d5af74e102d4fd5d84a37f"
+      },
+      "candidate": {
+        "voiceProfileId": "nana-gemini38-erinome-yue-hk-v1",
+        "profileVersion": 3,
+        "definitionHash": "0688e3e746f6d0e68366a718b620e8bffc3cd9341b372084b40a9a8c33e909e1",
+        "definition": {
+          "provider": "Google Gemini API",
+          "apiVersion": "v1beta",
+          "apiMethod": "interactions",
+          "model": "gemini-3.8-flash-tts",
+          "voiceId": "Erinome",
+          "language": "yue-HK",
+          "styleVersion": "nana-voice-natural-hk-v1",
+          "stylePrompt": "Speak only in authentic Hong Kong Cantonese (yue-HK), using the supplied text verbatim. Sound natural, friendly and conversational, with a comfortable everyday pace and clear pronunciation. Use the selected voice's natural pitch. Do not impersonate a named person or introduce a personal backstory. Do not add words, sound effects, music, laughter or non-speech vocalizations. Do not read these instructions aloud.",
+          "stylePromptHash": "202a22b764a9e0d39c1e94ea98742f10224c415a7ec6032b890519f023d3df6b",
+          "fallback": "forbidden"
+        },
+        "verification": {
+          "transportParityVerified": false,
+          "stylePayloadVerified": false,
+          "runtimeDefinitionVerified": false
+        },
+        "sourceIdentity": {
+          "voiceProfileId": "nana-gemini38-erinome-yue-hk-v1",
+          "profileVersion": 2,
+          "definitionHash": "6e03611322ce60cd13143dd6e4e9c5340d9aad75b7d5af74e102d4fd5d84a37f"
+        }
+      },
+      "operationId": "f1c32b20-8e3f-5c80-9b65-3b66f9800e25",
+      "plannedRequestSha256": "7d6b9609f6ce6eda8a4f0ebb359db234641d00092524001c8f59daa7005329e1",
+      "requestEvidenceKind": "planned_exact_builder_output_not_dispatch_capture",
+      "qualificationState": "not_started",
+      "productionReady": false
+    },
+    {
+      "sourceIdentity": {
+        "voiceProfileId": "nana-gemini38-puck-yue-hk-v1",
+        "profileVersion": 2,
+        "definitionHash": "7b65a473bee6cf19b16a820bf605af65dd44eed8f57209a0cb8a0ce141c035e8"
+      },
+      "candidate": {
+        "voiceProfileId": "nana-gemini38-puck-yue-hk-v1",
+        "profileVersion": 3,
+        "definitionHash": "88a27ca7e0f5de77b5e0010a8f3fb26a0962fa413f0c243f8ef684b30845b320",
+        "definition": {
+          "provider": "Google Gemini API",
+          "apiVersion": "v1beta",
+          "apiMethod": "interactions",
+          "model": "gemini-3.8-flash-tts",
+          "voiceId": "Puck",
+          "language": "yue-HK",
+          "styleVersion": "nana-voice-natural-hk-v1",
+          "stylePrompt": "Speak only in authentic Hong Kong Cantonese (yue-HK), using the supplied text verbatim. Sound natural, friendly and conversational, with a comfortable everyday pace and clear pronunciation. Use the selected voice's natural pitch. Do not impersonate a named person or introduce a personal backstory. Do not add words, sound effects, music, laughter or non-speech vocalizations. Do not read these instructions aloud.",
+          "stylePromptHash": "202a22b764a9e0d39c1e94ea98742f10224c415a7ec6032b890519f023d3df6b",
+          "fallback": "forbidden"
+        },
+        "verification": {
+          "transportParityVerified": false,
+          "stylePayloadVerified": false,
+          "runtimeDefinitionVerified": false
+        },
+        "sourceIdentity": {
+          "voiceProfileId": "nana-gemini38-puck-yue-hk-v1",
+          "profileVersion": 2,
+          "definitionHash": "7b65a473bee6cf19b16a820bf605af65dd44eed8f57209a0cb8a0ce141c035e8"
+        }
+      },
+      "operationId": "c95e9201-2db5-5dee-abe1-a55d7263b3ac",
+      "plannedRequestSha256": "bf1ef1a55805b7ae85b7b51a275082309e9e03872e1f1d8aeb576426a5edf884",
+      "requestEvidenceKind": "planned_exact_builder_output_not_dispatch_capture",
+      "qualificationState": "not_started",
+      "productionReady": false
+    },
+    {
+      "sourceIdentity": {
+        "voiceProfileId": "nana-gemini38-charon-yue-hk-v1",
+        "profileVersion": 2,
+        "definitionHash": "d70906d249c7ea0df45ab3959a344e9aa18562185bb650df3923274b9e740ab4"
+      },
+      "candidate": {
+        "voiceProfileId": "nana-gemini38-charon-yue-hk-v1",
+        "profileVersion": 3,
+        "definitionHash": "45d9aceffc0fcf1764f9d03b9caad0703548eee12e68472b22b0430fceb71e25",
+        "definition": {
+          "provider": "Google Gemini API",
+          "apiVersion": "v1beta",
+          "apiMethod": "interactions",
+          "model": "gemini-3.8-flash-tts",
+          "voiceId": "Charon",
+          "language": "yue-HK",
+          "styleVersion": "nana-voice-natural-hk-v1",
+          "stylePrompt": "Speak only in authentic Hong Kong Cantonese (yue-HK), using the supplied text verbatim. Sound natural, friendly and conversational, with a comfortable everyday pace and clear pronunciation. Use the selected voice's natural pitch. Do not impersonate a named person or introduce a personal backstory. Do not add words, sound effects, music, laughter or non-speech vocalizations. Do not read these instructions aloud.",
+          "stylePromptHash": "202a22b764a9e0d39c1e94ea98742f10224c415a7ec6032b890519f023d3df6b",
+          "fallback": "forbidden"
+        },
+        "verification": {
+          "transportParityVerified": false,
+          "stylePayloadVerified": false,
+          "runtimeDefinitionVerified": false
+        },
+        "sourceIdentity": {
+          "voiceProfileId": "nana-gemini38-charon-yue-hk-v1",
+          "profileVersion": 2,
+          "definitionHash": "d70906d249c7ea0df45ab3959a344e9aa18562185bb650df3923274b9e740ab4"
+        }
+      },
+      "operationId": "48b7b018-f46e-59a7-9f1f-f0833125fe1e",
+      "plannedRequestSha256": "4a34db7aa4c36b9f008ea97bc9536dc96a948e6e9a9d6ecf777c222475e79510",
+      "requestEvidenceKind": "planned_exact_builder_output_not_dispatch_capture",
+      "qualificationState": "not_started",
+      "productionReady": false
+    },
+    {
+      "sourceIdentity": {
+        "voiceProfileId": "nana-gemini38-fenrir-yue-hk-v1",
+        "profileVersion": 2,
+        "definitionHash": "406213938234a3c07025a5ef6f8fadb31d6adc3c9c9eb75254ef1810de24b68d"
+      },
+      "candidate": {
+        "voiceProfileId": "nana-gemini38-fenrir-yue-hk-v1",
+        "profileVersion": 3,
+        "definitionHash": "7a9ed11e4d81ed2c9e1f8a10169ea3f6073c8a63bcf756293d9942484c2cd14e",
+        "definition": {
+          "provider": "Google Gemini API",
+          "apiVersion": "v1beta",
+          "apiMethod": "interactions",
+          "model": "gemini-3.8-flash-tts",
+          "voiceId": "Fenrir",
+          "language": "yue-HK",
+          "styleVersion": "nana-voice-natural-hk-v1",
+          "stylePrompt": "Speak only in authentic Hong Kong Cantonese (yue-HK), using the supplied text verbatim. Sound natural, friendly and conversational, with a comfortable everyday pace and clear pronunciation. Use the selected voice's natural pitch. Do not impersonate a named person or introduce a personal backstory. Do not add words, sound effects, music, laughter or non-speech vocalizations. Do not read these instructions aloud.",
+          "stylePromptHash": "202a22b764a9e0d39c1e94ea98742f10224c415a7ec6032b890519f023d3df6b",
+          "fallback": "forbidden"
+        },
+        "verification": {
+          "transportParityVerified": false,
+          "stylePayloadVerified": false,
+          "runtimeDefinitionVerified": false
+        },
+        "sourceIdentity": {
+          "voiceProfileId": "nana-gemini38-fenrir-yue-hk-v1",
+          "profileVersion": 2,
+          "definitionHash": "406213938234a3c07025a5ef6f8fadb31d6adc3c9c9eb75254ef1810de24b68d"
+        }
+      },
+      "operationId": "0acdcb75-5ade-5c2d-85dc-0c7a7e20876c",
+      "plannedRequestSha256": "23834a1f77964576ee965b7983812d681971cf2d053de58aca0c72a4ef2a543e",
+      "requestEvidenceKind": "planned_exact_builder_output_not_dispatch_capture",
+      "qualificationState": "not_started",
+      "productionReady": false
+    },
+    {
+      "sourceIdentity": {
+        "voiceProfileId": "nana-gemini38-orus-yue-hk-v1",
+        "profileVersion": 2,
+        "definitionHash": "271045ecfda2efc5c6ac7cf50eb4dae76a2b1b840a58ba0a14026844cdbf7c70"
+      },
+      "candidate": {
+        "voiceProfileId": "nana-gemini38-orus-yue-hk-v1",
+        "profileVersion": 3,
+        "definitionHash": "1befdc0e273384404730794aa8ae306c9887ab9be7f2180073ca9a90b70b6bd9",
+        "definition": {
+          "provider": "Google Gemini API",
+          "apiVersion": "v1beta",
+          "apiMethod": "interactions",
+          "model": "gemini-3.8-flash-tts",
+          "voiceId": "Orus",
+          "language": "yue-HK",
+          "styleVersion": "nana-voice-natural-hk-v1",
+          "stylePrompt": "Speak only in authentic Hong Kong Cantonese (yue-HK), using the supplied text verbatim. Sound natural, friendly and conversational, with a comfortable everyday pace and clear pronunciation. Use the selected voice's natural pitch. Do not impersonate a named person or introduce a personal backstory. Do not add words, sound effects, music, laughter or non-speech vocalizations. Do not read these instructions aloud.",
+          "stylePromptHash": "202a22b764a9e0d39c1e94ea98742f10224c415a7ec6032b890519f023d3df6b",
+          "fallback": "forbidden"
+        },
+        "verification": {
+          "transportParityVerified": false,
+          "stylePayloadVerified": false,
+          "runtimeDefinitionVerified": false
+        },
+        "sourceIdentity": {
+          "voiceProfileId": "nana-gemini38-orus-yue-hk-v1",
+          "profileVersion": 2,
+          "definitionHash": "271045ecfda2efc5c6ac7cf50eb4dae76a2b1b840a58ba0a14026844cdbf7c70"
+        }
+      },
+      "operationId": "e5f8e4d9-b618-575a-99d5-62401c66f4c1",
+      "plannedRequestSha256": "e19435704a0cb61d13f40dd49749f054a1d3d036b84844bf779be4833f724798",
+      "requestEvidenceKind": "planned_exact_builder_output_not_dispatch_capture",
+      "qualificationState": "not_started",
+      "productionReady": false
+    },
+    {
+      "sourceIdentity": {
+        "voiceProfileId": "nana-gemini38-enceladus-yue-hk-v1",
+        "profileVersion": 2,
+        "definitionHash": "a0840dae0e97595e3b683ca4b6e95461e179c8d15a032bb69ed380666651e9e3"
+      },
+      "candidate": {
+        "voiceProfileId": "nana-gemini38-enceladus-yue-hk-v1",
+        "profileVersion": 3,
+        "definitionHash": "78ee552556ae1e2de487d2cbbfb34434e0b36da4ebcdd7320020418cd60ab65d",
+        "definition": {
+          "provider": "Google Gemini API",
+          "apiVersion": "v1beta",
+          "apiMethod": "interactions",
+          "model": "gemini-3.8-flash-tts",
+          "voiceId": "Enceladus",
+          "language": "yue-HK",
+          "styleVersion": "nana-voice-natural-hk-v1",
+          "stylePrompt": "Speak only in authentic Hong Kong Cantonese (yue-HK), using the supplied text verbatim. Sound natural, friendly and conversational, with a comfortable everyday pace and clear pronunciation. Use the selected voice's natural pitch. Do not impersonate a named person or introduce a personal backstory. Do not add words, sound effects, music, laughter or non-speech vocalizations. Do not read these instructions aloud.",
+          "stylePromptHash": "202a22b764a9e0d39c1e94ea98742f10224c415a7ec6032b890519f023d3df6b",
+          "fallback": "forbidden"
+        },
+        "verification": {
+          "transportParityVerified": false,
+          "stylePayloadVerified": false,
+          "runtimeDefinitionVerified": false
+        },
+        "sourceIdentity": {
+          "voiceProfileId": "nana-gemini38-enceladus-yue-hk-v1",
+          "profileVersion": 2,
+          "definitionHash": "a0840dae0e97595e3b683ca4b6e95461e179c8d15a032bb69ed380666651e9e3"
+        }
+      },
+      "operationId": "111426de-2a53-56c6-b76b-7118ef7d232e",
+      "plannedRequestSha256": "e0748c2737f13675ff0210a1f9b311f83f214497e511f43442bf976569c9b86a",
+      "requestEvidenceKind": "planned_exact_builder_output_not_dispatch_capture",
+      "qualificationState": "not_started",
+      "productionReady": false
+    },
+    {
+      "sourceIdentity": {
+        "voiceProfileId": "nana-gemini38-iapetus-yue-hk-v1",
+        "profileVersion": 2,
+        "definitionHash": "c30a77a3761c47610b705567d72af9b6a140e542553373d487dcb23d76837229"
+      },
+      "candidate": {
+        "voiceProfileId": "nana-gemini38-iapetus-yue-hk-v1",
+        "profileVersion": 3,
+        "definitionHash": "35e8e5d973105fd6b1958631368982ed6c49fe2e64a19c8e918dab8db56684b6",
+        "definition": {
+          "provider": "Google Gemini API",
+          "apiVersion": "v1beta",
+          "apiMethod": "interactions",
+          "model": "gemini-3.8-flash-tts",
+          "voiceId": "Iapetus",
+          "language": "yue-HK",
+          "styleVersion": "nana-voice-natural-hk-v1",
+          "stylePrompt": "Speak only in authentic Hong Kong Cantonese (yue-HK), using the supplied text verbatim. Sound natural, friendly and conversational, with a comfortable everyday pace and clear pronunciation. Use the selected voice's natural pitch. Do not impersonate a named person or introduce a personal backstory. Do not add words, sound effects, music, laughter or non-speech vocalizations. Do not read these instructions aloud.",
+          "stylePromptHash": "202a22b764a9e0d39c1e94ea98742f10224c415a7ec6032b890519f023d3df6b",
+          "fallback": "forbidden"
+        },
+        "verification": {
+          "transportParityVerified": false,
+          "stylePayloadVerified": false,
+          "runtimeDefinitionVerified": false
+        },
+        "sourceIdentity": {
+          "voiceProfileId": "nana-gemini38-iapetus-yue-hk-v1",
+          "profileVersion": 2,
+          "definitionHash": "c30a77a3761c47610b705567d72af9b6a140e542553373d487dcb23d76837229"
+        }
+      },
+      "operationId": "d5c60fb3-c313-5063-a910-19e0ab55bfac",
+      "plannedRequestSha256": "7feab05d9659d4e9f9bcb5d7db5dc8ccf07e71837d83447384da756534e22cb3",
+      "requestEvidenceKind": "planned_exact_builder_output_not_dispatch_capture",
+      "qualificationState": "not_started",
+      "productionReady": false
+    },
+    {
+      "sourceIdentity": {
+        "voiceProfileId": "nana-gemini38-umbriel-yue-hk-v1",
+        "profileVersion": 2,
+        "definitionHash": "b2531dd2221460005a219f2a47035170819fed6f0fd5510fa05a4926cf0d33fb"
+      },
+      "candidate": {
+        "voiceProfileId": "nana-gemini38-umbriel-yue-hk-v1",
+        "profileVersion": 3,
+        "definitionHash": "716067434386936b4e0f20a6f89ff297f43808ca440ad9efc62edcd797230f55",
+        "definition": {
+          "provider": "Google Gemini API",
+          "apiVersion": "v1beta",
+          "apiMethod": "interactions",
+          "model": "gemini-3.8-flash-tts",
+          "voiceId": "Umbriel",
+          "language": "yue-HK",
+          "styleVersion": "nana-voice-natural-hk-v1",
+          "stylePrompt": "Speak only in authentic Hong Kong Cantonese (yue-HK), using the supplied text verbatim. Sound natural, friendly and conversational, with a comfortable everyday pace and clear pronunciation. Use the selected voice's natural pitch. Do not impersonate a named person or introduce a personal backstory. Do not add words, sound effects, music, laughter or non-speech vocalizations. Do not read these instructions aloud.",
+          "stylePromptHash": "202a22b764a9e0d39c1e94ea98742f10224c415a7ec6032b890519f023d3df6b",
+          "fallback": "forbidden"
+        },
+        "verification": {
+          "transportParityVerified": false,
+          "stylePayloadVerified": false,
+          "runtimeDefinitionVerified": false
+        },
+        "sourceIdentity": {
+          "voiceProfileId": "nana-gemini38-umbriel-yue-hk-v1",
+          "profileVersion": 2,
+          "definitionHash": "b2531dd2221460005a219f2a47035170819fed6f0fd5510fa05a4926cf0d33fb"
+        }
+      },
+      "operationId": "098c7de0-def3-576e-ad77-3906883a4a73",
+      "plannedRequestSha256": "75c52955b3d32687a2b2062ea70abf9948e629445a31fa10f85767407aedd20d",
+      "requestEvidenceKind": "planned_exact_builder_output_not_dispatch_capture",
+      "qualificationState": "not_started",
+      "productionReady": false
+    },
+    {
+      "sourceIdentity": {
+        "voiceProfileId": "nana-gemini38-algieba-yue-hk-v1",
+        "profileVersion": 2,
+        "definitionHash": "206ea077d528d1f686b2229d8a2282e8187c034753bc9080ecc49ac2599d9b14"
+      },
+      "candidate": {
+        "voiceProfileId": "nana-gemini38-algieba-yue-hk-v1",
+        "profileVersion": 3,
+        "definitionHash": "308217fe1ebac7cf6c81239c57885b5cb46418ed768dbf1d5b9d40a42bc97cfa",
+        "definition": {
+          "provider": "Google Gemini API",
+          "apiVersion": "v1beta",
+          "apiMethod": "interactions",
+          "model": "gemini-3.8-flash-tts",
+          "voiceId": "Algieba",
+          "language": "yue-HK",
+          "styleVersion": "nana-voice-natural-hk-v1",
+          "stylePrompt": "Speak only in authentic Hong Kong Cantonese (yue-HK), using the supplied text verbatim. Sound natural, friendly and conversational, with a comfortable everyday pace and clear pronunciation. Use the selected voice's natural pitch. Do not impersonate a named person or introduce a personal backstory. Do not add words, sound effects, music, laughter or non-speech vocalizations. Do not read these instructions aloud.",
+          "stylePromptHash": "202a22b764a9e0d39c1e94ea98742f10224c415a7ec6032b890519f023d3df6b",
+          "fallback": "forbidden"
+        },
+        "verification": {
+          "transportParityVerified": false,
+          "stylePayloadVerified": false,
+          "runtimeDefinitionVerified": false
+        },
+        "sourceIdentity": {
+          "voiceProfileId": "nana-gemini38-algieba-yue-hk-v1",
+          "profileVersion": 2,
+          "definitionHash": "206ea077d528d1f686b2229d8a2282e8187c034753bc9080ecc49ac2599d9b14"
+        }
+      },
+      "operationId": "89f87fce-de02-5317-8e92-372571e712d4",
+      "plannedRequestSha256": "9cf76977058338df65f75d931e1f37bad5d74b33e0fd0f1eb583b62c3297f3ae",
+      "requestEvidenceKind": "planned_exact_builder_output_not_dispatch_capture",
+      "qualificationState": "not_started",
+      "productionReady": false
+    }
+  ],
+  "qualificationReadbackNotPartOfOperationIdentity": true,
+  "legacyTemplateOnceReused": false,
+  "legacyTemplateOperationId": "bd8cdf9f-355d-47ff-9da6-f18d5a535001",
+  "sourceSelectionsChanged": false,
+  "publishedCatalogChanged": false,
+  "productionReady": false
+}

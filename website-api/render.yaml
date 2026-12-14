@@ -1,0 +1,52 @@
+# API32 review-only blueprint. No resource is created by packaging. Use repository root as Docker context.
+services:
+  - type: web
+    name: nana-website-api
+    runtime: docker
+    plan: free
+    autoDeployTrigger: 'off'
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /readyz
+    maxShutdownDelaySeconds: 60
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
+      - key: NANA_API_PUBLIC_ORIGIN
+        sync: false
+      - key: NANA_ALLOWED_ORIGINS_JSON
+        sync: false
+      - key: NANA_AUTH_ISSUER
+        sync: false
+      - key: NANA_AUTH_JWKS_JSON
+        sync: false
+      - key: DATABASE_URL
+        sync: false
+      - key: NANA_DB_RUNTIME_ROLE
+        value: website_app_runtime
+      - key: NANA_PG_CONNECTION_MODE
+        value: session
+      - key: NANA_PG_CA_PEM
+        sync: false
+      - key: NANA_DB_PASSWORD
+        sync: false
+      - key: NANA_WA_BRIDGE_KEY_B64
+        sync: false
+      - key: NANA_ONBOARDING_KEY_B64
+        sync: false
+      - key: NANA_AUTH_ADMIN_KEY
+        sync: false
+      - key: NANA_AUTH_PUBLIC_KEY
+        sync: false
+      - key: NANA_AUTH_SEND_EMAIL_HOOK_SECRET
+        sync: false
+      - key: NANA_AUTH_SMTP_HOST
+        sync: false
+      - key: NANA_AUTH_SMTP_USER
+        sync: false
+      - key: NANA_AUTH_SMTP_PASSWORD
+        sync: false
+      - key: NANA_AUTH_SMTP_FROM
+        sync: false

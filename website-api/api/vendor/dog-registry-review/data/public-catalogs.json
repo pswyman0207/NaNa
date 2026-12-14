@@ -1,0 +1,2299 @@
+{
+  "stage": "test",
+  "productVersion": "0.1.2-test",
+  "gallery": {
+    "catalogVersion": 1,
+    "manifestHash": "a1e6640af374ea27828da8ca95233a95ad48a1c845e02ee281e94a754fd5eeaf",
+    "assets": [
+      {
+        "galleryAssetId": "gallery-male-natural01",
+        "roleType": "male",
+        "petBreedId": null,
+        "publicSrc": "assets/role-gallery/male/natural01.png",
+        "contentHash": "b3ecc68336034abc20fbb558f75564fad22505f33f7f344b0f93b81d31aeec19"
+      },
+      {
+        "galleryAssetId": "gallery-male-natural02",
+        "roleType": "male",
+        "petBreedId": null,
+        "publicSrc": "assets/role-gallery/male/natural02.png",
+        "contentHash": "1bb14a3865a01e8b87ff2acd71b940276f3d61624182949809cc3e72740dec30"
+      },
+      {
+        "galleryAssetId": "gallery-male-natural03",
+        "roleType": "male",
+        "petBreedId": null,
+        "publicSrc": "assets/role-gallery/male/natural03.png",
+        "contentHash": "e15a0e5dd6066c2cd16859bc05ede282d0308e70aace01cc3cb32afba8686da4"
+      },
+      {
+        "galleryAssetId": "gallery-male-natural04",
+        "roleType": "male",
+        "petBreedId": null,
+        "publicSrc": "assets/role-gallery/male/natural04.png",
+        "contentHash": "f37d100092bca77eeb56404554991f4a6d1a941d122311e7eff954968146b6c2"
+      },
+      {
+        "galleryAssetId": "gallery-male-natural05",
+        "roleType": "male",
+        "petBreedId": null,
+        "publicSrc": "assets/role-gallery/male/natural05.png",
+        "contentHash": "67386b446d3584e7180ccd4bc10cbd1834e353255abd042dae50da90981c2908"
+      },
+      {
+        "galleryAssetId": "gallery-male-natural06",
+        "roleType": "male",
+        "petBreedId": null,
+        "publicSrc": "assets/role-gallery/male/natural06.png",
+        "contentHash": "8356189ead3cbd52dc643235ce86ee7855134258c863d2bcfe5546416c0a9ebd"
+      },
+      {
+        "galleryAssetId": "gallery-male-natural07",
+        "roleType": "male",
+        "petBreedId": null,
+        "publicSrc": "assets/role-gallery/male/natural07.png",
+        "contentHash": "3cf4e99497e16997cb7834b9ab91c99895ab4ed856accf85a356687fd7659c1d"
+      },
+      {
+        "galleryAssetId": "gallery-male-natural08",
+        "roleType": "male",
+        "petBreedId": null,
+        "publicSrc": "assets/role-gallery/male/natural08.png",
+        "contentHash": "5cb4a4baf540648a59b79c635cbcd59295aa5856b09a7c5294dfe1d959268618"
+      },
+      {
+        "galleryAssetId": "gallery-male-natural09",
+        "roleType": "male",
+        "petBreedId": null,
+        "publicSrc": "assets/role-gallery/male/natural09.png",
+        "contentHash": "c609add3283a134c730795a5a56221289e04d607077fe16bfbfaf0e2d84a434f"
+      },
+      {
+        "galleryAssetId": "gallery-male-natural10",
+        "roleType": "male",
+        "petBreedId": null,
+        "publicSrc": "assets/role-gallery/male/natural10.png",
+        "contentHash": "9c259d1174ca323667ddc738d5cc127ce38624618a4e23f10dc59ff6cde33473"
+      },
+      {
+        "galleryAssetId": "gallery-female-natural02",
+        "roleType": "female",
+        "petBreedId": null,
+        "publicSrc": "assets/role-gallery/female/natural02.png",
+        "contentHash": "02c541afc6150077bc368caa3859022384cdc13db133f5043c102d7defa2670f"
+      },
+      {
+        "galleryAssetId": "gallery-female-natural03",
+        "roleType": "female",
+        "petBreedId": null,
+        "publicSrc": "assets/role-gallery/female/natural03.png",
+        "contentHash": "819f7bb4b464064d24b0d014df1c513a50d0fbc01853482684e0ea5c7c4f1ce4"
+      },
+      {
+        "galleryAssetId": "gallery-female-natural04",
+        "roleType": "female",
+        "petBreedId": null,
+        "publicSrc": "assets/role-gallery/female/natural04.png",
+        "contentHash": "cf26645a46c6109f6fd6a6d959dfb297eeb8a1509d0f3d8a71718bee296c806f"
+      },
+      {
+        "galleryAssetId": "gallery-female-natural07",
+        "roleType": "female",
+        "petBreedId": null,
+        "publicSrc": "assets/role-gallery/female/natural07.png",
+        "contentHash": "e6cb1e4857e0ed9848deb5902e0dfcead2ae2b80cb2ec4dab0254a32523960a2"
+      },
+      {
+        "galleryAssetId": "gallery-female-natural09",
+        "roleType": "female",
+        "petBreedId": null,
+        "publicSrc": "assets/role-gallery/female/natural09.png",
+        "contentHash": "658b1a46574f32e512ea11fb18022a8a96343666cedd62b1fa2b52be0f1640f6"
+      },
+      {
+        "galleryAssetId": "gallery-female-natural10",
+        "roleType": "female",
+        "petBreedId": null,
+        "publicSrc": "assets/role-gallery/female/natural10.png",
+        "contentHash": "5e433c1f577f653a319b9c0b214cd9ef8484f74974f0b0208c4c27751ffd7e66"
+      },
+      {
+        "galleryAssetId": "gallery-female-natural11",
+        "roleType": "female",
+        "petBreedId": null,
+        "publicSrc": "assets/role-gallery/female/natural11.png",
+        "contentHash": "3005ebe948aaea346822b0e35f37aaeed717836361c6334324bd6acaa48efa62"
+      },
+      {
+        "galleryAssetId": "gallery-female-natural12",
+        "roleType": "female",
+        "petBreedId": null,
+        "publicSrc": "assets/role-gallery/female/natural12.png",
+        "contentHash": "26bcd237f3cbdbfa7d165283b7d9543ff9d60e37fe4c904886c6a2f8e156c117"
+      },
+      {
+        "galleryAssetId": "gallery-female-natural13",
+        "roleType": "female",
+        "petBreedId": null,
+        "publicSrc": "assets/role-gallery/female/natural13.png",
+        "contentHash": "95277ef5af710975c6f1d746c045525ac4c788b69cac50845674c71583209b03"
+      },
+      {
+        "galleryAssetId": "gallery-female-natural14",
+        "roleType": "female",
+        "petBreedId": null,
+        "publicSrc": "assets/role-gallery/female/natural14.png",
+        "contentHash": "e79b4860a7d7a60684adb4e3812d232b16b7e0098a78008465393fa2d5e399e7"
+      },
+      {
+        "galleryAssetId": "gallery-cat-natural01",
+        "roleType": "cat",
+        "petBreedId": "cat-british-shorthair",
+        "publicSrc": "assets/role-gallery/cat/natural01.png",
+        "contentHash": "cd7c221ba9160b8d6eab419a4a19e5d95e7eb5a1c424d092335018621b844b45"
+      },
+      {
+        "galleryAssetId": "gallery-cat-natural02",
+        "roleType": "cat",
+        "petBreedId": "cat-unknown",
+        "publicSrc": "assets/role-gallery/cat/natural02.png",
+        "contentHash": "544a9ed76305448fe74f925edae67aef027faf9fe9ef9a906b068a6c78060329"
+      },
+      {
+        "galleryAssetId": "gallery-cat-natural03",
+        "roleType": "cat",
+        "petBreedId": "cat-ragdoll",
+        "publicSrc": "assets/role-gallery/cat/natural03.png",
+        "contentHash": "fba21976701a166026d960f2d89c7df945f3e3557958acf904607e5fa356778c"
+      },
+      {
+        "galleryAssetId": "gallery-cat-natural04",
+        "roleType": "cat",
+        "petBreedId": "cat-unknown",
+        "publicSrc": "assets/role-gallery/cat/natural04.png",
+        "contentHash": "5e59c469a9be192b1806ebae786146c887ffb1f1ba210626353c6a92f9da628b"
+      },
+      {
+        "galleryAssetId": "gallery-cat-natural05",
+        "roleType": "cat",
+        "petBreedId": "cat-unknown",
+        "publicSrc": "assets/role-gallery/cat/natural05.png",
+        "contentHash": "97bcd60f1d268e90775a2ce03d526201f3be45c17d5452338832c201a76ad12e"
+      },
+      {
+        "galleryAssetId": "gallery-cat-natural06",
+        "roleType": "cat",
+        "petBreedId": "cat-unknown",
+        "publicSrc": "assets/role-gallery/cat/natural06.png",
+        "contentHash": "c781ddadde46f9c495f62885745a72392cef61d586dabe8c464690583046720d"
+      },
+      {
+        "galleryAssetId": "gallery-cat-natural07",
+        "roleType": "cat",
+        "petBreedId": "cat-unknown",
+        "publicSrc": "assets/role-gallery/cat/natural07.png",
+        "contentHash": "3792ba706d979fc265dc21f5257a3829f01373ffe4850c3a2403261422c620b0"
+      },
+      {
+        "galleryAssetId": "gallery-cat-natural08",
+        "roleType": "cat",
+        "petBreedId": "cat-maine-coon",
+        "publicSrc": "assets/role-gallery/cat/natural08.png",
+        "contentHash": "6a59900ae22ddacefb5b90349d621dda859ec2a77459eab351ec505ba92a1b11"
+      },
+      {
+        "galleryAssetId": "gallery-cat-expansion01",
+        "roleType": "cat",
+        "petBreedId": "cat-american-shorthair",
+        "publicSrc": "assets/role-gallery/cat/expansion01.png",
+        "contentHash": "e1b0b47761a8f9d4caf071c361ed3053673886877b34a9fa016d5742eea44fc6"
+      },
+      {
+        "galleryAssetId": "gallery-cat-expansion02-r2",
+        "roleType": "cat",
+        "petBreedId": "cat-american-shorthair",
+        "publicSrc": "assets/role-gallery/cat/expansion02-r2.png",
+        "contentHash": "c1b425ea8b54e80b4c3eb51ac5bd7fa658b0140272c5cf49815781d76a061045"
+      },
+      {
+        "galleryAssetId": "gallery-cat-expansion03",
+        "roleType": "cat",
+        "petBreedId": "cat-siamese",
+        "publicSrc": "assets/role-gallery/cat/expansion03.png",
+        "contentHash": "b9db56c5cfb4c0f4842c2bb2df7d4dbf74e5957c2340f94efa3d8b4fc3c7e8e4"
+      },
+      {
+        "galleryAssetId": "gallery-cat-expansion04-r2",
+        "roleType": "cat",
+        "petBreedId": "cat-siamese",
+        "publicSrc": "assets/role-gallery/cat/expansion04-r2.png",
+        "contentHash": "4d7246be608e52c2e4cffb0e4609b004b79c81d4746bd982a4155a44246ec890"
+      },
+      {
+        "galleryAssetId": "gallery-dog-natural01",
+        "roleType": "dog",
+        "petBreedId": "dog-golden-retriever",
+        "publicSrc": "assets/role-gallery/dog/natural01.png",
+        "contentHash": "15e1d55a210dff37c036aa260756f9279dd0136e11ea97e525bbab1df0243a7b"
+      },
+      {
+        "galleryAssetId": "gallery-dog-natural02",
+        "roleType": "dog",
+        "petBreedId": "dog-shiba-inu",
+        "publicSrc": "assets/role-gallery/dog/natural02.png",
+        "contentHash": "b7fe54ecc6fc5101a771bde2db706552111c4957b8ec355e98e51c46b10a9f1a"
+      },
+      {
+        "galleryAssetId": "gallery-dog-natural03",
+        "roleType": "dog",
+        "petBreedId": "dog-corgi",
+        "publicSrc": "assets/role-gallery/dog/natural03.png",
+        "contentHash": "106a458ea94af0c55dfd1fc00c904ec931c3d6996fb79bb7df624d76cc2adbd1"
+      },
+      {
+        "galleryAssetId": "gallery-dog-natural04",
+        "roleType": "dog",
+        "petBreedId": "dog-poodle",
+        "publicSrc": "assets/role-gallery/dog/natural04.png",
+        "contentHash": "4a1c248b6dbc250cb78ced1629c8dca7a3d0561022428e623299c8ce09eb4f58"
+      },
+      {
+        "galleryAssetId": "gallery-dog-natural05",
+        "roleType": "dog",
+        "petBreedId": "dog-border-collie",
+        "publicSrc": "assets/role-gallery/dog/natural05.png",
+        "contentHash": "67969fdaeab66c4c40d5e3f46abf6bb9e2b7a4d1d3d2661c567c81c721038871"
+      },
+      {
+        "galleryAssetId": "gallery-dog-natural06",
+        "roleType": "dog",
+        "petBreedId": "dog-spitz-unknown",
+        "publicSrc": "assets/role-gallery/dog/natural06.png",
+        "contentHash": "e3e32fbe4c0fbf35b7bf6aef8c6aef41a2877cfeefcc378f87ae672ffb625c89"
+      },
+      {
+        "galleryAssetId": "gallery-dog-natural07",
+        "roleType": "dog",
+        "petBreedId": "dog-labrador-retriever",
+        "publicSrc": "assets/role-gallery/dog/natural07.png",
+        "contentHash": "0ac91eb8ed920d54c9af7696fec30f796f385364be6bf2e08823d81a571a49cf"
+      },
+      {
+        "galleryAssetId": "gallery-dog-natural08",
+        "roleType": "dog",
+        "petBreedId": "dog-beagle",
+        "publicSrc": "assets/role-gallery/dog/natural08.png",
+        "contentHash": "b227b9b2143b9e4c19a85d6ca35695b29093f18337175db01da0f034352c06b7"
+      },
+      {
+        "galleryAssetId": "gallery-cat-persian-01",
+        "roleType": "cat",
+        "petBreedId": "cat-persian",
+        "publicSrc": "assets/role-gallery/cat/cat-persian-01.png",
+        "contentHash": "948b70c87f72240d906f4a2195a0f3a4c2a8430d3934166345a1e0459e11875d"
+      },
+      {
+        "galleryAssetId": "gallery-cat-persian-02-r3",
+        "roleType": "cat",
+        "petBreedId": "cat-persian",
+        "publicSrc": "assets/role-gallery/cat/cat-persian-02-r3.png",
+        "contentHash": "84edbdb5c7f5c1e70e17a4f83117d479387f10528969456b9ae3a9c1732f6f5a"
+      },
+      {
+        "galleryAssetId": "gallery-cat-russian-blue-01",
+        "roleType": "cat",
+        "petBreedId": "cat-russian-blue",
+        "publicSrc": "assets/role-gallery/cat/cat-russian-blue-01.png",
+        "contentHash": "461b176ba88a392fc4bb7836ef9c5e8f1bcaf1832b9b1421cc600dfa87924cb3"
+      },
+      {
+        "galleryAssetId": "gallery-cat-russian-blue-02",
+        "roleType": "cat",
+        "petBreedId": "cat-russian-blue",
+        "publicSrc": "assets/role-gallery/cat/cat-russian-blue-02.png",
+        "contentHash": "b73410b7007cf0cce012ac17cca3d700a4f22d71d7131e20427a548f9cd38bf3"
+      },
+      {
+        "galleryAssetId": "gallery-cat-bengal-01",
+        "roleType": "cat",
+        "petBreedId": "cat-bengal",
+        "publicSrc": "assets/role-gallery/cat/cat-bengal-01.png",
+        "contentHash": "41a4a947c60b7e3becf165fbd071c5e55111267eeb0369a0437109d3f9754f64"
+      },
+      {
+        "galleryAssetId": "gallery-cat-bengal-02",
+        "roleType": "cat",
+        "petBreedId": "cat-bengal",
+        "publicSrc": "assets/role-gallery/cat/cat-bengal-02.png",
+        "contentHash": "a73d85ea4aa4d79e1b3940fe63000168abd5dc7b76222586bb0239182c224d28"
+      },
+      {
+        "galleryAssetId": "gallery-cat-norwegian-forest-01",
+        "roleType": "cat",
+        "petBreedId": "cat-norwegian-forest",
+        "publicSrc": "assets/role-gallery/cat/cat-norwegian-forest-01.png",
+        "contentHash": "f9448dba25a5aa214b4d2d49f6fdba5ffe709274b3aeb79ac518eea9fcdc5925"
+      },
+      {
+        "galleryAssetId": "gallery-cat-norwegian-forest-02",
+        "roleType": "cat",
+        "petBreedId": "cat-norwegian-forest",
+        "publicSrc": "assets/role-gallery/cat/cat-norwegian-forest-02.png",
+        "contentHash": "5e0fe1263810150e2674ea427d5f2aa525084d22d0cd976f8ee1467b6a63f78b"
+      },
+      {
+        "galleryAssetId": "gallery-cat-abyssinian-01",
+        "roleType": "cat",
+        "petBreedId": "cat-abyssinian",
+        "publicSrc": "assets/role-gallery/cat/cat-abyssinian-01.png",
+        "contentHash": "032a9c878bf3c632f8257e621650c4d6683dcbe19a681e14bb3773d6057c7efb"
+      },
+      {
+        "galleryAssetId": "gallery-cat-abyssinian-02",
+        "roleType": "cat",
+        "petBreedId": "cat-abyssinian",
+        "publicSrc": "assets/role-gallery/cat/cat-abyssinian-02.png",
+        "contentHash": "9e6daad57e951c219d4bc029f7858c4f2149232a8040f002a82820512bf28929"
+      },
+      {
+        "galleryAssetId": "gallery-cat-turkish-angora-02",
+        "roleType": "cat",
+        "petBreedId": "cat-turkish-angora",
+        "publicSrc": "assets/role-gallery/cat/cat-turkish-angora-02.png",
+        "contentHash": "81212be3e28514227903617b5b7117c8b4548dec1b7fe8a970cc3c12d2b12188"
+      },
+      {
+        "galleryAssetId": "gallery-cat-turkish-angora-01-r2",
+        "roleType": "cat",
+        "petBreedId": "cat-turkish-angora",
+        "publicSrc": "assets/role-gallery/cat/cat-turkish-angora-01-r2.png",
+        "contentHash": "6cf10ca2cd32dfee322470302a4d95475271b8011b4f9bb81bff4546b0422a25"
+      },
+      {
+        "galleryAssetId": "gallery-dog-siberian-husky-01",
+        "roleType": "dog",
+        "petBreedId": "dog-siberian-husky",
+        "publicSrc": "assets/role-gallery/dog/dog-siberian-husky-01.png",
+        "contentHash": "a02de45349a3d7322bb956fc796ccc54ac17e76f5ba89240d870c3cebcbc53af"
+      },
+      {
+        "galleryAssetId": "gallery-dog-dachshund-01",
+        "roleType": "dog",
+        "petBreedId": "dog-dachshund",
+        "publicSrc": "assets/role-gallery/dog/dog-dachshund-01.png",
+        "contentHash": "07bb794155bad62cb2ee41fd9b2af4025348e8e3b54ada1870bef632cf977f72"
+      },
+      {
+        "galleryAssetId": "gallery-dog-shih-tzu-01",
+        "roleType": "dog",
+        "petBreedId": "dog-shih-tzu",
+        "publicSrc": "assets/role-gallery/dog/dog-shih-tzu-01.png",
+        "contentHash": "7a3dfd88d9682daaf41ffdafa02cadb4859c30812f28afe1eeedb82e8f7a5ac6"
+      },
+      {
+        "galleryAssetId": "gallery-dog-french-bulldog-01-r2",
+        "roleType": "dog",
+        "petBreedId": "dog-french-bulldog",
+        "publicSrc": "assets/role-gallery/dog/dog-french-bulldog-01-r2.png",
+        "contentHash": "1fad0c96f6334cb5a6ce25fcab46ff8b1bee024589e23732b8b68f314cbc85e1"
+      }
+    ]
+  },
+  "breeds": [
+    {
+      "id": "cat-british-shorthair",
+      "species": "cat",
+      "label": "英國短毛貓",
+      "classificationKind": "named-breed-inspiration",
+      "appearanceIds": [
+        "assets/role-gallery/cat/natural01.png"
+      ]
+    },
+    {
+      "id": "cat-unknown",
+      "species": "cat",
+      "label": "家貓（品種未定）",
+      "classificationKind": "unknown",
+      "appearanceIds": [
+        "assets/role-gallery/cat/natural02.png",
+        "assets/role-gallery/cat/natural04.png",
+        "assets/role-gallery/cat/natural05.png",
+        "assets/role-gallery/cat/natural06.png",
+        "assets/role-gallery/cat/natural07.png"
+      ]
+    },
+    {
+      "id": "cat-ragdoll",
+      "species": "cat",
+      "label": "布偶貓",
+      "classificationKind": "named-breed-inspiration",
+      "appearanceIds": [
+        "assets/role-gallery/cat/natural03.png"
+      ]
+    },
+    {
+      "id": "cat-maine-coon",
+      "species": "cat",
+      "label": "緬因貓",
+      "classificationKind": "named-breed-inspiration",
+      "appearanceIds": [
+        "assets/role-gallery/cat/natural08.png"
+      ]
+    },
+    {
+      "id": "dog-golden-retriever",
+      "species": "dog",
+      "label": "金毛尋回犬",
+      "classificationKind": "named-breed-inspiration",
+      "appearanceIds": [
+        "assets/role-gallery/dog/natural01.png"
+      ]
+    },
+    {
+      "id": "dog-shiba-inu",
+      "species": "dog",
+      "label": "柴犬",
+      "classificationKind": "named-breed-inspiration",
+      "appearanceIds": [
+        "assets/role-gallery/dog/natural02.png"
+      ]
+    },
+    {
+      "id": "dog-corgi",
+      "species": "dog",
+      "label": "哥基犬（柯基）",
+      "classificationKind": "named-breed-inspiration",
+      "appearanceIds": [
+        "assets/role-gallery/dog/natural03.png"
+      ]
+    },
+    {
+      "id": "dog-poodle",
+      "species": "dog",
+      "label": "貴賓犬",
+      "classificationKind": "named-breed-inspiration",
+      "appearanceIds": [
+        "assets/role-gallery/dog/natural04.png"
+      ]
+    },
+    {
+      "id": "dog-border-collie",
+      "species": "dog",
+      "label": "邊境牧羊犬",
+      "classificationKind": "named-breed-inspiration",
+      "appearanceIds": [
+        "assets/role-gallery/dog/natural05.png"
+      ]
+    },
+    {
+      "id": "dog-spitz-unknown",
+      "species": "dog",
+      "label": "尖嘴犬型（品種未定）",
+      "classificationKind": "type-only-unknown-breed",
+      "appearanceIds": [
+        "assets/role-gallery/dog/natural06.png"
+      ]
+    },
+    {
+      "id": "dog-labrador-retriever",
+      "species": "dog",
+      "label": "拉布拉多尋回犬",
+      "classificationKind": "named-breed-inspiration",
+      "appearanceIds": [
+        "assets/role-gallery/dog/natural07.png"
+      ]
+    },
+    {
+      "id": "dog-beagle",
+      "species": "dog",
+      "label": "米格魯",
+      "classificationKind": "named-breed-inspiration",
+      "appearanceIds": [
+        "assets/role-gallery/dog/natural08.png"
+      ]
+    },
+    {
+      "id": "cat-american-shorthair",
+      "species": "cat",
+      "label": "美國短毛貓",
+      "classificationKind": "named-breed-inspiration",
+      "appearanceIds": [
+        "assets/role-gallery/cat/expansion01.png",
+        "assets/role-gallery/cat/expansion02-r2.png"
+      ]
+    },
+    {
+      "id": "cat-siamese",
+      "species": "cat",
+      "label": "暹羅貓",
+      "classificationKind": "named-breed-inspiration",
+      "appearanceIds": [
+        "assets/role-gallery/cat/expansion03.png",
+        "assets/role-gallery/cat/expansion04-r2.png"
+      ]
+    },
+    {
+      "id": "cat-persian",
+      "species": "cat",
+      "label": "波斯貓",
+      "classificationKind": "named-breed-inspiration",
+      "appearanceIds": [
+        "assets/role-gallery/cat/cat-persian-01.png",
+        "assets/role-gallery/cat/cat-persian-02-r3.png"
+      ]
+    },
+    {
+      "id": "cat-russian-blue",
+      "species": "cat",
+      "label": "俄羅斯藍貓",
+      "classificationKind": "named-breed-inspiration",
+      "appearanceIds": [
+        "assets/role-gallery/cat/cat-russian-blue-01.png",
+        "assets/role-gallery/cat/cat-russian-blue-02.png"
+      ]
+    },
+    {
+      "id": "cat-norwegian-forest",
+      "species": "cat",
+      "label": "挪威森林貓",
+      "classificationKind": "named-breed-inspiration",
+      "appearanceIds": [
+        "assets/role-gallery/cat/cat-norwegian-forest-01.png",
+        "assets/role-gallery/cat/cat-norwegian-forest-02.png"
+      ]
+    },
+    {
+      "id": "cat-bengal",
+      "species": "cat",
+      "label": "孟加拉貓",
+      "classificationKind": "named-breed-inspiration",
+      "appearanceIds": [
+        "assets/role-gallery/cat/cat-bengal-01.png",
+        "assets/role-gallery/cat/cat-bengal-02.png"
+      ]
+    },
+    {
+      "id": "cat-abyssinian",
+      "species": "cat",
+      "label": "阿比西尼亞貓",
+      "classificationKind": "named-breed-inspiration",
+      "appearanceIds": [
+        "assets/role-gallery/cat/cat-abyssinian-01.png",
+        "assets/role-gallery/cat/cat-abyssinian-02.png"
+      ]
+    },
+    {
+      "id": "cat-turkish-angora",
+      "species": "cat",
+      "label": "土耳其安哥拉貓",
+      "classificationKind": "named-breed-inspiration",
+      "appearanceIds": [
+        "assets/role-gallery/cat/cat-turkish-angora-02.png",
+        "assets/role-gallery/cat/cat-turkish-angora-01-r2.png"
+      ]
+    },
+    {
+      "id": "dog-siberian-husky",
+      "species": "dog",
+      "label": "西伯利亞哈士奇",
+      "classificationKind": "named-breed-inspiration",
+      "appearanceIds": [
+        "assets/role-gallery/dog/dog-siberian-husky-01.png"
+      ]
+    },
+    {
+      "id": "dog-dachshund",
+      "species": "dog",
+      "label": "臘腸犬",
+      "classificationKind": "named-breed-inspiration",
+      "appearanceIds": [
+        "assets/role-gallery/dog/dog-dachshund-01.png"
+      ]
+    },
+    {
+      "id": "dog-shih-tzu",
+      "species": "dog",
+      "label": "西施犬",
+      "classificationKind": "named-breed-inspiration",
+      "appearanceIds": [
+        "assets/role-gallery/dog/dog-shih-tzu-01.png"
+      ]
+    },
+    {
+      "id": "dog-french-bulldog",
+      "species": "dog",
+      "label": "法國鬥牛犬",
+      "classificationKind": "named-breed-inspiration",
+      "appearanceIds": [
+        "assets/role-gallery/dog/dog-french-bulldog-01-r2.png"
+      ]
+    }
+  ],
+  "voiceCatalog": {
+    "catalogVersion": 2,
+    "status": "transport_parity_unverified",
+    "profiles": [
+      {
+        "voiceProfileId": "nana-gemini38-zephyr-yue-hk-v1",
+        "profileVersion": 2,
+        "definition": {
+          "provider": "Google Gemini API",
+          "apiVersion": "v1beta",
+          "apiMethod": "streamGenerateContent",
+          "sdkMethodObserved": "client.models.generate_content_stream",
+          "model": "gemini-3.8-flash-tts",
+          "voiceId": "Zephyr",
+          "temperature": 1,
+          "language": "yue-HK",
+          "languageTransport": "Cantonese transcript and style intent; no explicit language field in export",
+          "transcriptTemplate": "## Transcript:\n{text}",
+          "styleVersion": "nana-voice-natural-hk-v1",
+          "stylePrompt": "Speak only in authentic Hong Kong Cantonese (yue-HK), using the supplied text verbatim. Sound natural, friendly and conversational, with a comfortable everyday pace and clear pronunciation. Use the selected voice's natural pitch. Do not impersonate a named person or introduce a personal backstory. Do not add words, sound effects, music, laughter or non-speech vocalizations. Do not read these instructions aloud.",
+          "stylePromptHash": "202a22b764a9e0d39c1e94ea98742f10224c415a7ec6032b890519f023d3df6b",
+          "styleTransportCandidate": "contents[0].parts[0].speechMetadata.style",
+          "rate": {
+            "control": "style_only",
+            "value": null
+          },
+          "pitch": {
+            "control": "selected_voice_default",
+            "value": null
+          },
+          "wireAudio": {
+            "responseModalities": [
+              "audio"
+            ],
+            "format": "provider streaming default; not captured in UI export",
+            "responseFormatOverride": null
+          },
+          "downloadAudio": {
+            "container": "WAV",
+            "encoding": "PCM_S16LE",
+            "sampleRate": 24000,
+            "channels": 1,
+            "bitsPerSample": 16,
+            "headerByteRateMismatch": true
+          },
+          "fallback": "forbidden",
+          "postProcessing": "none",
+          "requestBuilderVersion": 2
+        },
+        "definitionHash": "a1c7b121bb0ccfd7f8d66969a0b811556fd8e06e0f8621343b44c37db3276daa",
+        "supportedRoleTypes": [
+          "female"
+        ],
+        "synthetic": false,
+        "enabled": true,
+        "selectable": false,
+        "verification": {
+          "transportParityVerified": false,
+          "stylePayloadVerified": false,
+          "runtimeDefinitionVerified": false
+        },
+        "sample": {
+          "available": true,
+          "file": "nana-gemini38-zephyr-yue-hk-v1.wav",
+          "sha256": "c6cfd031c543db279d3b4e17e178921ff613c8761bfc13b9a0b8d9fe15cc314c",
+          "durationMs": 10120,
+          "sourceProfileVersion": 1,
+          "sourceCandidateDefinitionHash": "4666b1ea8bd35545973666661cdc3fff738d550c421900d471e4a5cceac30145"
+        },
+        "provenance": {
+          "uiControls": {
+            "model": "gemini-3.8-flash-tts",
+            "voiceId": "Zephyr",
+            "temperature": 1,
+            "languageIntent": "yue-HK",
+            "stylePrompt": "Speak only in authentic Hong Kong Cantonese (yue-HK), using the supplied text verbatim. Sound natural, friendly and conversational, with a comfortable everyday pace and clear pronunciation. Use the selected voice's natural pitch. Do not impersonate a named person or introduce a personal backstory. Do not add words, sound effects, music, laughter or non-speech vocalizations. Do not read these instructions aloud.",
+            "stylePromptHash": "202a22b764a9e0d39c1e94ea98742f10224c415a7ec6032b890519f023d3df6b",
+            "rate": {
+              "control": "style_only",
+              "value": null
+            },
+            "pitch": {
+              "control": "selected_voice_default",
+              "value": null
+            },
+            "audioActual": {
+              "sampleRate": 24000,
+              "channels": 1,
+              "bitsPerSample": 16
+            }
+          },
+          "codeEvidence": "evidence/studio-callirrhoe-full-code-ax.txt",
+          "codeEvidenceScope": "Callirrhoe complete normal-UI export; earlier first sample method observed in transcript",
+          "diff": {
+            "apiMethod": "original candidate Interactions replaced by observed GenerateContent streaming",
+            "model": "matches UI",
+            "voiceId": "matches each sample UI receipt",
+            "temperature": "matches UI=1",
+            "style": "visible in UI; absent from complete export, original wire payload unknown",
+            "audio": "download PCM decoded; stream MIME not captured"
+          }
+        },
+        "reasons": [
+          "VOICE_TRANSPORT_UNVERIFIED",
+          "STYLE_PAYLOAD_UNVERIFIED"
+        ]
+      },
+      {
+        "voiceProfileId": "nana-gemini38-kore-yue-hk-v1",
+        "profileVersion": 2,
+        "definition": {
+          "provider": "Google Gemini API",
+          "apiVersion": "v1beta",
+          "apiMethod": "streamGenerateContent",
+          "sdkMethodObserved": "client.models.generate_content_stream",
+          "model": "gemini-3.8-flash-tts",
+          "voiceId": "Kore",
+          "temperature": 1,
+          "language": "yue-HK",
+          "languageTransport": "Cantonese transcript and style intent; no explicit language field in export",
+          "transcriptTemplate": "## Transcript:\n{text}",
+          "styleVersion": "nana-voice-natural-hk-v1",
+          "stylePrompt": "Speak only in authentic Hong Kong Cantonese (yue-HK), using the supplied text verbatim. Sound natural, friendly and conversational, with a comfortable everyday pace and clear pronunciation. Use the selected voice's natural pitch. Do not impersonate a named person or introduce a personal backstory. Do not add words, sound effects, music, laughter or non-speech vocalizations. Do not read these instructions aloud.",
+          "stylePromptHash": "202a22b764a9e0d39c1e94ea98742f10224c415a7ec6032b890519f023d3df6b",
+          "styleTransportCandidate": "contents[0].parts[0].speechMetadata.style",
+          "rate": {
+            "control": "style_only",
+            "value": null
+          },
+          "pitch": {
+            "control": "selected_voice_default",
+            "value": null
+          },
+          "wireAudio": {
+            "responseModalities": [
+              "audio"
+            ],
+            "format": "provider streaming default; not captured in UI export",
+            "responseFormatOverride": null
+          },
+          "downloadAudio": {
+            "container": "WAV",
+            "encoding": "PCM_S16LE",
+            "sampleRate": 24000,
+            "channels": 1,
+            "bitsPerSample": 16,
+            "headerByteRateMismatch": true
+          },
+          "fallback": "forbidden",
+          "postProcessing": "none",
+          "requestBuilderVersion": 2
+        },
+        "definitionHash": "5c9137b2a70d28d7c8a88ae3db22415bda2806046da7473155ee51252a25c1e2",
+        "supportedRoleTypes": [
+          "female"
+        ],
+        "synthetic": false,
+        "enabled": true,
+        "selectable": false,
+        "verification": {
+          "transportParityVerified": false,
+          "stylePayloadVerified": false,
+          "runtimeDefinitionVerified": false
+        },
+        "sample": {
+          "available": true,
+          "file": "nana-gemini38-kore-yue-hk-v1.wav",
+          "sha256": "727a61e40fe0bbce84ed0d008fe68eec597d4d26518a2f172372a8ec424c337d",
+          "durationMs": 9440,
+          "sourceProfileVersion": 1,
+          "sourceCandidateDefinitionHash": "7695e67db1e03a3c769b166c0640bf4a970ffceaefeb0f9a98b8ecf167d2cea0"
+        },
+        "provenance": {
+          "uiControls": {
+            "model": "gemini-3.8-flash-tts",
+            "voiceId": "Kore",
+            "temperature": 1,
+            "languageIntent": "yue-HK",
+            "stylePrompt": "Speak only in authentic Hong Kong Cantonese (yue-HK), using the supplied text verbatim. Sound natural, friendly and conversational, with a comfortable everyday pace and clear pronunciation. Use the selected voice's natural pitch. Do not impersonate a named person or introduce a personal backstory. Do not add words, sound effects, music, laughter or non-speech vocalizations. Do not read these instructions aloud.",
+            "stylePromptHash": "202a22b764a9e0d39c1e94ea98742f10224c415a7ec6032b890519f023d3df6b",
+            "rate": {
+              "control": "style_only",
+              "value": null
+            },
+            "pitch": {
+              "control": "selected_voice_default",
+              "value": null
+            },
+            "audioActual": {
+              "sampleRate": 24000,
+              "channels": 1,
+              "bitsPerSample": 16
+            }
+          },
+          "codeEvidence": "evidence/studio-callirrhoe-full-code-ax.txt",
+          "codeEvidenceScope": "Callirrhoe complete normal-UI export; earlier first sample method observed in transcript",
+          "diff": {
+            "apiMethod": "original candidate Interactions replaced by observed GenerateContent streaming",
+            "model": "matches UI",
+            "voiceId": "matches each sample UI receipt",
+            "temperature": "matches UI=1",
+            "style": "visible in UI; absent from complete export, original wire payload unknown",
+            "audio": "download PCM decoded; stream MIME not captured"
+          }
+        },
+        "reasons": [
+          "VOICE_TRANSPORT_UNVERIFIED",
+          "STYLE_PAYLOAD_UNVERIFIED"
+        ]
+      },
+      {
+        "voiceProfileId": "nana-gemini38-leda-yue-hk-v1",
+        "profileVersion": 2,
+        "definition": {
+          "provider": "Google Gemini API",
+          "apiVersion": "v1beta",
+          "apiMethod": "streamGenerateContent",
+          "sdkMethodObserved": "client.models.generate_content_stream",
+          "model": "gemini-3.8-flash-tts",
+          "voiceId": "Leda",
+          "temperature": 1,
+          "language": "yue-HK",
+          "languageTransport": "Cantonese transcript and style intent; no explicit language field in export",
+          "transcriptTemplate": "## Transcript:\n{text}",
+          "styleVersion": "nana-voice-natural-hk-v1",
+          "stylePrompt": "Speak only in authentic Hong Kong Cantonese (yue-HK), using the supplied text verbatim. Sound natural, friendly and conversational, with a comfortable everyday pace and clear pronunciation. Use the selected voice's natural pitch. Do not impersonate a named person or introduce a personal backstory. Do not add words, sound effects, music, laughter or non-speech vocalizations. Do not read these instructions aloud.",
+          "stylePromptHash": "202a22b764a9e0d39c1e94ea98742f10224c415a7ec6032b890519f023d3df6b",
+          "styleTransportCandidate": "contents[0].parts[0].speechMetadata.style",
+          "rate": {
+            "control": "style_only",
+            "value": null
+          },
+          "pitch": {
+            "control": "selected_voice_default",
+            "value": null
+          },
+          "wireAudio": {
+            "responseModalities": [
+              "audio"
+            ],
+            "format": "provider streaming default; not captured in UI export",
+            "responseFormatOverride": null
+          },
+          "downloadAudio": {
+            "container": "WAV",
+            "encoding": "PCM_S16LE",
+            "sampleRate": 24000,
+            "channels": 1,
+            "bitsPerSample": 16,
+            "headerByteRateMismatch": true
+          },
+          "fallback": "forbidden",
+          "postProcessing": "none",
+          "requestBuilderVersion": 2
+        },
+        "definitionHash": "7590d94a1aec6973ccc6a37b86f90230951169fc6d8dd8ca52116f4a73e958c2",
+        "supportedRoleTypes": [
+          "female"
+        ],
+        "synthetic": false,
+        "enabled": true,
+        "selectable": false,
+        "verification": {
+          "transportParityVerified": false,
+          "stylePayloadVerified": false,
+          "runtimeDefinitionVerified": false
+        },
+        "sample": {
+          "available": true,
+          "file": "nana-gemini38-leda-yue-hk-v1.wav",
+          "sha256": "be886760434a4909a8f1d6f924cdf8c7b3d6b71c0bc0c416c6b23c2a8b1a04a8",
+          "durationMs": 9240,
+          "sourceProfileVersion": 1,
+          "sourceCandidateDefinitionHash": "25110d4769d9ca3a0f999758eb51cde004a070de5fa778f042fa94e72dd4053c"
+        },
+        "provenance": {
+          "uiControls": {
+            "model": "gemini-3.8-flash-tts",
+            "voiceId": "Leda",
+            "temperature": 1,
+            "languageIntent": "yue-HK",
+            "stylePrompt": "Speak only in authentic Hong Kong Cantonese (yue-HK), using the supplied text verbatim. Sound natural, friendly and conversational, with a comfortable everyday pace and clear pronunciation. Use the selected voice's natural pitch. Do not impersonate a named person or introduce a personal backstory. Do not add words, sound effects, music, laughter or non-speech vocalizations. Do not read these instructions aloud.",
+            "stylePromptHash": "202a22b764a9e0d39c1e94ea98742f10224c415a7ec6032b890519f023d3df6b",
+            "rate": {
+              "control": "style_only",
+              "value": null
+            },
+            "pitch": {
+              "control": "selected_voice_default",
+              "value": null
+            },
+            "audioActual": {
+              "sampleRate": 24000,
+              "channels": 1,
+              "bitsPerSample": 16
+            }
+          },
+          "codeEvidence": "evidence/studio-callirrhoe-full-code-ax.txt",
+          "codeEvidenceScope": "Callirrhoe complete normal-UI export; earlier first sample method observed in transcript",
+          "diff": {
+            "apiMethod": "original candidate Interactions replaced by observed GenerateContent streaming",
+            "model": "matches UI",
+            "voiceId": "matches each sample UI receipt",
+            "temperature": "matches UI=1",
+            "style": "visible in UI; absent from complete export, original wire payload unknown",
+            "audio": "download PCM decoded; stream MIME not captured"
+          }
+        },
+        "reasons": [
+          "VOICE_TRANSPORT_UNVERIFIED",
+          "STYLE_PAYLOAD_UNVERIFIED"
+        ]
+      },
+      {
+        "voiceProfileId": "nana-gemini38-aoede-yue-hk-v1",
+        "profileVersion": 2,
+        "definition": {
+          "provider": "Google Gemini API",
+          "apiVersion": "v1beta",
+          "apiMethod": "streamGenerateContent",
+          "sdkMethodObserved": "client.models.generate_content_stream",
+          "model": "gemini-3.8-flash-tts",
+          "voiceId": "Aoede",
+          "temperature": 1,
+          "language": "yue-HK",
+          "languageTransport": "Cantonese transcript and style intent; no explicit language field in export",
+          "transcriptTemplate": "## Transcript:\n{text}",
+          "styleVersion": "nana-voice-natural-hk-v1",
+          "stylePrompt": "Speak only in authentic Hong Kong Cantonese (yue-HK), using the supplied text verbatim. Sound natural, friendly and conversational, with a comfortable everyday pace and clear pronunciation. Use the selected voice's natural pitch. Do not impersonate a named person or introduce a personal backstory. Do not add words, sound effects, music, laughter or non-speech vocalizations. Do not read these instructions aloud.",
+          "stylePromptHash": "202a22b764a9e0d39c1e94ea98742f10224c415a7ec6032b890519f023d3df6b",
+          "styleTransportCandidate": "contents[0].parts[0].speechMetadata.style",
+          "rate": {
+            "control": "style_only",
+            "value": null
+          },
+          "pitch": {
+            "control": "selected_voice_default",
+            "value": null
+          },
+          "wireAudio": {
+            "responseModalities": [
+              "audio"
+            ],
+            "format": "provider streaming default; not captured in UI export",
+            "responseFormatOverride": null
+          },
+          "downloadAudio": {
+            "container": "WAV",
+            "encoding": "PCM_S16LE",
+            "sampleRate": 24000,
+            "channels": 1,
+            "bitsPerSample": 16,
+            "headerByteRateMismatch": true
+          },
+          "fallback": "forbidden",
+          "postProcessing": "none",
+          "requestBuilderVersion": 2
+        },
+        "definitionHash": "a2ffb2173d07aaf80d7e61b4b6150589ec968cb0bef422f0c87bea8c1573f194",
+        "supportedRoleTypes": [
+          "female"
+        ],
+        "synthetic": false,
+        "enabled": true,
+        "selectable": false,
+        "verification": {
+          "transportParityVerified": false,
+          "stylePayloadVerified": false,
+          "runtimeDefinitionVerified": false
+        },
+        "sample": {
+          "available": true,
+          "file": "nana-gemini38-aoede-yue-hk-v1.wav",
+          "sha256": "4d11629a24dd5c49a81dfcad0b9c745e890ee039cb66feffb2a39edb62966691",
+          "durationMs": 9480,
+          "sourceProfileVersion": 1,
+          "sourceCandidateDefinitionHash": "46607c963211ab996bef73a667d20146424c2600889b0e4b924c44c037fc5c42"
+        },
+        "provenance": {
+          "uiControls": {
+            "model": "gemini-3.8-flash-tts",
+            "voiceId": "Aoede",
+            "temperature": 1,
+            "languageIntent": "yue-HK",
+            "stylePrompt": "Speak only in authentic Hong Kong Cantonese (yue-HK), using the supplied text verbatim. Sound natural, friendly and conversational, with a comfortable everyday pace and clear pronunciation. Use the selected voice's natural pitch. Do not impersonate a named person or introduce a personal backstory. Do not add words, sound effects, music, laughter or non-speech vocalizations. Do not read these instructions aloud.",
+            "stylePromptHash": "202a22b764a9e0d39c1e94ea98742f10224c415a7ec6032b890519f023d3df6b",
+            "rate": {
+              "control": "style_only",
+              "value": null
+            },
+            "pitch": {
+              "control": "selected_voice_default",
+              "value": null
+            },
+            "audioActual": {
+              "sampleRate": 24000,
+              "channels": 1,
+              "bitsPerSample": 16
+            }
+          },
+          "codeEvidence": "evidence/studio-callirrhoe-full-code-ax.txt",
+          "codeEvidenceScope": "Callirrhoe complete normal-UI export; earlier first sample method observed in transcript",
+          "diff": {
+            "apiMethod": "original candidate Interactions replaced by observed GenerateContent streaming",
+            "model": "matches UI",
+            "voiceId": "matches each sample UI receipt",
+            "temperature": "matches UI=1",
+            "style": "visible in UI; absent from complete export, original wire payload unknown",
+            "audio": "download PCM decoded; stream MIME not captured"
+          }
+        },
+        "reasons": [
+          "VOICE_TRANSPORT_UNVERIFIED",
+          "STYLE_PAYLOAD_UNVERIFIED"
+        ]
+      },
+      {
+        "voiceProfileId": "nana-gemini38-callirrhoe-yue-hk-v1",
+        "profileVersion": 2,
+        "definition": {
+          "provider": "Google Gemini API",
+          "apiVersion": "v1beta",
+          "apiMethod": "streamGenerateContent",
+          "sdkMethodObserved": "client.models.generate_content_stream",
+          "model": "gemini-3.8-flash-tts",
+          "voiceId": "Callirrhoe",
+          "temperature": 1,
+          "language": "yue-HK",
+          "languageTransport": "Cantonese transcript and style intent; no explicit language field in export",
+          "transcriptTemplate": "## Transcript:\n{text}",
+          "styleVersion": "nana-voice-natural-hk-v1",
+          "stylePrompt": "Speak only in authentic Hong Kong Cantonese (yue-HK), using the supplied text verbatim. Sound natural, friendly and conversational, with a comfortable everyday pace and clear pronunciation. Use the selected voice's natural pitch. Do not impersonate a named person or introduce a personal backstory. Do not add words, sound effects, music, laughter or non-speech vocalizations. Do not read these instructions aloud.",
+          "stylePromptHash": "202a22b764a9e0d39c1e94ea98742f10224c415a7ec6032b890519f023d3df6b",
+          "styleTransportCandidate": "contents[0].parts[0].speechMetadata.style",
+          "rate": {
+            "control": "style_only",
+            "value": null
+          },
+          "pitch": {
+            "control": "selected_voice_default",
+            "value": null
+          },
+          "wireAudio": {
+            "responseModalities": [
+              "audio"
+            ],
+            "format": "provider streaming default; not captured in UI export",
+            "responseFormatOverride": null
+          },
+          "downloadAudio": {
+            "container": "WAV",
+            "encoding": "PCM_S16LE",
+            "sampleRate": 24000,
+            "channels": 1,
+            "bitsPerSample": 16,
+            "headerByteRateMismatch": true
+          },
+          "fallback": "forbidden",
+          "postProcessing": "none",
+          "requestBuilderVersion": 2
+        },
+        "definitionHash": "2548435642a49281a5312b0a6ca35a2b072c74695be01e87cbd404e10825c4ad",
+        "supportedRoleTypes": [
+          "female"
+        ],
+        "synthetic": false,
+        "enabled": true,
+        "selectable": false,
+        "verification": {
+          "transportParityVerified": false,
+          "stylePayloadVerified": false,
+          "runtimeDefinitionVerified": false
+        },
+        "sample": {
+          "available": true,
+          "file": "nana-gemini38-callirrhoe-yue-hk-v1.wav",
+          "sha256": "c76730cac5d3be27c88745a4f48c456f6fa16fc69d49f80b3cf3dfef169b86ba",
+          "durationMs": 9440,
+          "sourceProfileVersion": 1,
+          "sourceCandidateDefinitionHash": "b5f1756072d4964acf896ddb6c96c319574ec4084d1cf053cffd7ec77d919b6d"
+        },
+        "provenance": {
+          "uiControls": {
+            "model": "gemini-3.8-flash-tts",
+            "voiceId": "Callirrhoe",
+            "temperature": 1,
+            "languageIntent": "yue-HK",
+            "stylePrompt": "Speak only in authentic Hong Kong Cantonese (yue-HK), using the supplied text verbatim. Sound natural, friendly and conversational, with a comfortable everyday pace and clear pronunciation. Use the selected voice's natural pitch. Do not impersonate a named person or introduce a personal backstory. Do not add words, sound effects, music, laughter or non-speech vocalizations. Do not read these instructions aloud.",
+            "stylePromptHash": "202a22b764a9e0d39c1e94ea98742f10224c415a7ec6032b890519f023d3df6b",
+            "rate": {
+              "control": "style_only",
+              "value": null
+            },
+            "pitch": {
+              "control": "selected_voice_default",
+              "value": null
+            },
+            "audioActual": {
+              "sampleRate": 24000,
+              "channels": 1,
+              "bitsPerSample": 16
+            }
+          },
+          "codeEvidence": "evidence/studio-callirrhoe-full-code-ax.txt",
+          "codeEvidenceScope": "Callirrhoe complete normal-UI export; earlier first sample method observed in transcript",
+          "diff": {
+            "apiMethod": "original candidate Interactions replaced by observed GenerateContent streaming",
+            "model": "matches UI",
+            "voiceId": "matches each sample UI receipt",
+            "temperature": "matches UI=1",
+            "style": "visible in UI; absent from complete export, original wire payload unknown",
+            "audio": "download PCM decoded; stream MIME not captured"
+          }
+        },
+        "reasons": [
+          "VOICE_TRANSPORT_UNVERIFIED",
+          "STYLE_PAYLOAD_UNVERIFIED"
+        ]
+      },
+      {
+        "voiceProfileId": "nana-gemini38-autonoe-yue-hk-v1",
+        "profileVersion": 2,
+        "definition": {
+          "provider": "Google Gemini API",
+          "apiVersion": "v1beta",
+          "apiMethod": "streamGenerateContent",
+          "sdkMethodObserved": "client.models.generate_content_stream",
+          "model": "gemini-3.8-flash-tts",
+          "voiceId": "Autonoe",
+          "temperature": 1,
+          "language": "yue-HK",
+          "languageTransport": "Cantonese transcript and style intent; no explicit language field in export",
+          "transcriptTemplate": "## Transcript:\n{text}",
+          "styleVersion": "nana-voice-natural-hk-v1",
+          "stylePrompt": "Speak only in authentic Hong Kong Cantonese (yue-HK), using the supplied text verbatim. Sound natural, friendly and conversational, with a comfortable everyday pace and clear pronunciation. Use the selected voice's natural pitch. Do not impersonate a named person or introduce a personal backstory. Do not add words, sound effects, music, laughter or non-speech vocalizations. Do not read these instructions aloud.",
+          "stylePromptHash": "202a22b764a9e0d39c1e94ea98742f10224c415a7ec6032b890519f023d3df6b",
+          "styleTransportCandidate": "contents[0].parts[0].speechMetadata.style",
+          "rate": {
+            "control": "style_only",
+            "value": null
+          },
+          "pitch": {
+            "control": "selected_voice_default",
+            "value": null
+          },
+          "wireAudio": {
+            "responseModalities": [
+              "audio"
+            ],
+            "format": "provider streaming default; not captured in UI export",
+            "responseFormatOverride": null
+          },
+          "downloadAudio": {
+            "container": "WAV",
+            "encoding": "PCM_S16LE",
+            "sampleRate": 24000,
+            "channels": 1,
+            "bitsPerSample": 16,
+            "headerByteRateMismatch": true
+          },
+          "fallback": "forbidden",
+          "postProcessing": "none",
+          "requestBuilderVersion": 2
+        },
+        "definitionHash": "f231efe0ab76363755554dd6fbc6048e71cb6916a57b31e053610867614c6ed7",
+        "supportedRoleTypes": [
+          "female"
+        ],
+        "synthetic": false,
+        "enabled": true,
+        "selectable": false,
+        "verification": {
+          "transportParityVerified": false,
+          "stylePayloadVerified": false,
+          "runtimeDefinitionVerified": false
+        },
+        "sample": {
+          "available": true,
+          "file": "nana-gemini38-autonoe-yue-hk-v1.wav",
+          "sha256": "0eb8e5bfe7c6436966a4f4d3daa9a28476e3aa924b570f2f9825872bdc0bccab",
+          "durationMs": 9080,
+          "sourceProfileVersion": 1,
+          "sourceCandidateDefinitionHash": "1315674004b93f1eac9f6e9399c8d4f7d03bedf4d03910221940dcc7a807584b"
+        },
+        "provenance": {
+          "uiControls": {
+            "model": "gemini-3.8-flash-tts",
+            "voiceId": "Autonoe",
+            "temperature": 1,
+            "languageIntent": "yue-HK",
+            "stylePrompt": "Speak only in authentic Hong Kong Cantonese (yue-HK), using the supplied text verbatim. Sound natural, friendly and conversational, with a comfortable everyday pace and clear pronunciation. Use the selected voice's natural pitch. Do not impersonate a named person or introduce a personal backstory. Do not add words, sound effects, music, laughter or non-speech vocalizations. Do not read these instructions aloud.",
+            "stylePromptHash": "202a22b764a9e0d39c1e94ea98742f10224c415a7ec6032b890519f023d3df6b",
+            "rate": {
+              "control": "style_only",
+              "value": null
+            },
+            "pitch": {
+              "control": "selected_voice_default",
+              "value": null
+            },
+            "audioActual": {
+              "sampleRate": 24000,
+              "channels": 1,
+              "bitsPerSample": 16
+            }
+          },
+          "codeEvidence": "evidence/studio-callirrhoe-full-code-ax.txt",
+          "codeEvidenceScope": "Callirrhoe complete normal-UI export; earlier first sample method observed in transcript",
+          "diff": {
+            "apiMethod": "original candidate Interactions replaced by observed GenerateContent streaming",
+            "model": "matches UI",
+            "voiceId": "matches each sample UI receipt",
+            "temperature": "matches UI=1",
+            "style": "visible in UI; absent from complete export, original wire payload unknown",
+            "audio": "download PCM decoded; stream MIME not captured"
+          }
+        },
+        "reasons": [
+          "VOICE_TRANSPORT_UNVERIFIED",
+          "STYLE_PAYLOAD_UNVERIFIED"
+        ]
+      },
+      {
+        "voiceProfileId": "nana-gemini38-despina-yue-hk-v1",
+        "profileVersion": 2,
+        "definition": {
+          "provider": "Google Gemini API",
+          "apiVersion": "v1beta",
+          "apiMethod": "streamGenerateContent",
+          "sdkMethodObserved": "client.models.generate_content_stream",
+          "model": "gemini-3.8-flash-tts",
+          "voiceId": "Despina",
+          "temperature": 1,
+          "language": "yue-HK",
+          "languageTransport": "Cantonese transcript and style intent; no explicit language field in export",
+          "transcriptTemplate": "## Transcript:\n{text}",
+          "styleVersion": "nana-voice-natural-hk-v1",
+          "stylePrompt": "Speak only in authentic Hong Kong Cantonese (yue-HK), using the supplied text verbatim. Sound natural, friendly and conversational, with a comfortable everyday pace and clear pronunciation. Use the selected voice's natural pitch. Do not impersonate a named person or introduce a personal backstory. Do not add words, sound effects, music, laughter or non-speech vocalizations. Do not read these instructions aloud.",
+          "stylePromptHash": "202a22b764a9e0d39c1e94ea98742f10224c415a7ec6032b890519f023d3df6b",
+          "styleTransportCandidate": "contents[0].parts[0].speechMetadata.style",
+          "rate": {
+            "control": "style_only",
+            "value": null
+          },
+          "pitch": {
+            "control": "selected_voice_default",
+            "value": null
+          },
+          "wireAudio": {
+            "responseModalities": [
+              "audio"
+            ],
+            "format": "provider streaming default; not captured in UI export",
+            "responseFormatOverride": null
+          },
+          "downloadAudio": {
+            "container": "WAV",
+            "encoding": "PCM_S16LE",
+            "sampleRate": 24000,
+            "channels": 1,
+            "bitsPerSample": 16,
+            "headerByteRateMismatch": true
+          },
+          "fallback": "forbidden",
+          "postProcessing": "none",
+          "requestBuilderVersion": 2
+        },
+        "definitionHash": "83bef9ff5fb9f198848f02cdb9ba0bfe9bd9d2deee22e3c89ab7d3efa254c395",
+        "supportedRoleTypes": [
+          "female"
+        ],
+        "synthetic": false,
+        "enabled": true,
+        "selectable": false,
+        "verification": {
+          "transportParityVerified": false,
+          "stylePayloadVerified": false,
+          "runtimeDefinitionVerified": false
+        },
+        "sample": {
+          "available": true,
+          "file": "nana-gemini38-despina-yue-hk-v1.wav",
+          "sha256": "d43aa84ad518ec764f8d9a42d317a9620ba88e98bc31267b4e668f8a04e5fd00",
+          "durationMs": 9840,
+          "sourceProfileVersion": 1,
+          "sourceCandidateDefinitionHash": "e624421f45832e46f3eb6bc45644292533b66fbf68d149b18a6dc6e91656d88a"
+        },
+        "provenance": {
+          "uiControls": {
+            "model": "gemini-3.8-flash-tts",
+            "voiceId": "Despina",
+            "temperature": 1,
+            "languageIntent": "yue-HK",
+            "stylePrompt": "Speak only in authentic Hong Kong Cantonese (yue-HK), using the supplied text verbatim. Sound natural, friendly and conversational, with a comfortable everyday pace and clear pronunciation. Use the selected voice's natural pitch. Do not impersonate a named person or introduce a personal backstory. Do not add words, sound effects, music, laughter or non-speech vocalizations. Do not read these instructions aloud.",
+            "stylePromptHash": "202a22b764a9e0d39c1e94ea98742f10224c415a7ec6032b890519f023d3df6b",
+            "rate": {
+              "control": "style_only",
+              "value": null
+            },
+            "pitch": {
+              "control": "selected_voice_default",
+              "value": null
+            },
+            "audioActual": {
+              "sampleRate": 24000,
+              "channels": 1,
+              "bitsPerSample": 16
+            }
+          },
+          "codeEvidence": "evidence/studio-callirrhoe-full-code-ax.txt",
+          "codeEvidenceScope": "Callirrhoe complete normal-UI export; earlier first sample method observed in transcript",
+          "diff": {
+            "apiMethod": "original candidate Interactions replaced by observed GenerateContent streaming",
+            "model": "matches UI",
+            "voiceId": "matches each sample UI receipt",
+            "temperature": "matches UI=1",
+            "style": "visible in UI; absent from complete export, original wire payload unknown",
+            "audio": "download PCM decoded; stream MIME not captured"
+          }
+        },
+        "reasons": [
+          "VOICE_TRANSPORT_UNVERIFIED",
+          "STYLE_PAYLOAD_UNVERIFIED"
+        ]
+      },
+      {
+        "voiceProfileId": "nana-gemini38-erinome-yue-hk-v1",
+        "profileVersion": 2,
+        "definition": {
+          "provider": "Google Gemini API",
+          "apiVersion": "v1beta",
+          "apiMethod": "streamGenerateContent",
+          "sdkMethodObserved": "client.models.generate_content_stream",
+          "model": "gemini-3.8-flash-tts",
+          "voiceId": "Erinome",
+          "temperature": 1,
+          "language": "yue-HK",
+          "languageTransport": "Cantonese transcript and style intent; no explicit language field in export",
+          "transcriptTemplate": "## Transcript:\n{text}",
+          "styleVersion": "nana-voice-natural-hk-v1",
+          "stylePrompt": "Speak only in authentic Hong Kong Cantonese (yue-HK), using the supplied text verbatim. Sound natural, friendly and conversational, with a comfortable everyday pace and clear pronunciation. Use the selected voice's natural pitch. Do not impersonate a named person or introduce a personal backstory. Do not add words, sound effects, music, laughter or non-speech vocalizations. Do not read these instructions aloud.",
+          "stylePromptHash": "202a22b764a9e0d39c1e94ea98742f10224c415a7ec6032b890519f023d3df6b",
+          "styleTransportCandidate": "contents[0].parts[0].speechMetadata.style",
+          "rate": {
+            "control": "style_only",
+            "value": null
+          },
+          "pitch": {
+            "control": "selected_voice_default",
+            "value": null
+          },
+          "wireAudio": {
+            "responseModalities": [
+              "audio"
+            ],
+            "format": "provider streaming default; not captured in UI export",
+            "responseFormatOverride": null
+          },
+          "downloadAudio": {
+            "container": "WAV",
+            "encoding": "PCM_S16LE",
+            "sampleRate": 24000,
+            "channels": 1,
+            "bitsPerSample": 16,
+            "headerByteRateMismatch": true
+          },
+          "fallback": "forbidden",
+          "postProcessing": "none",
+          "requestBuilderVersion": 2
+        },
+        "definitionHash": "6e03611322ce60cd13143dd6e4e9c5340d9aad75b7d5af74e102d4fd5d84a37f",
+        "supportedRoleTypes": [
+          "female"
+        ],
+        "synthetic": false,
+        "enabled": true,
+        "selectable": false,
+        "verification": {
+          "transportParityVerified": false,
+          "stylePayloadVerified": false,
+          "runtimeDefinitionVerified": false
+        },
+        "sample": {
+          "available": true,
+          "file": "nana-gemini38-erinome-yue-hk-v1.wav",
+          "sha256": "8c899849251d822b3aa289ec52073bba76ace267a08d99581be35c6c0d2c6e4f",
+          "durationMs": 9880,
+          "sourceProfileVersion": 1,
+          "sourceCandidateDefinitionHash": "f154dd43b04b84bbed8a0b5b3a8688cee810e28661848c36795b4fe702d72170"
+        },
+        "provenance": {
+          "uiControls": {
+            "model": "gemini-3.8-flash-tts",
+            "voiceId": "Erinome",
+            "temperature": 1,
+            "languageIntent": "yue-HK",
+            "stylePrompt": "Speak only in authentic Hong Kong Cantonese (yue-HK), using the supplied text verbatim. Sound natural, friendly and conversational, with a comfortable everyday pace and clear pronunciation. Use the selected voice's natural pitch. Do not impersonate a named person or introduce a personal backstory. Do not add words, sound effects, music, laughter or non-speech vocalizations. Do not read these instructions aloud.",
+            "stylePromptHash": "202a22b764a9e0d39c1e94ea98742f10224c415a7ec6032b890519f023d3df6b",
+            "rate": {
+              "control": "style_only",
+              "value": null
+            },
+            "pitch": {
+              "control": "selected_voice_default",
+              "value": null
+            },
+            "audioActual": {
+              "sampleRate": 24000,
+              "channels": 1,
+              "bitsPerSample": 16
+            }
+          },
+          "codeEvidence": "evidence/studio-callirrhoe-full-code-ax.txt",
+          "codeEvidenceScope": "Callirrhoe complete normal-UI export; earlier first sample method observed in transcript",
+          "diff": {
+            "apiMethod": "original candidate Interactions replaced by observed GenerateContent streaming",
+            "model": "matches UI",
+            "voiceId": "matches each sample UI receipt",
+            "temperature": "matches UI=1",
+            "style": "visible in UI; absent from complete export, original wire payload unknown",
+            "audio": "download PCM decoded; stream MIME not captured"
+          }
+        },
+        "reasons": [
+          "VOICE_TRANSPORT_UNVERIFIED",
+          "STYLE_PAYLOAD_UNVERIFIED"
+        ]
+      },
+      {
+        "voiceProfileId": "nana-gemini38-puck-yue-hk-v1",
+        "profileVersion": 2,
+        "definition": {
+          "provider": "Google Gemini API",
+          "apiVersion": "v1beta",
+          "apiMethod": "streamGenerateContent",
+          "sdkMethodObserved": "client.models.generate_content_stream",
+          "model": "gemini-3.8-flash-tts",
+          "voiceId": "Puck",
+          "temperature": 1,
+          "language": "yue-HK",
+          "languageTransport": "Cantonese transcript and style intent; no explicit language field in export",
+          "transcriptTemplate": "## Transcript:\n{text}",
+          "styleVersion": "nana-voice-natural-hk-v1",
+          "stylePrompt": "Speak only in authentic Hong Kong Cantonese (yue-HK), using the supplied text verbatim. Sound natural, friendly and conversational, with a comfortable everyday pace and clear pronunciation. Use the selected voice's natural pitch. Do not impersonate a named person or introduce a personal backstory. Do not add words, sound effects, music, laughter or non-speech vocalizations. Do not read these instructions aloud.",
+          "stylePromptHash": "202a22b764a9e0d39c1e94ea98742f10224c415a7ec6032b890519f023d3df6b",
+          "styleTransportCandidate": "contents[0].parts[0].speechMetadata.style",
+          "rate": {
+            "control": "style_only",
+            "value": null
+          },
+          "pitch": {
+            "control": "selected_voice_default",
+            "value": null
+          },
+          "wireAudio": {
+            "responseModalities": [
+              "audio"
+            ],
+            "format": "provider streaming default; not captured in UI export",
+            "responseFormatOverride": null
+          },
+          "downloadAudio": {
+            "container": "WAV",
+            "encoding": "PCM_S16LE",
+            "sampleRate": 24000,
+            "channels": 1,
+            "bitsPerSample": 16,
+            "headerByteRateMismatch": true
+          },
+          "fallback": "forbidden",
+          "postProcessing": "none",
+          "requestBuilderVersion": 2
+        },
+        "definitionHash": "7b65a473bee6cf19b16a820bf605af65dd44eed8f57209a0cb8a0ce141c035e8",
+        "supportedRoleTypes": [
+          "male"
+        ],
+        "synthetic": false,
+        "enabled": true,
+        "selectable": false,
+        "verification": {
+          "transportParityVerified": false,
+          "stylePayloadVerified": false,
+          "runtimeDefinitionVerified": false
+        },
+        "sample": {
+          "available": true,
+          "file": "nana-gemini38-puck-yue-hk-v1.wav",
+          "sha256": "529437ca8e9e89d26a253e7301e4fd733984716d861a552fe21b0c10d0b800dd",
+          "durationMs": 9360,
+          "sourceProfileVersion": 1,
+          "sourceCandidateDefinitionHash": "295a26e92e35a1b1476ac9b86ebe0f5377faab51620f575e67502094b56299b4"
+        },
+        "provenance": {
+          "uiControls": {
+            "model": "gemini-3.8-flash-tts",
+            "voiceId": "Puck",
+            "temperature": 1,
+            "languageIntent": "yue-HK",
+            "stylePrompt": "Speak only in authentic Hong Kong Cantonese (yue-HK), using the supplied text verbatim. Sound natural, friendly and conversational, with a comfortable everyday pace and clear pronunciation. Use the selected voice's natural pitch. Do not impersonate a named person or introduce a personal backstory. Do not add words, sound effects, music, laughter or non-speech vocalizations. Do not read these instructions aloud.",
+            "stylePromptHash": "202a22b764a9e0d39c1e94ea98742f10224c415a7ec6032b890519f023d3df6b",
+            "rate": {
+              "control": "style_only",
+              "value": null
+            },
+            "pitch": {
+              "control": "selected_voice_default",
+              "value": null
+            },
+            "audioActual": {
+              "sampleRate": 24000,
+              "channels": 1,
+              "bitsPerSample": 16
+            }
+          },
+          "codeEvidence": "evidence/studio-callirrhoe-full-code-ax.txt",
+          "codeEvidenceScope": "Callirrhoe complete normal-UI export; earlier first sample method observed in transcript",
+          "diff": {
+            "apiMethod": "original candidate Interactions replaced by observed GenerateContent streaming",
+            "model": "matches UI",
+            "voiceId": "matches each sample UI receipt",
+            "temperature": "matches UI=1",
+            "style": "visible in UI; absent from complete export, original wire payload unknown",
+            "audio": "download PCM decoded; stream MIME not captured"
+          }
+        },
+        "reasons": [
+          "VOICE_TRANSPORT_UNVERIFIED",
+          "STYLE_PAYLOAD_UNVERIFIED"
+        ]
+      },
+      {
+        "voiceProfileId": "nana-gemini38-charon-yue-hk-v1",
+        "profileVersion": 2,
+        "definition": {
+          "provider": "Google Gemini API",
+          "apiVersion": "v1beta",
+          "apiMethod": "streamGenerateContent",
+          "sdkMethodObserved": "client.models.generate_content_stream",
+          "model": "gemini-3.8-flash-tts",
+          "voiceId": "Charon",
+          "temperature": 1,
+          "language": "yue-HK",
+          "languageTransport": "Cantonese transcript and style intent; no explicit language field in export",
+          "transcriptTemplate": "## Transcript:\n{text}",
+          "styleVersion": "nana-voice-natural-hk-v1",
+          "stylePrompt": "Speak only in authentic Hong Kong Cantonese (yue-HK), using the supplied text verbatim. Sound natural, friendly and conversational, with a comfortable everyday pace and clear pronunciation. Use the selected voice's natural pitch. Do not impersonate a named person or introduce a personal backstory. Do not add words, sound effects, music, laughter or non-speech vocalizations. Do not read these instructions aloud.",
+          "stylePromptHash": "202a22b764a9e0d39c1e94ea98742f10224c415a7ec6032b890519f023d3df6b",
+          "styleTransportCandidate": "contents[0].parts[0].speechMetadata.style",
+          "rate": {
+            "control": "style_only",
+            "value": null
+          },
+          "pitch": {
+            "control": "selected_voice_default",
+            "value": null
+          },
+          "wireAudio": {
+            "responseModalities": [
+              "audio"
+            ],
+            "format": "provider streaming default; not captured in UI export",
+            "responseFormatOverride": null
+          },
+          "downloadAudio": {
+            "container": "WAV",
+            "encoding": "PCM_S16LE",
+            "sampleRate": 24000,
+            "channels": 1,
+            "bitsPerSample": 16,
+            "headerByteRateMismatch": true
+          },
+          "fallback": "forbidden",
+          "postProcessing": "none",
+          "requestBuilderVersion": 2
+        },
+        "definitionHash": "d70906d249c7ea0df45ab3959a344e9aa18562185bb650df3923274b9e740ab4",
+        "supportedRoleTypes": [
+          "male"
+        ],
+        "synthetic": false,
+        "enabled": true,
+        "selectable": false,
+        "verification": {
+          "transportParityVerified": false,
+          "stylePayloadVerified": false,
+          "runtimeDefinitionVerified": false
+        },
+        "sample": {
+          "available": true,
+          "file": "nana-gemini38-charon-yue-hk-v1.wav",
+          "sha256": "ca439d9b1b42fdd924f92f8bd40aa1e9ebd0253e08f06084c9db005eaf689d71",
+          "durationMs": 8560,
+          "sourceProfileVersion": 1,
+          "sourceCandidateDefinitionHash": "9f61f4b06128acd7824006fe7db3302959f6ed47a1dcc73aba61619bf0110dc6"
+        },
+        "provenance": {
+          "uiControls": {
+            "model": "gemini-3.8-flash-tts",
+            "voiceId": "Charon",
+            "temperature": 1,
+            "languageIntent": "yue-HK",
+            "stylePrompt": "Speak only in authentic Hong Kong Cantonese (yue-HK), using the supplied text verbatim. Sound natural, friendly and conversational, with a comfortable everyday pace and clear pronunciation. Use the selected voice's natural pitch. Do not impersonate a named person or introduce a personal backstory. Do not add words, sound effects, music, laughter or non-speech vocalizations. Do not read these instructions aloud.",
+            "stylePromptHash": "202a22b764a9e0d39c1e94ea98742f10224c415a7ec6032b890519f023d3df6b",
+            "rate": {
+              "control": "style_only",
+              "value": null
+            },
+            "pitch": {
+              "control": "selected_voice_default",
+              "value": null
+            },
+            "audioActual": {
+              "sampleRate": 24000,
+              "channels": 1,
+              "bitsPerSample": 16
+            }
+          },
+          "codeEvidence": "evidence/studio-callirrhoe-full-code-ax.txt",
+          "codeEvidenceScope": "Callirrhoe complete normal-UI export; earlier first sample method observed in transcript",
+          "diff": {
+            "apiMethod": "original candidate Interactions replaced by observed GenerateContent streaming",
+            "model": "matches UI",
+            "voiceId": "matches each sample UI receipt",
+            "temperature": "matches UI=1",
+            "style": "visible in UI; absent from complete export, original wire payload unknown",
+            "audio": "download PCM decoded; stream MIME not captured"
+          }
+        },
+        "reasons": [
+          "VOICE_TRANSPORT_UNVERIFIED",
+          "STYLE_PAYLOAD_UNVERIFIED"
+        ]
+      },
+      {
+        "voiceProfileId": "nana-gemini38-fenrir-yue-hk-v1",
+        "profileVersion": 2,
+        "definition": {
+          "provider": "Google Gemini API",
+          "apiVersion": "v1beta",
+          "apiMethod": "streamGenerateContent",
+          "sdkMethodObserved": "client.models.generate_content_stream",
+          "model": "gemini-3.8-flash-tts",
+          "voiceId": "Fenrir",
+          "temperature": 1,
+          "language": "yue-HK",
+          "languageTransport": "Cantonese transcript and style intent; no explicit language field in export",
+          "transcriptTemplate": "## Transcript:\n{text}",
+          "styleVersion": "nana-voice-natural-hk-v1",
+          "stylePrompt": "Speak only in authentic Hong Kong Cantonese (yue-HK), using the supplied text verbatim. Sound natural, friendly and conversational, with a comfortable everyday pace and clear pronunciation. Use the selected voice's natural pitch. Do not impersonate a named person or introduce a personal backstory. Do not add words, sound effects, music, laughter or non-speech vocalizations. Do not read these instructions aloud.",
+          "stylePromptHash": "202a22b764a9e0d39c1e94ea98742f10224c415a7ec6032b890519f023d3df6b",
+          "styleTransportCandidate": "contents[0].parts[0].speechMetadata.style",
+          "rate": {
+            "control": "style_only",
+            "value": null
+          },
+          "pitch": {
+            "control": "selected_voice_default",
+            "value": null
+          },
+          "wireAudio": {
+            "responseModalities": [
+              "audio"
+            ],
+            "format": "provider streaming default; not captured in UI export",
+            "responseFormatOverride": null
+          },
+          "downloadAudio": {
+            "container": "WAV",
+            "encoding": "PCM_S16LE",
+            "sampleRate": 24000,
+            "channels": 1,
+            "bitsPerSample": 16,
+            "headerByteRateMismatch": true
+          },
+          "fallback": "forbidden",
+          "postProcessing": "none",
+          "requestBuilderVersion": 2
+        },
+        "definitionHash": "406213938234a3c07025a5ef6f8fadb31d6adc3c9c9eb75254ef1810de24b68d",
+        "supportedRoleTypes": [
+          "male"
+        ],
+        "synthetic": false,
+        "enabled": true,
+        "selectable": false,
+        "verification": {
+          "transportParityVerified": false,
+          "stylePayloadVerified": false,
+          "runtimeDefinitionVerified": false
+        },
+        "sample": {
+          "available": true,
+          "file": "nana-gemini38-fenrir-yue-hk-v1.wav",
+          "sha256": "b3b6d1d2f975ffe52a1d5cc65eac97e2cc545615ddf077de00482c83aaeb20fc",
+          "durationMs": 8280,
+          "sourceProfileVersion": 1,
+          "sourceCandidateDefinitionHash": "8c51ae79da32803b3496d4390569a806cb79de6a721823302601e58e8096515a"
+        },
+        "provenance": {
+          "uiControls": {
+            "model": "gemini-3.8-flash-tts",
+            "voiceId": "Fenrir",
+            "temperature": 1,
+            "languageIntent": "yue-HK",
+            "stylePrompt": "Speak only in authentic Hong Kong Cantonese (yue-HK), using the supplied text verbatim. Sound natural, friendly and conversational, with a comfortable everyday pace and clear pronunciation. Use the selected voice's natural pitch. Do not impersonate a named person or introduce a personal backstory. Do not add words, sound effects, music, laughter or non-speech vocalizations. Do not read these instructions aloud.",
+            "stylePromptHash": "202a22b764a9e0d39c1e94ea98742f10224c415a7ec6032b890519f023d3df6b",
+            "rate": {
+              "control": "style_only",
+              "value": null
+            },
+            "pitch": {
+              "control": "selected_voice_default",
+              "value": null
+            },
+            "audioActual": {
+              "sampleRate": 24000,
+              "channels": 1,
+              "bitsPerSample": 16
+            }
+          },
+          "codeEvidence": "evidence/studio-callirrhoe-full-code-ax.txt",
+          "codeEvidenceScope": "Callirrhoe complete normal-UI export; earlier first sample method observed in transcript",
+          "diff": {
+            "apiMethod": "original candidate Interactions replaced by observed GenerateContent streaming",
+            "model": "matches UI",
+            "voiceId": "matches each sample UI receipt",
+            "temperature": "matches UI=1",
+            "style": "visible in UI; absent from complete export, original wire payload unknown",
+            "audio": "download PCM decoded; stream MIME not captured"
+          }
+        },
+        "reasons": [
+          "VOICE_TRANSPORT_UNVERIFIED",
+          "STYLE_PAYLOAD_UNVERIFIED"
+        ]
+      },
+      {
+        "voiceProfileId": "nana-gemini38-orus-yue-hk-v1",
+        "profileVersion": 2,
+        "definition": {
+          "provider": "Google Gemini API",
+          "apiVersion": "v1beta",
+          "apiMethod": "streamGenerateContent",
+          "sdkMethodObserved": "client.models.generate_content_stream",
+          "model": "gemini-3.8-flash-tts",
+          "voiceId": "Orus",
+          "temperature": 1,
+          "language": "yue-HK",
+          "languageTransport": "Cantonese transcript and style intent; no explicit language field in export",
+          "transcriptTemplate": "## Transcript:\n{text}",
+          "styleVersion": "nana-voice-natural-hk-v1",
+          "stylePrompt": "Speak only in authentic Hong Kong Cantonese (yue-HK), using the supplied text verbatim. Sound natural, friendly and conversational, with a comfortable everyday pace and clear pronunciation. Use the selected voice's natural pitch. Do not impersonate a named person or introduce a personal backstory. Do not add words, sound effects, music, laughter or non-speech vocalizations. Do not read these instructions aloud.",
+          "stylePromptHash": "202a22b764a9e0d39c1e94ea98742f10224c415a7ec6032b890519f023d3df6b",
+          "styleTransportCandidate": "contents[0].parts[0].speechMetadata.style",
+          "rate": {
+            "control": "style_only",
+            "value": null
+          },
+          "pitch": {
+            "control": "selected_voice_default",
+            "value": null
+          },
+          "wireAudio": {
+            "responseModalities": [
+              "audio"
+            ],
+            "format": "provider streaming default; not captured in UI export",
+            "responseFormatOverride": null
+          },
+          "downloadAudio": {
+            "container": "WAV",
+            "encoding": "PCM_S16LE",
+            "sampleRate": 24000,
+            "channels": 1,
+            "bitsPerSample": 16,
+            "headerByteRateMismatch": true
+          },
+          "fallback": "forbidden",
+          "postProcessing": "none",
+          "requestBuilderVersion": 2
+        },
+        "definitionHash": "271045ecfda2efc5c6ac7cf50eb4dae76a2b1b840a58ba0a14026844cdbf7c70",
+        "supportedRoleTypes": [
+          "male"
+        ],
+        "synthetic": false,
+        "enabled": true,
+        "selectable": false,
+        "verification": {
+          "transportParityVerified": false,
+          "stylePayloadVerified": false,
+          "runtimeDefinitionVerified": false
+        },
+        "sample": {
+          "available": true,
+          "file": "nana-gemini38-orus-yue-hk-v1.wav",
+          "sha256": "dad1c0996c18bd2e930abe77488e0c096ba7311469509b3fa3bcbad5787e75ae",
+          "durationMs": 9240,
+          "sourceProfileVersion": 1,
+          "sourceCandidateDefinitionHash": "21ded3e96e83108e692f20b1177d093a2e7ef07ba610ff2e1f241144ebce51a7"
+        },
+        "provenance": {
+          "uiControls": {
+            "model": "gemini-3.8-flash-tts",
+            "voiceId": "Orus",
+            "temperature": 1,
+            "languageIntent": "yue-HK",
+            "stylePrompt": "Speak only in authentic Hong Kong Cantonese (yue-HK), using the supplied text verbatim. Sound natural, friendly and conversational, with a comfortable everyday pace and clear pronunciation. Use the selected voice's natural pitch. Do not impersonate a named person or introduce a personal backstory. Do not add words, sound effects, music, laughter or non-speech vocalizations. Do not read these instructions aloud.",
+            "stylePromptHash": "202a22b764a9e0d39c1e94ea98742f10224c415a7ec6032b890519f023d3df6b",
+            "rate": {
+              "control": "style_only",
+              "value": null
+            },
+            "pitch": {
+              "control": "selected_voice_default",
+              "value": null
+            },
+            "audioActual": {
+              "sampleRate": 24000,
+              "channels": 1,
+              "bitsPerSample": 16
+            }
+          },
+          "codeEvidence": "evidence/studio-callirrhoe-full-code-ax.txt",
+          "codeEvidenceScope": "Callirrhoe complete normal-UI export; earlier first sample method observed in transcript",
+          "diff": {
+            "apiMethod": "original candidate Interactions replaced by observed GenerateContent streaming",
+            "model": "matches UI",
+            "voiceId": "matches each sample UI receipt",
+            "temperature": "matches UI=1",
+            "style": "visible in UI; absent from complete export, original wire payload unknown",
+            "audio": "download PCM decoded; stream MIME not captured"
+          }
+        },
+        "reasons": [
+          "VOICE_TRANSPORT_UNVERIFIED",
+          "STYLE_PAYLOAD_UNVERIFIED"
+        ]
+      },
+      {
+        "voiceProfileId": "nana-gemini38-enceladus-yue-hk-v1",
+        "profileVersion": 2,
+        "definition": {
+          "provider": "Google Gemini API",
+          "apiVersion": "v1beta",
+          "apiMethod": "streamGenerateContent",
+          "sdkMethodObserved": "client.models.generate_content_stream",
+          "model": "gemini-3.8-flash-tts",
+          "voiceId": "Enceladus",
+          "temperature": 1,
+          "language": "yue-HK",
+          "languageTransport": "Cantonese transcript and style intent; no explicit language field in export",
+          "transcriptTemplate": "## Transcript:\n{text}",
+          "styleVersion": "nana-voice-natural-hk-v1",
+          "stylePrompt": "Speak only in authentic Hong Kong Cantonese (yue-HK), using the supplied text verbatim. Sound natural, friendly and conversational, with a comfortable everyday pace and clear pronunciation. Use the selected voice's natural pitch. Do not impersonate a named person or introduce a personal backstory. Do not add words, sound effects, music, laughter or non-speech vocalizations. Do not read these instructions aloud.",
+          "stylePromptHash": "202a22b764a9e0d39c1e94ea98742f10224c415a7ec6032b890519f023d3df6b",
+          "styleTransportCandidate": "contents[0].parts[0].speechMetadata.style",
+          "rate": {
+            "control": "style_only",
+            "value": null
+          },
+          "pitch": {
+            "control": "selected_voice_default",
+            "value": null
+          },
+          "wireAudio": {
+            "responseModalities": [
+              "audio"
+            ],
+            "format": "provider streaming default; not captured in UI export",
+            "responseFormatOverride": null
+          },
+          "downloadAudio": {
+            "container": "WAV",
+            "encoding": "PCM_S16LE",
+            "sampleRate": 24000,
+            "channels": 1,
+            "bitsPerSample": 16,
+            "headerByteRateMismatch": true
+          },
+          "fallback": "forbidden",
+          "postProcessing": "none",
+          "requestBuilderVersion": 2
+        },
+        "definitionHash": "a0840dae0e97595e3b683ca4b6e95461e179c8d15a032bb69ed380666651e9e3",
+        "supportedRoleTypes": [
+          "male"
+        ],
+        "synthetic": false,
+        "enabled": true,
+        "selectable": false,
+        "verification": {
+          "transportParityVerified": false,
+          "stylePayloadVerified": false,
+          "runtimeDefinitionVerified": false
+        },
+        "sample": {
+          "available": true,
+          "file": "nana-gemini38-enceladus-yue-hk-v1.wav",
+          "sha256": "6370fb4fc595ea637846cad5ff3a82014907ef79e73d79d3ad1ef627d68c2135",
+          "durationMs": 9280,
+          "sourceProfileVersion": 1,
+          "sourceCandidateDefinitionHash": "f4f150f53c9baa285784274a69fed82b3ad6c8846380d8d97f81a8d9b1e1896a"
+        },
+        "provenance": {
+          "uiControls": {
+            "model": "gemini-3.8-flash-tts",
+            "voiceId": "Enceladus",
+            "temperature": 1,
+            "languageIntent": "yue-HK",
+            "stylePrompt": "Speak only in authentic Hong Kong Cantonese (yue-HK), using the supplied text verbatim. Sound natural, friendly and conversational, with a comfortable everyday pace and clear pronunciation. Use the selected voice's natural pitch. Do not impersonate a named person or introduce a personal backstory. Do not add words, sound effects, music, laughter or non-speech vocalizations. Do not read these instructions aloud.",
+            "stylePromptHash": "202a22b764a9e0d39c1e94ea98742f10224c415a7ec6032b890519f023d3df6b",
+            "rate": {
+              "control": "style_only",
+              "value": null
+            },
+            "pitch": {
+              "control": "selected_voice_default",
+              "value": null
+            },
+            "audioActual": {
+              "sampleRate": 24000,
+              "channels": 1,
+              "bitsPerSample": 16
+            }
+          },
+          "codeEvidence": "evidence/studio-callirrhoe-full-code-ax.txt",
+          "codeEvidenceScope": "Callirrhoe complete normal-UI export; earlier first sample method observed in transcript",
+          "diff": {
+            "apiMethod": "original candidate Interactions replaced by observed GenerateContent streaming",
+            "model": "matches UI",
+            "voiceId": "matches each sample UI receipt",
+            "temperature": "matches UI=1",
+            "style": "visible in UI; absent from complete export, original wire payload unknown",
+            "audio": "download PCM decoded; stream MIME not captured"
+          }
+        },
+        "reasons": [
+          "VOICE_TRANSPORT_UNVERIFIED",
+          "STYLE_PAYLOAD_UNVERIFIED"
+        ]
+      },
+      {
+        "voiceProfileId": "nana-gemini38-iapetus-yue-hk-v1",
+        "profileVersion": 2,
+        "definition": {
+          "provider": "Google Gemini API",
+          "apiVersion": "v1beta",
+          "apiMethod": "streamGenerateContent",
+          "sdkMethodObserved": "client.models.generate_content_stream",
+          "model": "gemini-3.8-flash-tts",
+          "voiceId": "Iapetus",
+          "temperature": 1,
+          "language": "yue-HK",
+          "languageTransport": "Cantonese transcript and style intent; no explicit language field in export",
+          "transcriptTemplate": "## Transcript:\n{text}",
+          "styleVersion": "nana-voice-natural-hk-v1",
+          "stylePrompt": "Speak only in authentic Hong Kong Cantonese (yue-HK), using the supplied text verbatim. Sound natural, friendly and conversational, with a comfortable everyday pace and clear pronunciation. Use the selected voice's natural pitch. Do not impersonate a named person or introduce a personal backstory. Do not add words, sound effects, music, laughter or non-speech vocalizations. Do not read these instructions aloud.",
+          "stylePromptHash": "202a22b764a9e0d39c1e94ea98742f10224c415a7ec6032b890519f023d3df6b",
+          "styleTransportCandidate": "contents[0].parts[0].speechMetadata.style",
+          "rate": {
+            "control": "style_only",
+            "value": null
+          },
+          "pitch": {
+            "control": "selected_voice_default",
+            "value": null
+          },
+          "wireAudio": {
+            "responseModalities": [
+              "audio"
+            ],
+            "format": "provider streaming default; not captured in UI export",
+            "responseFormatOverride": null
+          },
+          "downloadAudio": {
+            "container": "WAV",
+            "encoding": "PCM_S16LE",
+            "sampleRate": 24000,
+            "channels": 1,
+            "bitsPerSample": 16,
+            "headerByteRateMismatch": true
+          },
+          "fallback": "forbidden",
+          "postProcessing": "none",
+          "requestBuilderVersion": 2
+        },
+        "definitionHash": "c30a77a3761c47610b705567d72af9b6a140e542553373d487dcb23d76837229",
+        "supportedRoleTypes": [
+          "male"
+        ],
+        "synthetic": false,
+        "enabled": true,
+        "selectable": false,
+        "verification": {
+          "transportParityVerified": false,
+          "stylePayloadVerified": false,
+          "runtimeDefinitionVerified": false
+        },
+        "sample": {
+          "available": true,
+          "file": "nana-gemini38-iapetus-yue-hk-v1.wav",
+          "sha256": "476c3269c7a3e192093e63f9b2074ffbd6bcd89b9d03735ebb19151104e1138c",
+          "durationMs": 9720,
+          "sourceProfileVersion": 1,
+          "sourceCandidateDefinitionHash": "d798b2f67aea639733d80d68875e619cc4740e9cbbd5d13e95f79632b4d1a11d"
+        },
+        "provenance": {
+          "uiControls": {
+            "model": "gemini-3.8-flash-tts",
+            "voiceId": "Iapetus",
+            "temperature": 1,
+            "languageIntent": "yue-HK",
+            "stylePrompt": "Speak only in authentic Hong Kong Cantonese (yue-HK), using the supplied text verbatim. Sound natural, friendly and conversational, with a comfortable everyday pace and clear pronunciation. Use the selected voice's natural pitch. Do not impersonate a named person or introduce a personal backstory. Do not add words, sound effects, music, laughter or non-speech vocalizations. Do not read these instructions aloud.",
+            "stylePromptHash": "202a22b764a9e0d39c1e94ea98742f10224c415a7ec6032b890519f023d3df6b",
+            "rate": {
+              "control": "style_only",
+              "value": null
+            },
+            "pitch": {
+              "control": "selected_voice_default",
+              "value": null
+            },
+            "audioActual": {
+              "sampleRate": 24000,
+              "channels": 1,
+              "bitsPerSample": 16
+            }
+          },
+          "codeEvidence": "evidence/studio-callirrhoe-full-code-ax.txt",
+          "codeEvidenceScope": "Callirrhoe complete normal-UI export; earlier first sample method observed in transcript",
+          "diff": {
+            "apiMethod": "original candidate Interactions replaced by observed GenerateContent streaming",
+            "model": "matches UI",
+            "voiceId": "matches each sample UI receipt",
+            "temperature": "matches UI=1",
+            "style": "visible in UI; absent from complete export, original wire payload unknown",
+            "audio": "download PCM decoded; stream MIME not captured"
+          }
+        },
+        "reasons": [
+          "VOICE_TRANSPORT_UNVERIFIED",
+          "STYLE_PAYLOAD_UNVERIFIED"
+        ]
+      },
+      {
+        "voiceProfileId": "nana-gemini38-umbriel-yue-hk-v1",
+        "profileVersion": 2,
+        "definition": {
+          "provider": "Google Gemini API",
+          "apiVersion": "v1beta",
+          "apiMethod": "streamGenerateContent",
+          "sdkMethodObserved": "client.models.generate_content_stream",
+          "model": "gemini-3.8-flash-tts",
+          "voiceId": "Umbriel",
+          "temperature": 1,
+          "language": "yue-HK",
+          "languageTransport": "Cantonese transcript and style intent; no explicit language field in export",
+          "transcriptTemplate": "## Transcript:\n{text}",
+          "styleVersion": "nana-voice-natural-hk-v1",
+          "stylePrompt": "Speak only in authentic Hong Kong Cantonese (yue-HK), using the supplied text verbatim. Sound natural, friendly and conversational, with a comfortable everyday pace and clear pronunciation. Use the selected voice's natural pitch. Do not impersonate a named person or introduce a personal backstory. Do not add words, sound effects, music, laughter or non-speech vocalizations. Do not read these instructions aloud.",
+          "stylePromptHash": "202a22b764a9e0d39c1e94ea98742f10224c415a7ec6032b890519f023d3df6b",
+          "styleTransportCandidate": "contents[0].parts[0].speechMetadata.style",
+          "rate": {
+            "control": "style_only",
+            "value": null
+          },
+          "pitch": {
+            "control": "selected_voice_default",
+            "value": null
+          },
+          "wireAudio": {
+            "responseModalities": [
+              "audio"
+            ],
+            "format": "provider streaming default; not captured in UI export",
+            "responseFormatOverride": null
+          },
+          "downloadAudio": {
+            "container": "WAV",
+            "encoding": "PCM_S16LE",
+            "sampleRate": 24000,
+            "channels": 1,
+            "bitsPerSample": 16,
+            "headerByteRateMismatch": true
+          },
+          "fallback": "forbidden",
+          "postProcessing": "none",
+          "requestBuilderVersion": 2
+        },
+        "definitionHash": "b2531dd2221460005a219f2a47035170819fed6f0fd5510fa05a4926cf0d33fb",
+        "supportedRoleTypes": [
+          "male"
+        ],
+        "synthetic": false,
+        "enabled": true,
+        "selectable": false,
+        "verification": {
+          "transportParityVerified": false,
+          "stylePayloadVerified": false,
+          "runtimeDefinitionVerified": false
+        },
+        "sample": {
+          "available": true,
+          "file": "nana-gemini38-umbriel-yue-hk-v1.wav",
+          "sha256": "d0365dd8c7542392ee786a45b3251350ceecc1c16b5114fa6231f730c6368fe1",
+          "durationMs": 9600,
+          "sourceProfileVersion": 1,
+          "sourceCandidateDefinitionHash": "01adb0838eeec12a7a2ac4afe01536f7fb6450d5b20765abf902153a3b274dcf"
+        },
+        "provenance": {
+          "uiControls": {
+            "model": "gemini-3.8-flash-tts",
+            "voiceId": "Umbriel",
+            "temperature": 1,
+            "languageIntent": "yue-HK",
+            "stylePrompt": "Speak only in authentic Hong Kong Cantonese (yue-HK), using the supplied text verbatim. Sound natural, friendly and conversational, with a comfortable everyday pace and clear pronunciation. Use the selected voice's natural pitch. Do not impersonate a named person or introduce a personal backstory. Do not add words, sound effects, music, laughter or non-speech vocalizations. Do not read these instructions aloud.",
+            "stylePromptHash": "202a22b764a9e0d39c1e94ea98742f10224c415a7ec6032b890519f023d3df6b",
+            "rate": {
+              "control": "style_only",
+              "value": null
+            },
+            "pitch": {
+              "control": "selected_voice_default",
+              "value": null
+            },
+            "audioActual": {
+              "sampleRate": 24000,
+              "channels": 1,
+              "bitsPerSample": 16
+            }
+          },
+          "codeEvidence": "evidence/studio-callirrhoe-full-code-ax.txt",
+          "codeEvidenceScope": "Callirrhoe complete normal-UI export; earlier first sample method observed in transcript",
+          "diff": {
+            "apiMethod": "original candidate Interactions replaced by observed GenerateContent streaming",
+            "model": "matches UI",
+            "voiceId": "matches each sample UI receipt",
+            "temperature": "matches UI=1",
+            "style": "visible in UI; absent from complete export, original wire payload unknown",
+            "audio": "download PCM decoded; stream MIME not captured"
+          }
+        },
+        "reasons": [
+          "VOICE_TRANSPORT_UNVERIFIED",
+          "STYLE_PAYLOAD_UNVERIFIED"
+        ]
+      },
+      {
+        "voiceProfileId": "nana-gemini38-algieba-yue-hk-v1",
+        "profileVersion": 2,
+        "definition": {
+          "provider": "Google Gemini API",
+          "apiVersion": "v1beta",
+          "apiMethod": "streamGenerateContent",
+          "sdkMethodObserved": "client.models.generate_content_stream",
+          "model": "gemini-3.8-flash-tts",
+          "voiceId": "Algieba",
+          "temperature": 1,
+          "language": "yue-HK",
+          "languageTransport": "Cantonese transcript and style intent; no explicit language field in export",
+          "transcriptTemplate": "## Transcript:\n{text}",
+          "styleVersion": "nana-voice-natural-hk-v1",
+          "stylePrompt": "Speak only in authentic Hong Kong Cantonese (yue-HK), using the supplied text verbatim. Sound natural, friendly and conversational, with a comfortable everyday pace and clear pronunciation. Use the selected voice's natural pitch. Do not impersonate a named person or introduce a personal backstory. Do not add words, sound effects, music, laughter or non-speech vocalizations. Do not read these instructions aloud.",
+          "stylePromptHash": "202a22b764a9e0d39c1e94ea98742f10224c415a7ec6032b890519f023d3df6b",
+          "styleTransportCandidate": "contents[0].parts[0].speechMetadata.style",
+          "rate": {
+            "control": "style_only",
+            "value": null
+          },
+          "pitch": {
+            "control": "selected_voice_default",
+            "value": null
+          },
+          "wireAudio": {
+            "responseModalities": [
+              "audio"
+            ],
+            "format": "provider streaming default; not captured in UI export",
+            "responseFormatOverride": null
+          },
+          "downloadAudio": {
+            "container": "WAV",
+            "encoding": "PCM_S16LE",
+            "sampleRate": 24000,
+            "channels": 1,
+            "bitsPerSample": 16,
+            "headerByteRateMismatch": true
+          },
+          "fallback": "forbidden",
+          "postProcessing": "none",
+          "requestBuilderVersion": 2
+        },
+        "definitionHash": "206ea077d528d1f686b2229d8a2282e8187c034753bc9080ecc49ac2599d9b14",
+        "supportedRoleTypes": [
+          "male"
+        ],
+        "synthetic": false,
+        "enabled": true,
+        "selectable": false,
+        "verification": {
+          "transportParityVerified": false,
+          "stylePayloadVerified": false,
+          "runtimeDefinitionVerified": false
+        },
+        "sample": {
+          "available": true,
+          "file": "nana-gemini38-algieba-yue-hk-v1.wav",
+          "sha256": "e5b401f508521d783e65acfdae39b50ce07490ff2d0513be00ae2d791c228590",
+          "durationMs": 10240,
+          "sourceProfileVersion": 1,
+          "sourceCandidateDefinitionHash": "214c2f5806d849dff37d484ebcfe52a5a7450220ade268cbf5ad65bf9fd2ad67"
+        },
+        "provenance": {
+          "uiControls": {
+            "model": "gemini-3.8-flash-tts",
+            "voiceId": "Algieba",
+            "temperature": 1,
+            "languageIntent": "yue-HK",
+            "stylePrompt": "Speak only in authentic Hong Kong Cantonese (yue-HK), using the supplied text verbatim. Sound natural, friendly and conversational, with a comfortable everyday pace and clear pronunciation. Use the selected voice's natural pitch. Do not impersonate a named person or introduce a personal backstory. Do not add words, sound effects, music, laughter or non-speech vocalizations. Do not read these instructions aloud.",
+            "stylePromptHash": "202a22b764a9e0d39c1e94ea98742f10224c415a7ec6032b890519f023d3df6b",
+            "rate": {
+              "control": "style_only",
+              "value": null
+            },
+            "pitch": {
+              "control": "selected_voice_default",
+              "value": null
+            },
+            "audioActual": {
+              "sampleRate": 24000,
+              "channels": 1,
+              "bitsPerSample": 16
+            }
+          },
+          "codeEvidence": "evidence/studio-callirrhoe-full-code-ax.txt",
+          "codeEvidenceScope": "Callirrhoe complete normal-UI export; earlier first sample method observed in transcript",
+          "diff": {
+            "apiMethod": "original candidate Interactions replaced by observed GenerateContent streaming",
+            "model": "matches UI",
+            "voiceId": "matches each sample UI receipt",
+            "temperature": "matches UI=1",
+            "style": "visible in UI; absent from complete export, original wire payload unknown",
+            "audio": "download PCM decoded; stream MIME not captured"
+          }
+        },
+        "reasons": [
+          "VOICE_TRANSPORT_UNVERIFIED",
+          "STYLE_PAYLOAD_UNVERIFIED"
+        ]
+      }
+    ]
+  },
+  "schemaHashes": {
+    "1": "b6280120d859f2360c27080b433a38fa1836448d4b828be9c77d01d535f7e16d",
+    "2": "db9164c41982934359d430e4cf4108c200cedb0d23f6edec20032b821b86f747",
+    "3": "04229415b9871174975d85a170e7f3e852edc643d1f6235a6dd49c4d48077167",
+    "4": "85b8929d6b30e0f17fb196f86555d8a8875c633aae0592d6082e833a450c9358",
+    "5": "1efd406816288cbae90fd26eb011df512ff1576c839d116ec385c46224882339",
+    "6": "1e8a78c61c9d695a8fae65e30529308eb62797e532cfc1696360743126686822",
+    "7001": "19d62d1d22bca44ba460c92711bb61711ee70c4094a90889279e499671046300",
+    "7002": "99d77c6dabe65637db9f57e0f1ed67386ebf1cd8dab7dfefc04eb2ff9b6f3740",
+    "7003": "464a9d519b9ac0975c0f27ffcb446aaea6d4687d92a5f8d524a9c1a7e881c522",
+    "7004": "38e0b2ca5d166b7565f457066c481da298f959b51b62dd75d416e018e8ccf51e",
+    "7005": "be0cd11c5c4177f6ebf318dbf5ba499a7f14304fae76ddbc754669f43b36f244"
+  }
+}

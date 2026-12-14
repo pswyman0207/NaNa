@@ -1,0 +1,1001 @@
+{
+  "schema": "local_sandbox",
+  "schemaFlavor": "managed_cloud_photo_device_ack_7050",
+  "applyAutomatically": false,
+  "components": [
+    {
+      "version": 1,
+      "sha256": "b6280120d859f2360c27080b433a38fa1836448d4b828be9c77d01d535f7e16d",
+      "bytes": 13928,
+      "path": "database/payloads/1.sql",
+      "sourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/human-vision-current25-review/.baseline-current/working/auth-backend/website-v44227-adaptation/production-schema-review/components/01-accounts-character-core.sql"
+    },
+    {
+      "version": 2,
+      "sha256": "db9164c41982934359d430e4cf4108c200cedb0d23f6edec20032b821b86f747",
+      "bytes": 9479,
+      "path": "database/payloads/2.sql",
+      "sourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/human-vision-current25-review/.baseline-current/working/auth-backend/website-v44227-adaptation/production-schema-review/components/02-pet-v2-settings.sql"
+    },
+    {
+      "version": 3,
+      "sha256": "04229415b9871174975d85a170e7f3e852edc643d1f6235a6dd49c4d48077167",
+      "bytes": 18007,
+      "path": "database/payloads/3.sql",
+      "sourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/human-vision-current25-review/.baseline-current/working/auth-backend/website-v44227-adaptation/production-schema-review/components/03-appearance-metadata.sql"
+    },
+    {
+      "version": 4,
+      "sha256": "85b8929d6b30e0f17fb196f86555d8a8875c633aae0592d6082e833a450c9358",
+      "bytes": 17155,
+      "path": "database/payloads/4.sql",
+      "sourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/human-vision-current25-review/.baseline-current/working/auth-backend/website-v44227-adaptation/production-schema-review/components/04-voice-policy-metadata.sql"
+    },
+    {
+      "version": 5,
+      "sha256": "1efd406816288cbae90fd26eb011df512ff1576c839d116ec385c46224882339",
+      "bytes": 4903,
+      "path": "database/payloads/5.sql",
+      "sourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/human-vision-current25-review/.baseline-current/working/auth-backend/website-v44227-adaptation/production-schema-review/components/05-product-validation.sql"
+    },
+    {
+      "version": 6,
+      "sha256": "1e8a78c61c9d695a8fae65e30529308eb62797e532cfc1696360743126686822",
+      "bytes": 3211,
+      "path": "database/payloads/6.sql",
+      "sourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/human-vision-current25-review/.baseline-current/working/auth-backend/website-v44227-adaptation/production-schema-review/components/06-managed-auth-binding.sql"
+    },
+    {
+      "version": 7001,
+      "sha256": "19d62d1d22bca44ba460c92711bb61711ee70c4094a90889279e499671046300",
+      "bytes": 9433,
+      "path": "database/payloads/7001.sql",
+      "sourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/human-vision-current25-review/.baseline-current/working/auth-backend/website-v44227-adaptation/production-schema-review/components/7001-approved-memory.sql"
+    },
+    {
+      "version": 7002,
+      "sha256": "99d77c6dabe65637db9f57e0f1ed67386ebf1cd8dab7dfefc04eb2ff9b6f3740",
+      "bytes": 11457,
+      "path": "database/payloads/7002.sql",
+      "sourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/human-vision-current25-review/.baseline-current/working/auth-backend/website-v44227-adaptation/production-schema-review/components/7002-operation-ledger.sql"
+    },
+    {
+      "version": 7003,
+      "sha256": "464a9d519b9ac0975c0f27ffcb446aaea6d4687d92a5f8d524a9c1a7e881c522",
+      "bytes": 4477,
+      "path": "database/payloads/7003.sql",
+      "sourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/human-vision-current25-review/.baseline-current/working/auth-backend/website-v44227-adaptation/production-schema-review/components/7003-generation-diagnostics.sql"
+    },
+    {
+      "version": 7004,
+      "sha256": "38e0b2ca5d166b7565f457066c481da298f959b51b62dd75d416e018e8ccf51e",
+      "bytes": 20764,
+      "path": "database/payloads/7004.sql",
+      "sourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/human-vision-current25-review/.baseline-current/working/auth-backend/website-v44227-adaptation/kind-review/migration-website-operation-kind-v1.sql"
+    },
+    {
+      "version": 7005,
+      "sha256": "be0cd11c5c4177f6ebf318dbf5ba499a7f14304fae76ddbc754669f43b36f244",
+      "bytes": 31055,
+      "path": "database/payloads/7005.sql",
+      "sourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/human-vision-current25-review/.baseline-current/working/auth-backend/website-v44227-adaptation/wa-routing-review/migration-website-wa-v1.sql"
+    },
+    {
+      "version": 7006,
+      "sha256": "bb232f6244e636906b836af9228d6f71d8305d7ede708f77798f545ebed653ca",
+      "bytes": 30423,
+      "path": "database/payloads/7006.sql",
+      "sourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/human-vision-current25-review/.baseline-current/working/auth-backend/website-v44227-adaptation/human-vision-runtime-review/components/7006-runtime-composition.sql"
+    },
+    {
+      "version": 7007,
+      "sha256": "a71aaee3bff3af09f28619d9192306a4cb074c0ab2e8e6131d640abd1ca969a5",
+      "bytes": 74302,
+      "path": "database/payloads/7007.sql",
+      "sourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/human-vision-current25-review/.baseline-current/working/auth-backend/website-v44227-adaptation/human-vision-runtime-review/7007-appearance-runtime.sql"
+    },
+    {
+      "version": 7008,
+      "sha256": "b7d13d9bf4370c8c6333f7538e0f1b0257b32737d59057c4a4b89aa3f38efa16",
+      "bytes": 44205,
+      "path": "database/payloads/7008.sql",
+      "sourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/human-vision-current25-review/.baseline-current/working/auth-backend/website-v44227-adaptation/quota-engine-review/migration-website-quota-core-v1.sql"
+    },
+    {
+      "version": 7009,
+      "sha256": "083a51094702c54ca03e11e39ccc264b226577b410a7c58d327520b76608d6da",
+      "bytes": 79305,
+      "path": "database/payloads/7009.sql",
+      "sourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/human-vision-current25-review/.baseline-current/working/auth-backend/website-v44227-adaptation/quota-runtime-review/7009-runtime-quota.sql"
+    },
+    {
+      "version": 7010,
+      "sha256": "c34b0cc4b5ccddaf931a0da2d8e648ecf6d80ea8006c0ad24a00b92d51b770bc",
+      "bytes": 13763,
+      "path": "database/payloads/7010.sql",
+      "sourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/human-vision-current25-review/.baseline-current/working/auth-backend/website-v44227-adaptation/quota-runtime-review/7010-quota-composition.sql"
+    },
+    {
+      "version": 7011,
+      "sha256": "19a7548b515373c9ea48e24f578591a0b6f6f44e6b76ed33c33a74e26ab1a478",
+      "bytes": 45079,
+      "path": "database/payloads/7011.sql",
+      "sourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/human-vision-current25-review/.baseline-current/working/auth-backend/website-v44227-adaptation/quota-runtime-review/7011-quota-composition.sql"
+    },
+    {
+      "version": 7012,
+      "sha256": "82bffa93967e6d17d8332e914e5725f44db72ffc0d9e09bb48e6211ab9c39958",
+      "bytes": 6651,
+      "path": "database/payloads/7012.sql",
+      "sourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/human-private-upload-review/7012-private-upload.sql"
+    },
+    {
+      "version": 7013,
+      "sha256": "34e95c81fb9df49cfbd930831f5274ec8f966252ef3714e9bc8e750992ce6315",
+      "bytes": 90207,
+      "path": "database/payloads/7013.sql",
+      "originalSourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/voice-current28-review/7013-human-audio-current.sql",
+      "sourceArchiveEntry": "cloud-installer-r3/payloads/7013.sql",
+      "installationCompatibilityOnly": true
+    },
+    {
+      "version": 7014,
+      "sha256": "194bc1c1ac8aa522d496db828654e39119c4b6f29da8b342f77f7bd0b46241ac",
+      "bytes": 17801,
+      "path": "database/payloads/7014.sql",
+      "sourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/human-vision-current25-review/.baseline-current/working/auth-backend/website-v44227-adaptation/model-real-wa-review/7014-real-wa-delivery.sql"
+    },
+    {
+      "version": 7015,
+      "sha256": "55c027070bbab00fed463239848e2f0b1589ac93b8810196b589e66edab37e91",
+      "bytes": 12743,
+      "path": "database/payloads/7015.sql",
+      "sourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/human-vision-current25-review/.baseline-current/working/auth-backend/website-v44227-adaptation/model-real-wa-review/7015-binding-confirmation.sql"
+    },
+    {
+      "version": 7016,
+      "sha256": "be15fc496b122d81b81438f18de49b8f9a0df63e5591d6ef237a8d7f69aaa09a",
+      "bytes": 34596,
+      "path": "database/payloads/7016.sql",
+      "sourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/human-vision-current25-review/.baseline-current/working/auth-backend/website-v44227-adaptation/phone-binding-review/7016-phone-binding.sql"
+    },
+    {
+      "version": 7017,
+      "sha256": "33cd5379a5e04618885f27df98b62855b1250aa263b38216a94f5df9aa635a60",
+      "bytes": 14820,
+      "path": "database/payloads/7017.sql",
+      "sourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/human-vision-current25-review/.baseline-current/working/auth-backend/website-v44227-adaptation/phone-binding-review/7017-code-only-renewal.sql"
+    },
+    {
+      "version": 7018,
+      "sha256": "6d4b29bf87cf48c8c555e9a0939de0f9c20c4e7d898cb2a8d8f1ba4af113b518",
+      "bytes": 28217,
+      "path": "database/payloads/7018.sql",
+      "sourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/human-vision-current25-review/.baseline-current/working/auth-backend/website-v44227-adaptation/phone-binding-review/7018-outbound-otp.sql"
+    },
+    {
+      "version": 7019,
+      "sha256": "c3b62a3a0933da132ea52d4e2b228b619a39db8c3f0459e1446f6ecd45bec088",
+      "bytes": 7360,
+      "path": "database/payloads/7019.sql",
+      "sourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/human-vision-current25-review/.baseline-current/working/auth-backend/website-v44227-adaptation/phone-binding-review/7019-dialogue-context.sql"
+    },
+    {
+      "version": 7020,
+      "sha256": "e87ddf9775ff3ecf87dc87b1ce6449e17e8562ba700a4f4aa3a5b25e8c739195",
+      "bytes": 70763,
+      "path": "database/payloads/7020.sql",
+      "originalSourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/voice-current28-review/7020-production-human-audio-current.sql",
+      "sourceArchiveEntry": "cloud-installer-r3/payloads/7020.sql",
+      "installationCompatibilityOnly": true
+    },
+    {
+      "version": 7021,
+      "sha256": "dc242d61a43d356867838490c2aee034b1b4ee8f5e5ab8e3057a83dedb2cde7b",
+      "bytes": 8287,
+      "path": "database/payloads/7021.sql",
+      "originalSourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/human-vision-current25-review/.baseline-current/working/auth-backend/website-v44227-adaptation/phone-binding-review/7021-operator-approved-route.sql",
+      "sourceArchiveEntry": "cloud-installer-r3/payloads/7021.sql",
+      "installationCompatibilityOnly": true
+    },
+    {
+      "version": 7022,
+      "sha256": "76dc1061269f7951d631150ce899548e26da3c4b725bace2795729cc1fd72269",
+      "bytes": 7479,
+      "path": "database/payloads/7022.sql",
+      "sourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/human-vision-current25-review/.baseline-current/working/auth-backend/website-v44227-adaptation/pet-audio-native-review/7022-predefined-pet-real-receipt.sql"
+    },
+    {
+      "version": 7025,
+      "sha256": "6d7c0af3bd6e04a986ef847bb99c721218a993a006ac58a307d545907b0fa4ab",
+      "bytes": 29745,
+      "path": "database/7025-public-phone-bridge.sql"
+    },
+    {
+      "version": 7026,
+      "sha256": "2d4196aee3e3ec976e242b2c68cb3dabcbe1ac614f651ae762b4bf32d9a6d14d",
+      "bytes": 52561,
+      "path": "database/7026-text-only.sql"
+    },
+    {
+      "version": 7027,
+      "sha256": "b025005a3f53261424869a6140d11af4294bf3aef6b70b7212a3c204369a67d6"
+    },
+    {
+      "version": 7028,
+      "sha256": "eb86c12deb622c141002dfb6d1d3d93e0c094e756a9ee07e45e18d7cec70b52d"
+    },
+    {
+      "version": 7029,
+      "sha256": "46515c9ea9171a34e68db61e4368ea4900c16d255a5c3f7f757d0af4d7f9a14b",
+      "path": "7029-generated-photo.sql",
+      "bytes": 45657
+    },
+    {
+      "version": 7030,
+      "sha256": "903ce2ec1128f65d0d2a7f5e9166e08f85b48a8dd8cf664f91fda6fb93766c09",
+      "path": "7030-openai-vision.sql",
+      "bytes": 17666
+    },
+    {
+      "version": 7031,
+      "sha256": "f240911c319a0fda0e39ca3b2f329d10be27268fd4143074fd1a0258d09b9f68"
+    },
+    {
+      "version": 7032,
+      "sha256": "db1fa8e195807535666bc410e5d4be3d8a8cfe3569fd8ab4a02a93ceebc7e2be"
+    },
+    {
+      "version": 7034,
+      "sha256": "63b9f4c9a057a0e5ede3fc390a4d532e3f469c57a89a0f982ffc1175d329e05a"
+    },
+    {
+      "version": 7035,
+      "sha256": "f67347192ac170980901cc56f5bb966979b7cd5664c1b3938df74161ab2c9250"
+    },
+    {
+      "version": 7036,
+      "sha256": "551617bdda6440cda61a764cd4d88489cb57aeaf9b757ab2e3b75415d085851e",
+      "bytes": 28632,
+      "path": "database/world/7036-role-world.sql"
+    },
+    {
+      "version": 7037,
+      "sha256": "0ecc16ab125ce591c280c289330f440847e4dc5bbcb09023963013bcc547cce2",
+      "bytes": 8168,
+      "path": "database/photo/7037-photo-context.sql"
+    },
+    {
+      "version": 7038,
+      "sha256": "1c72e780690dbacdaffa6f5252013cf68c157e8f4325144a28a6f5581a55c5b3",
+      "bytes": 79143,
+      "path": "database/proactive/7038-proactive-text.sql",
+      "workId": "PROACTIVE-SHARING-TEXT-01"
+    },
+    {
+      "version": 7039,
+      "sha256": "0133775a04cd2e2f50596589ac7e21faaadf5d9a7808b4c530f9ad56c36c8dd8",
+      "bytes": 64475,
+      "path": "database/proactive/7039-proactive-world-writeback.sql",
+      "workId": "PROACTIVE-CLOCK-WORLD-WRITEBACK-83"
+    },
+    {
+      "version": 7040,
+      "sha256": "fd646cfafd84e0a87f60e2944ded8bef4db001d774b7e673fac32ff4a3a0c495",
+      "bytes": 3968,
+      "path": "database/proactive/7040-proactive-world-classifier-qualification.sql",
+      "workId": "PROACTIVE-WORLD-CLASSIFIER-7040"
+    },
+    {
+      "version": 7042,
+      "sha256": "0666a08e564c132832da38b9691ac26e755338588a89247926f19e1c5cf0fb5d",
+      "bytes": 29997,
+      "path": "database/proactive/7042-proactive-pre-dispatch-close.sql"
+    },
+    {
+      "version": 7043,
+      "sha256": "5d8ca0d55ec630565b9d23f264d5df57d700c54e6a7bddcf0a8383a99c0a83f4"
+    },
+    {
+      "version": 7044,
+      "sha256": "ede3d42c16c26af0fc14d98dcf203c632069b9a0dc9e081eb903e7b61b17b715"
+    },
+    {
+      "version": 7045,
+      "sha256": "97ceaa6fd509d94f0044abf53f5768ffee55a970eb8cdefdf51399065694e277"
+    },
+    {
+      "version": 7048,
+      "sha256": "c202fb70e1bb2aa3f6b9bd2594c6001e7915ef6193808ae688659ea2d6d0e9c8",
+      "bytes": 39075,
+      "path": "database/proactive/7048-proactive-photo-durable.sql"
+    },
+    {
+      "version": 7049,
+      "sha256": "785f1bc95310c5bdf2b2fc454c27d2a8f5514411702aae23b4f674c74abb01f5",
+      "bytes": 433,
+      "path": "database/proactive/7049-proactive-interval-50-100.sql"
+    },
+    {
+      "version": 7050,
+      "sha256": "1fd73583a13e3b50cf586019d5e1f4afcb185cdd93e70c2ea23b3c89ddd3a8c5",
+      "bytes": 4000,
+      "path": "database/proactive/7050-photo-device-ack.sql"
+    },
+    {
+      "version": 7051,
+      "sha256": "051531e6eb2216fa7774f793422f1f5888b7e01ab55bc6bcd505889708b2e0ae",
+      "bytes": 38558,
+      "path": "database/photo/7051-reference-free-object-photo.DRAFT.sql"
+    },
+    {
+      "version": 7052,
+      "sha256": "386aa047bd40a28a95c19652f61bace645a4c7e6012236584bcefcbbdf8094cb",
+      "bytes": 84658,
+      "path": "database/proactive/7052-pet-photo-native.DRAFT.sql"
+    },
+    {
+      "version": 7053,
+      "sha256": "982d86531be9cd4bd3c3a654fc79531ec4093978ed3b8d5fba81d04ddb7fc065",
+      "bytes": 25869,
+      "path": "database/photo/7053-bound-generated-photo.sql",
+      "workId": "JOB-011"
+    },
+    {
+      "version": 7054,
+      "sha256": "8696e330259a3a95d3dd37afcd1700cd8de26b2e57e963d83a04d2e38490feac",
+      "bytes": 12102,
+      "path": "database/photo/7054-bound-photo-ack-recovery.sql",
+      "workId": "JOB-012"
+    },
+    {
+      "version": 7055,
+      "sha256": "b4ad36ed4ac6151c28cf5956fe5cd3b9cbd8d64337345bd5a54603ec2d713946",
+      "bytes": 82874,
+      "path": "database/photo/7055-semantic-bound-photo.sql",
+      "workId": "JOB-015"
+    },
+    {
+      "version": 7056,
+      "sha256": "a903a3243291dbfd9f822c449c49038d769132925ec9f2f0208ca7b83e146992",
+      "bytes": 19009,
+      "path": "database/photo/7056-scenery-visibility.sql",
+      "workId": "JOB-015"
+    },
+    {
+      "version": 7057,
+      "sha256": "a521f7bdf17390ff1e503ae05ebcdc618711b3fc982fdaa756de0d13cf145ef7",
+      "bytes": 133253,
+      "path": "database/standalone/7057-standalone-wa-pairing.sql"
+    },
+    {
+      "version": 7058,
+      "sha256": "e1fb1b73f9f7faadbb38ca034cd12d68956cc08322251e6a39e78326aaf7b3dd",
+      "bytes": 113571,
+      "path": "database/standalone/7058-standalone-duty-contract.sql"
+    },
+    {
+      "version": 7059,
+      "sha256": "02e71e37a56ffe2e7d1472a64d2b87f3e6c05add9070631b6a9409746f557ab1",
+      "bytes": 11431,
+      "path": "database/standalone/7059-generated-output-authority.sql"
+    },
+    {
+      "version": 7060,
+      "sha256": "b4c0e1589c45cd1f20d58d2e4f01b06bf1e385deccf347ab19a7f1eb1c93797c",
+      "bytes": 685,
+      "path": "database/standalone/7060-standalone-wa-binding.sql"
+    },
+    {
+      "version": 7061,
+      "sha256": "8b76aa981c15580b1d50001c5ca8c179d32d931ea8e5b31e55e51414f1f5635d",
+      "bytes": 9544,
+      "path": "database/standalone/7061-standalone-generated-prepare-authority.sql"
+    },
+    {
+      "version": 7062,
+      "sha256": "1e78ab7e3dc815a042a0f270bcc9580c37f5b3418dd3a83d51f7501e32d7e8c3",
+      "bytes": 19244,
+      "path": "database/standalone/7062-standalone-generation-execution-authority.sql"
+    },
+    {
+      "version": 7063,
+      "sha256": "cfb1172a0f1994818eaee6b3b7e0d2d81e802c08f91963c6bb7740ccc5a61745",
+      "bytes": 20121,
+      "path": "database/standalone/7063-standalone-original-reply-authority.sql"
+    },
+    {
+      "version": 7064,
+      "sha256": "082361f5d6bd12bf6d9668479eccb06890371a1605f2875051d7477f84a4f366",
+      "bytes": 36515,
+      "path": "database/standalone/7064-standalone-human-reply-authority.sql"
+    },
+    {
+      "version": 7065,
+      "sha256": "fa6131f39298d9d4d814585c6fe1b7390fdebf89983196c11b2daa9e88c6e821",
+      "bytes": 536,
+      "path": "database/standalone/7065-human-reply-text-only-tuple.sql"
+    },
+    {
+      "version": 7066,
+      "sha256": "d6f83ee0f4b0fa3d67a708872e213ea97138c87f7b47befe6f4650a2b8131d3c",
+      "bytes": 4407,
+      "path": "database/standalone/7066-text-dispatch-kind.sql"
+    },
+    {
+      "version": 7067,
+      "sha256": "7a23eab19f85867ff4686a0f16febc8a9e5859a122e7e0a601fe116dada77dd1",
+      "bytes": 333,
+      "path": "database/standalone/7067-text-dispatch-session.sql"
+    },
+    {
+      "version": 7068,
+      "sha256": "f73e6ac7d79b4db50c518fcee0a896af7fc8b2a10451c5602ee1c50d0a0a4f3a",
+      "bytes": 4285,
+      "path": "database/standalone/7068-wa-openai-usage-authority.sql"
+    },
+    {
+      "version": 7069,
+      "sha256": "059d395478ba4a625288fdb9c8f89999121bde726a4e430a8480b169d47a937d",
+      "bytes": 15247,
+      "path": "database/standalone/7069-wa-text-device-ack.sql"
+    },
+    {
+      "version": 7070,
+      "sha256": "cc6964fb5db498df2b35cf363a72b01104a26ef173b5d76f70136a8445f8178a",
+      "bytes": 16859,
+      "path": "database/standalone/7070-wa-pet-photo-pairing.sql"
+    },
+    {
+      "version": 7071,
+      "sha256": "b24cdf73146995d6c89ab888bb876184b99a7452545458c2797c76473415999d",
+      "bytes": 3382,
+      "path": "database/standalone/7071-wa-shared-photo-registration.sql"
+    },
+    {
+      "version": 7072,
+      "sha256": "3089e0daea80d4be5971276bca99f1df0cb409b45bd9a0cbf674aedd919cab7a",
+      "bytes": 3564,
+      "path": "database/standalone/7072-human-photo-transport-authority.sql"
+    },
+    {
+      "version": 7073,
+      "sha256": "48bfe4a5d1221352da49aa2e19f1a085a65b7f19e1e286c6ef39b7de7888429f",
+      "bytes": 4077,
+      "path": "database/standalone/7073-human-reply-finished-unknown.sql"
+    },
+    {
+      "version": 7074,
+      "sha256": "ab690bc063c1d305dc04972118adc24551cbffa5b12c1c39e82c4f53ec723fea",
+      "bytes": 1258,
+      "path": "database/standalone/7074-read-started-upload-reference.sql"
+    },
+    {
+      "version": 7075,
+      "sha256": "8d1ed383cec8d15a991b37da244e5d6718eda59efa0e5f62f0ca5724c5f9044f",
+      "bytes": 4732,
+      "path": "database/standalone/7075-wa-photo-restart-handoff.sql"
+    },
+    {
+      "version": 7076,
+      "sha256": "2a76bd42aac8221e70c3a1ddd3642174911bd69eca1d9a500476bbd234c53dfb",
+      "bytes": 10978,
+      "path": "database/standalone/7076-incoming-image-transport.sql"
+    },
+    {
+      "version": 7079,
+      "sha256": "b1cceb4b3d9821ac3b82a19a17b461e3b95180b648194ae01f80361201d8135d",
+      "bytes": 75944,
+      "path": "database/standalone/7079-proactive-rewrite-v1.sql",
+      "note": "proactive rewrite from-scratch tables+functions including pet photo path; does not drop or write old website_proactive_*"
+    },
+    {
+      "version": 7080,
+      "sha256": "d0c22e0e0202a809fbe935121c1bf11ec93c6c16989e240ea2c1698b73bd5bb3",
+      "bytes": 26780,
+      "path": "database/standalone/7080-website-broadcast-v1.sql",
+      "note": "website broadcast / stop-announce campaigns; own tables; RealWa send handoff; no fresh-wa-queue; no website_pp_rw_claim"
+    }
+  ],
+  "transitionComponents": [
+    {
+      "version": 1,
+      "sha256": "b6280120d859f2360c27080b433a38fa1836448d4b828be9c77d01d535f7e16d",
+      "bytes": 13928,
+      "path": "database/payloads/1.sql",
+      "sourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/human-vision-current25-review/.baseline-current/working/auth-backend/website-v44227-adaptation/production-schema-review/components/01-accounts-character-core.sql"
+    },
+    {
+      "version": 2,
+      "sha256": "db9164c41982934359d430e4cf4108c200cedb0d23f6edec20032b821b86f747",
+      "bytes": 9479,
+      "path": "database/payloads/2.sql",
+      "sourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/human-vision-current25-review/.baseline-current/working/auth-backend/website-v44227-adaptation/production-schema-review/components/02-pet-v2-settings.sql"
+    },
+    {
+      "version": 3,
+      "sha256": "04229415b9871174975d85a170e7f3e852edc643d1f6235a6dd49c4d48077167",
+      "bytes": 18007,
+      "path": "database/payloads/3.sql",
+      "sourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/human-vision-current25-review/.baseline-current/working/auth-backend/website-v44227-adaptation/production-schema-review/components/03-appearance-metadata.sql"
+    },
+    {
+      "version": 4,
+      "sha256": "85b8929d6b30e0f17fb196f86555d8a8875c633aae0592d6082e833a450c9358",
+      "bytes": 17155,
+      "path": "database/payloads/4.sql",
+      "sourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/human-vision-current25-review/.baseline-current/working/auth-backend/website-v44227-adaptation/production-schema-review/components/04-voice-policy-metadata.sql"
+    },
+    {
+      "version": 5,
+      "sha256": "1efd406816288cbae90fd26eb011df512ff1576c839d116ec385c46224882339",
+      "bytes": 4903,
+      "path": "database/payloads/5.sql",
+      "sourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/human-vision-current25-review/.baseline-current/working/auth-backend/website-v44227-adaptation/production-schema-review/components/05-product-validation.sql"
+    },
+    {
+      "version": 6,
+      "sha256": "1e8a78c61c9d695a8fae65e30529308eb62797e532cfc1696360743126686822",
+      "bytes": 3211,
+      "path": "database/payloads/6.sql",
+      "sourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/human-vision-current25-review/.baseline-current/working/auth-backend/website-v44227-adaptation/production-schema-review/components/06-managed-auth-binding.sql"
+    },
+    {
+      "version": 7001,
+      "sha256": "19d62d1d22bca44ba460c92711bb61711ee70c4094a90889279e499671046300",
+      "bytes": 9433,
+      "path": "database/payloads/7001.sql",
+      "sourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/human-vision-current25-review/.baseline-current/working/auth-backend/website-v44227-adaptation/production-schema-review/components/7001-approved-memory.sql"
+    },
+    {
+      "version": 7002,
+      "sha256": "99d77c6dabe65637db9f57e0f1ed67386ebf1cd8dab7dfefc04eb2ff9b6f3740",
+      "bytes": 11457,
+      "path": "database/payloads/7002.sql",
+      "sourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/human-vision-current25-review/.baseline-current/working/auth-backend/website-v44227-adaptation/production-schema-review/components/7002-operation-ledger.sql"
+    },
+    {
+      "version": 7003,
+      "sha256": "464a9d519b9ac0975c0f27ffcb446aaea6d4687d92a5f8d524a9c1a7e881c522",
+      "bytes": 4477,
+      "path": "database/payloads/7003.sql",
+      "sourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/human-vision-current25-review/.baseline-current/working/auth-backend/website-v44227-adaptation/production-schema-review/components/7003-generation-diagnostics.sql"
+    },
+    {
+      "version": 7004,
+      "sha256": "38e0b2ca5d166b7565f457066c481da298f959b51b62dd75d416e018e8ccf51e",
+      "bytes": 20764,
+      "path": "database/payloads/7004.sql",
+      "sourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/human-vision-current25-review/.baseline-current/working/auth-backend/website-v44227-adaptation/kind-review/migration-website-operation-kind-v1.sql"
+    },
+    {
+      "version": 7005,
+      "sha256": "be0cd11c5c4177f6ebf318dbf5ba499a7f14304fae76ddbc754669f43b36f244",
+      "bytes": 31055,
+      "path": "database/payloads/7005.sql",
+      "sourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/human-vision-current25-review/.baseline-current/working/auth-backend/website-v44227-adaptation/wa-routing-review/migration-website-wa-v1.sql"
+    },
+    {
+      "version": 7006,
+      "sha256": "bb232f6244e636906b836af9228d6f71d8305d7ede708f77798f545ebed653ca",
+      "bytes": 30423,
+      "path": "database/payloads/7006.sql",
+      "sourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/human-vision-current25-review/.baseline-current/working/auth-backend/website-v44227-adaptation/human-vision-runtime-review/components/7006-runtime-composition.sql"
+    },
+    {
+      "version": 7007,
+      "sha256": "a71aaee3bff3af09f28619d9192306a4cb074c0ab2e8e6131d640abd1ca969a5",
+      "bytes": 74302,
+      "path": "database/payloads/7007.sql",
+      "sourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/human-vision-current25-review/.baseline-current/working/auth-backend/website-v44227-adaptation/human-vision-runtime-review/7007-appearance-runtime.sql"
+    },
+    {
+      "version": 7008,
+      "sha256": "b7d13d9bf4370c8c6333f7538e0f1b0257b32737d59057c4a4b89aa3f38efa16",
+      "bytes": 44205,
+      "path": "database/payloads/7008.sql",
+      "sourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/human-vision-current25-review/.baseline-current/working/auth-backend/website-v44227-adaptation/quota-engine-review/migration-website-quota-core-v1.sql"
+    },
+    {
+      "version": 7009,
+      "sha256": "083a51094702c54ca03e11e39ccc264b226577b410a7c58d327520b76608d6da",
+      "bytes": 79305,
+      "path": "database/payloads/7009.sql",
+      "sourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/human-vision-current25-review/.baseline-current/working/auth-backend/website-v44227-adaptation/quota-runtime-review/7009-runtime-quota.sql"
+    },
+    {
+      "version": 7010,
+      "sha256": "c34b0cc4b5ccddaf931a0da2d8e648ecf6d80ea8006c0ad24a00b92d51b770bc",
+      "bytes": 13763,
+      "path": "database/payloads/7010.sql",
+      "sourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/human-vision-current25-review/.baseline-current/working/auth-backend/website-v44227-adaptation/quota-runtime-review/7010-quota-composition.sql"
+    },
+    {
+      "version": 7011,
+      "sha256": "19a7548b515373c9ea48e24f578591a0b6f6f44e6b76ed33c33a74e26ab1a478",
+      "bytes": 45079,
+      "path": "database/payloads/7011.sql",
+      "sourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/human-vision-current25-review/.baseline-current/working/auth-backend/website-v44227-adaptation/quota-runtime-review/7011-quota-composition.sql"
+    },
+    {
+      "version": 7012,
+      "sha256": "82bffa93967e6d17d8332e914e5725f44db72ffc0d9e09bb48e6211ab9c39958",
+      "bytes": 6651,
+      "path": "database/payloads/7012.sql",
+      "sourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/human-private-upload-review/7012-private-upload.sql"
+    },
+    {
+      "version": 7013,
+      "sha256": "34e95c81fb9df49cfbd930831f5274ec8f966252ef3714e9bc8e750992ce6315",
+      "bytes": 90207,
+      "path": "database/payloads/7013.sql",
+      "originalSourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/voice-current28-review/7013-human-audio-current.sql",
+      "sourceArchiveEntry": "cloud-installer-r3/payloads/7013.sql",
+      "installationCompatibilityOnly": true
+    },
+    {
+      "version": 7014,
+      "sha256": "194bc1c1ac8aa522d496db828654e39119c4b6f29da8b342f77f7bd0b46241ac",
+      "bytes": 17801,
+      "path": "database/payloads/7014.sql",
+      "sourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/human-vision-current25-review/.baseline-current/working/auth-backend/website-v44227-adaptation/model-real-wa-review/7014-real-wa-delivery.sql"
+    },
+    {
+      "version": 7015,
+      "sha256": "55c027070bbab00fed463239848e2f0b1589ac93b8810196b589e66edab37e91",
+      "bytes": 12743,
+      "path": "database/payloads/7015.sql",
+      "sourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/human-vision-current25-review/.baseline-current/working/auth-backend/website-v44227-adaptation/model-real-wa-review/7015-binding-confirmation.sql"
+    },
+    {
+      "version": 7016,
+      "sha256": "be15fc496b122d81b81438f18de49b8f9a0df63e5591d6ef237a8d7f69aaa09a",
+      "bytes": 34596,
+      "path": "database/payloads/7016.sql",
+      "sourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/human-vision-current25-review/.baseline-current/working/auth-backend/website-v44227-adaptation/phone-binding-review/7016-phone-binding.sql"
+    },
+    {
+      "version": 7017,
+      "sha256": "33cd5379a5e04618885f27df98b62855b1250aa263b38216a94f5df9aa635a60",
+      "bytes": 14820,
+      "path": "database/payloads/7017.sql",
+      "sourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/human-vision-current25-review/.baseline-current/working/auth-backend/website-v44227-adaptation/phone-binding-review/7017-code-only-renewal.sql"
+    },
+    {
+      "version": 7018,
+      "sha256": "6d4b29bf87cf48c8c555e9a0939de0f9c20c4e7d898cb2a8d8f1ba4af113b518",
+      "bytes": 28217,
+      "path": "database/payloads/7018.sql",
+      "sourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/human-vision-current25-review/.baseline-current/working/auth-backend/website-v44227-adaptation/phone-binding-review/7018-outbound-otp.sql"
+    },
+    {
+      "version": 7019,
+      "sha256": "c3b62a3a0933da132ea52d4e2b228b619a39db8c3f0459e1446f6ecd45bec088",
+      "bytes": 7360,
+      "path": "database/payloads/7019.sql",
+      "sourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/human-vision-current25-review/.baseline-current/working/auth-backend/website-v44227-adaptation/phone-binding-review/7019-dialogue-context.sql"
+    },
+    {
+      "version": 7020,
+      "sha256": "e87ddf9775ff3ecf87dc87b1ce6449e17e8562ba700a4f4aa3a5b25e8c739195",
+      "bytes": 70763,
+      "path": "database/payloads/7020.sql",
+      "originalSourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/voice-current28-review/7020-production-human-audio-current.sql",
+      "sourceArchiveEntry": "cloud-installer-r3/payloads/7020.sql",
+      "installationCompatibilityOnly": true
+    },
+    {
+      "version": 7021,
+      "sha256": "dc242d61a43d356867838490c2aee034b1b4ee8f5e5ab8e3057a83dedb2cde7b",
+      "bytes": 8287,
+      "path": "database/payloads/7021.sql",
+      "originalSourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/human-vision-current25-review/.baseline-current/working/auth-backend/website-v44227-adaptation/phone-binding-review/7021-operator-approved-route.sql",
+      "sourceArchiveEntry": "cloud-installer-r3/payloads/7021.sql",
+      "installationCompatibilityOnly": true
+    },
+    {
+      "version": 7022,
+      "sha256": "76dc1061269f7951d631150ce899548e26da3c4b725bace2795729cc1fd72269",
+      "bytes": 7479,
+      "path": "database/payloads/7022.sql",
+      "sourceArchiveEntry": "working/auth-backend/website-v44227-adaptation/human-vision-current25-review/.baseline-current/working/auth-backend/website-v44227-adaptation/pet-audio-native-review/7022-predefined-pet-real-receipt.sql"
+    },
+    {
+      "version": 7025,
+      "sha256": "6d7c0af3bd6e04a986ef847bb99c721218a993a006ac58a307d545907b0fa4ab",
+      "bytes": 29745,
+      "path": "database/7025-public-phone-bridge.sql"
+    },
+    {
+      "version": 7026,
+      "sha256": "2d4196aee3e3ec976e242b2c68cb3dabcbe1ac614f651ae762b4bf32d9a6d14d",
+      "bytes": 52561,
+      "path": "database/7026-text-only.sql"
+    },
+    {
+      "version": 7027,
+      "sha256": "b025005a3f53261424869a6140d11af4294bf3aef6b70b7212a3c204369a67d6"
+    },
+    {
+      "version": 7028,
+      "sha256": "eb86c12deb622c141002dfb6d1d3d93e0c094e756a9ee07e45e18d7cec70b52d"
+    },
+    {
+      "version": 7029,
+      "sha256": "46515c9ea9171a34e68db61e4368ea4900c16d255a5c3f7f757d0af4d7f9a14b",
+      "path": "7029-generated-photo.sql",
+      "bytes": 45657
+    },
+    {
+      "version": 7030,
+      "sha256": "903ce2ec1128f65d0d2a7f5e9166e08f85b48a8dd8cf664f91fda6fb93766c09",
+      "path": "7030-openai-vision.sql",
+      "bytes": 17666
+    },
+    {
+      "version": 7031,
+      "sha256": "f240911c319a0fda0e39ca3b2f329d10be27268fd4143074fd1a0258d09b9f68"
+    },
+    {
+      "version": 7032,
+      "sha256": "db1fa8e195807535666bc410e5d4be3d8a8cfe3569fd8ab4a02a93ceebc7e2be"
+    },
+    {
+      "version": 7034,
+      "sha256": "63b9f4c9a057a0e5ede3fc390a4d532e3f469c57a89a0f982ffc1175d329e05a"
+    },
+    {
+      "version": 7035,
+      "sha256": "f67347192ac170980901cc56f5bb966979b7cd5664c1b3938df74161ab2c9250"
+    },
+    {
+      "version": 7036,
+      "sha256": "551617bdda6440cda61a764cd4d88489cb57aeaf9b757ab2e3b75415d085851e",
+      "bytes": 28632,
+      "path": "database/world/7036-role-world.sql"
+    },
+    {
+      "version": 7037,
+      "sha256": "0ecc16ab125ce591c280c289330f440847e4dc5bbcb09023963013bcc547cce2",
+      "bytes": 8168,
+      "path": "database/photo/7037-photo-context.sql"
+    },
+    {
+      "version": 7038,
+      "sha256": "1c72e780690dbacdaffa6f5252013cf68c157e8f4325144a28a6f5581a55c5b3",
+      "bytes": 79143,
+      "path": "database/proactive/7038-proactive-text.sql",
+      "workId": "PROACTIVE-SHARING-TEXT-01"
+    },
+    {
+      "version": 7039,
+      "sha256": "0133775a04cd2e2f50596589ac7e21faaadf5d9a7808b4c530f9ad56c36c8dd8",
+      "bytes": 64475,
+      "path": "database/proactive/7039-proactive-world-writeback.sql",
+      "workId": "PROACTIVE-CLOCK-WORLD-WRITEBACK-83"
+    },
+    {
+      "version": 7040,
+      "sha256": "fd646cfafd84e0a87f60e2944ded8bef4db001d774b7e673fac32ff4a3a0c495",
+      "bytes": 3968,
+      "path": "database/proactive/7040-proactive-world-classifier-qualification.sql",
+      "workId": "PROACTIVE-WORLD-CLASSIFIER-7040"
+    },
+    {
+      "version": 7042,
+      "sha256": "0666a08e564c132832da38b9691ac26e755338588a89247926f19e1c5cf0fb5d",
+      "bytes": 29997,
+      "path": "database/proactive/7042-proactive-pre-dispatch-close.sql"
+    },
+    {
+      "version": 7043,
+      "sha256": "5d8ca0d55ec630565b9d23f264d5df57d700c54e6a7bddcf0a8383a99c0a83f4"
+    },
+    {
+      "version": 7044,
+      "sha256": "ede3d42c16c26af0fc14d98dcf203c632069b9a0dc9e081eb903e7b61b17b715"
+    },
+    {
+      "version": 7045,
+      "sha256": "97ceaa6fd509d94f0044abf53f5768ffee55a970eb8cdefdf51399065694e277"
+    },
+    {
+      "version": 7048,
+      "sha256": "c202fb70e1bb2aa3f6b9bd2594c6001e7915ef6193808ae688659ea2d6d0e9c8",
+      "bytes": 39075,
+      "path": "database/proactive/7048-proactive-photo-durable.sql"
+    },
+    {
+      "version": 7049,
+      "sha256": "785f1bc95310c5bdf2b2fc454c27d2a8f5514411702aae23b4f674c74abb01f5",
+      "bytes": 433,
+      "path": "database/proactive/7049-proactive-interval-50-100.sql"
+    },
+    {
+      "version": 7050,
+      "sha256": "1fd73583a13e3b50cf586019d5e1f4afcb185cdd93e70c2ea23b3c89ddd3a8c5",
+      "bytes": 4000,
+      "path": "database/proactive/7050-photo-device-ack.sql"
+    },
+    {
+      "version": 7051,
+      "sha256": "051531e6eb2216fa7774f793422f1f5888b7e01ab55bc6bcd505889708b2e0ae",
+      "bytes": 38558,
+      "path": "database/photo/7051-reference-free-object-photo.DRAFT.sql"
+    },
+    {
+      "version": 7052,
+      "sha256": "386aa047bd40a28a95c19652f61bace645a4c7e6012236584bcefcbbdf8094cb",
+      "bytes": 84658,
+      "path": "database/proactive/7052-pet-photo-native.DRAFT.sql"
+    },
+    {
+      "version": 7053,
+      "sha256": "982d86531be9cd4bd3c3a654fc79531ec4093978ed3b8d5fba81d04ddb7fc065",
+      "bytes": 25869,
+      "path": "database/photo/7053-bound-generated-photo.sql",
+      "workId": "JOB-011"
+    },
+    {
+      "version": 7054,
+      "sha256": "8696e330259a3a95d3dd37afcd1700cd8de26b2e57e963d83a04d2e38490feac",
+      "bytes": 12102,
+      "path": "database/photo/7054-bound-photo-ack-recovery.sql",
+      "workId": "JOB-012"
+    },
+    {
+      "version": 7055,
+      "sha256": "b4ad36ed4ac6151c28cf5956fe5cd3b9cbd8d64337345bd5a54603ec2d713946",
+      "bytes": 82874,
+      "path": "database/photo/7055-semantic-bound-photo.sql",
+      "workId": "JOB-015"
+    },
+    {
+      "version": 7056,
+      "sha256": "a903a3243291dbfd9f822c449c49038d769132925ec9f2f0208ca7b83e146992",
+      "bytes": 19009,
+      "path": "database/photo/7056-scenery-visibility.sql",
+      "workId": "JOB-015"
+    },
+    {
+      "version": 7057,
+      "sha256": "a521f7bdf17390ff1e503ae05ebcdc618711b3fc982fdaa756de0d13cf145ef7",
+      "bytes": 133253,
+      "path": "database/standalone/7057-standalone-wa-pairing.sql"
+    },
+    {
+      "version": 7058,
+      "sha256": "e1fb1b73f9f7faadbb38ca034cd12d68956cc08322251e6a39e78326aaf7b3dd",
+      "bytes": 113571,
+      "path": "database/standalone/7058-standalone-duty-contract.sql"
+    },
+    {
+      "version": 7059,
+      "sha256": "02e71e37a56ffe2e7d1472a64d2b87f3e6c05add9070631b6a9409746f557ab1",
+      "bytes": 11431,
+      "path": "database/standalone/7059-generated-output-authority.sql"
+    },
+    {
+      "version": 7060,
+      "sha256": "b4c0e1589c45cd1f20d58d2e4f01b06bf1e385deccf347ab19a7f1eb1c93797c",
+      "bytes": 685,
+      "path": "database/standalone/7060-standalone-wa-binding.sql"
+    },
+    {
+      "version": 7061,
+      "sha256": "8b76aa981c15580b1d50001c5ca8c179d32d931ea8e5b31e55e51414f1f5635d",
+      "bytes": 9544,
+      "path": "database/standalone/7061-standalone-generated-prepare-authority.sql"
+    },
+    {
+      "version": 7062,
+      "sha256": "1e78ab7e3dc815a042a0f270bcc9580c37f5b3418dd3a83d51f7501e32d7e8c3",
+      "bytes": 19244,
+      "path": "database/standalone/7062-standalone-generation-execution-authority.sql"
+    },
+    {
+      "version": 7063,
+      "sha256": "cfb1172a0f1994818eaee6b3b7e0d2d81e802c08f91963c6bb7740ccc5a61745",
+      "bytes": 20121,
+      "path": "database/standalone/7063-standalone-original-reply-authority.sql"
+    },
+    {
+      "version": 7064,
+      "sha256": "082361f5d6bd12bf6d9668479eccb06890371a1605f2875051d7477f84a4f366",
+      "bytes": 36515,
+      "path": "database/standalone/7064-standalone-human-reply-authority.sql"
+    },
+    {
+      "version": 7065,
+      "sha256": "fa6131f39298d9d4d814585c6fe1b7390fdebf89983196c11b2daa9e88c6e821",
+      "bytes": 536,
+      "path": "database/standalone/7065-human-reply-text-only-tuple.sql"
+    },
+    {
+      "version": 7066,
+      "sha256": "d6f83ee0f4b0fa3d67a708872e213ea97138c87f7b47befe6f4650a2b8131d3c",
+      "bytes": 4407,
+      "path": "database/standalone/7066-text-dispatch-kind.sql"
+    },
+    {
+      "version": 7067,
+      "sha256": "7a23eab19f85867ff4686a0f16febc8a9e5859a122e7e0a601fe116dada77dd1",
+      "bytes": 333,
+      "path": "database/standalone/7067-text-dispatch-session.sql"
+    },
+    {
+      "version": 7068,
+      "sha256": "f73e6ac7d79b4db50c518fcee0a896af7fc8b2a10451c5602ee1c50d0a0a4f3a",
+      "bytes": 4285,
+      "path": "database/standalone/7068-wa-openai-usage-authority.sql"
+    },
+    {
+      "version": 7069,
+      "sha256": "059d395478ba4a625288fdb9c8f89999121bde726a4e430a8480b169d47a937d",
+      "bytes": 15247,
+      "path": "database/standalone/7069-wa-text-device-ack.sql"
+    },
+    {
+      "version": 7070,
+      "sha256": "cc6964fb5db498df2b35cf363a72b01104a26ef173b5d76f70136a8445f8178a",
+      "bytes": 16859,
+      "path": "database/standalone/7070-wa-pet-photo-pairing.sql"
+    },
+    {
+      "version": 7071,
+      "sha256": "b24cdf73146995d6c89ab888bb876184b99a7452545458c2797c76473415999d",
+      "bytes": 3382,
+      "path": "database/standalone/7071-wa-shared-photo-registration.sql"
+    },
+    {
+      "version": 7072,
+      "sha256": "3089e0daea80d4be5971276bca99f1df0cb409b45bd9a0cbf674aedd919cab7a",
+      "bytes": 3564,
+      "path": "database/standalone/7072-human-photo-transport-authority.sql"
+    },
+    {
+      "version": 7073,
+      "sha256": "48bfe4a5d1221352da49aa2e19f1a085a65b7f19e1e286c6ef39b7de7888429f",
+      "bytes": 4077,
+      "path": "database/standalone/7073-human-reply-finished-unknown.sql"
+    },
+    {
+      "version": 7074,
+      "sha256": "ab690bc063c1d305dc04972118adc24551cbffa5b12c1c39e82c4f53ec723fea",
+      "bytes": 1258,
+      "path": "database/standalone/7074-read-started-upload-reference.sql"
+    },
+    {
+      "version": 7075,
+      "sha256": "8d1ed383cec8d15a991b37da244e5d6718eda59efa0e5f62f0ca5724c5f9044f",
+      "bytes": 4732,
+      "path": "database/standalone/7075-wa-photo-restart-handoff.sql"
+    },
+    {
+      "version": 7076,
+      "sha256": "2a76bd42aac8221e70c3a1ddd3642174911bd69eca1d9a500476bbd234c53dfb",
+      "bytes": 10978,
+      "path": "database/standalone/7076-incoming-image-transport.sql"
+    },
+    {
+      "version": 7077,
+      "sha256": "9bc4d3ff45df8ff4823c2265ed31f15a6872f525d0fdf8334cfc21aedeb67cc5",
+      "bytes": 79989,
+      "path": "database/standalone/7077-wa-human-voice.sql"
+    },
+    {
+      "version": 7079,
+      "sha256": "b1cceb4b3d9821ac3b82a19a17b461e3b95180b648194ae01f80361201d8135d",
+      "bytes": 75944,
+      "path": "database/standalone/7079-proactive-rewrite-v1.sql",
+      "sourceArchiveEntry": "nana-proactive-rewrite-pack-20261205/sql/7079-proactive-rewrite-v1.sql"
+    },
+    {
+      "version": 7080,
+      "sha256": "d0c22e0e0202a809fbe935121c1bf11ec93c6c16989e240ea2c1698b73bd5bb3",
+      "bytes": 26780,
+      "path": "database/standalone/7080-website-broadcast-v1.sql",
+      "note": "website broadcast / stop-announce campaigns; own tables; RealWa send handoff; no fresh-wa-queue; no website_pp_rw_claim"
+    }
+  ]
+}

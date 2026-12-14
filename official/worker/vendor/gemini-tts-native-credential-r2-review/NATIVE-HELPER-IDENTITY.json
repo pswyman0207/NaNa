@@ -1,0 +1,15 @@
+{
+  "source": {
+    "path": "source/privateVoiceNative.cs",
+    "sha256": "609855cd17efc28ce815204d65e3b50ffe7b56ff95c1b2cd1ddf0313bb33b91e"
+  },
+  "executable": {
+    "path": "native/private-voice-io.exe",
+    "bytes": 22528,
+    "sha256": "366854350a90d6628ee9e5b64a529ae9cb6c68e27eccb5b01ddbab46be820512"
+  },
+  "builtBy": "existing .NET Framework64 csc, x64",
+  "helperExecuted": false,
+  "credentialRead": false,
+  "providerCalls": 0
+}

@@ -1,0 +1,43 @@
+[CmdletBinding()]
+param()
+$ErrorActionPreference = 'Stop'
+Set-StrictMode -Version Latest
+try {
+    $root = Join-Path $env:ProgramFiles 'NANA\StandaloneWA'
+    $sid = ([Security.Principal.NTAccount]::new('NT SERVICE','NanaWaStandalone')).Translate([Security.Principal.SecurityIdentifier])
+    if ($PSScriptRoot -ne $root -or [Security.Principal.WindowsIdentity]::GetCurrent().User -ne $sid -or
+        -not [Console]::IsInputRedirected -or -not [Console]::IsOutputRedirected) { throw 'scope' }
+    Add-Type -AssemblyName System.Security
+    $thumb = [IO.File]::ReadAllText((Join-Path $root 'provider-v2\recipient.thumbprint')).Trim()
+    if ($thumb -cnotmatch '^[a-fA-F0-9]{40}$') { throw 'recipient' }
+    $cert = Get-Item -LiteralPath ("Cert:\LocalMachine\My\" + $thumb)
+    if (-not $cert.HasPrivateKey -or $cert.NotAfter -le [DateTime]::Now -or $cert.NotBefore -gt [DateTime]::Now) { throw 'recipient' }
+    $buffer = [IO.MemoryStream]::new()
+    try {
+        [Console]::OpenStandardInput().CopyTo($buffer)
+        $cms = [Security.Cryptography.Pkcs.EnvelopedCms]::new()
+        $cms.Decode($buffer.ToArray())
+    } finally { $buffer.Dispose() }
+    if ($cms.RecipientInfos.Count -ne 1) { throw 'recipient' }
+    $recipient = $cms.RecipientInfos[0]
+    if ($recipient.RecipientIdentifier.Type.ToString() -ne 'IssuerAndSerialNumber' -or
+        $recipient.RecipientIdentifier.Value.SerialNumber -ne $cert.SerialNumber -or
+        $recipient.RecipientIdentifier.Value.IssuerName -ne $cert.Issuer) { throw 'recipient' }
+    $certs = [Security.Cryptography.X509Certificates.X509Certificate2Collection]::new($cert)
+    $cms.Decrypt($recipient,$certs)
+    $utf = [Text.UTF8Encoding]::new($false,$true)
+    $plain = $cms.ContentInfo.Content
+    try {
+        $q = ConvertFrom-Json -InputObject ($utf.GetString($plain))
+        if ($q.purpose -cne 'standalone_qwen_provider') { throw 'wrong payload' }
+        $result = [ordered]@{}
+        foreach ($field in @('apiKey','cert','key','ca')) {
+            if ($q.$field -isnot [string] -or [string]::IsNullOrWhiteSpace($q.$field)) { throw 'missing field' }
+            $result[$field] = $q.$field
+        }
+        $outBytes = $utf.GetBytes((ConvertTo-Json -Compress -InputObject $result))
+        try { [Console]::OpenStandardOutput().Write($outBytes,0,$outBytes.Length) }
+        finally { [Array]::Clear($outBytes,0,$outBytes.Length) }
+    } finally { [Array]::Clear($plain,0,$plain.Length) }
+    exit 0
+} catch { exit 2 }
